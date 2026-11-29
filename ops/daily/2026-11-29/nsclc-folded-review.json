@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-29",
+  "case_id": "SE-ONC-NSQNSCLC-CN-001",
+  "scope": "Sunday folded source/applicability review",
+  "status": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": null,
+  "presentation": "FOLDED",
+  "home_upgrade": false,
+  "clinical_review": "HUMAN_GATE_REQUIRED",
+  "no_personal_data": true,
+  "no_treatment_advice": true,
+  "scope_matrix": [
+    {
+      "source_id": "PMID37062036",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/37062036/",
+      "publisher_original": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11797401/",
+      "design": "Retrospective multicentre surgical cohort",
+      "population": "Surgically treated stages IA-IIIA NSCLC in nine tertiary Chinese hospitals; not restricted to the HARMONi-A post-EGFR-TKI cohort.",
+      "historical_enrolment": "2014-07/2020-07",
+      "published_online": "2023-04-16",
+      "issue_date": "2023-09",
+      "source_access": "Primary bibliographic abstract/search text available; PMC reader initially accessible then browser-check shell; direct raw returned HTTP203 interstitial. Full methods/limitations review incomplete.",
+      "raw_hash_or_UNAVAILABLE": "UNAVAILABLE"
+    },
+    {
+      "source_id": "PMID42307937",
+      "source_url": "https://pubmed.ncbi.nlm.nih.gov/42307937/",
+      "publisher_original": "https://jamanetwork.com/journals/jama/article-abstract/2850536",
+      "doi": "10.1001/jama.2026.7745",
+      "design": "Randomized double-blind placebo-controlled phase3",
+      "population": "EGFR-variant nonsquamous locally advanced/metastatic NSCLC after prior EGFR-TKI progression; not all NSCLC.",
+      "data_cutoff": "2025-04-12",
+      "published_online": "2026-06-17",
+      "issue_date": "2026-07-28",
+      "source_access": "Publisher abstract read through search reader; direct JAMA HTTP403, PubMed/PMC HTTP203 interstitial. Full text/supplements/correction completeness not established.",
+      "raw_hash_or_UNAVAILABLE": "UNAVAILABLE"
+    }
+  ],
+  "comparison_rules": [
+    "Do not pool the surgical cohort and post-TKI randomized cohort.",
+    "Do not conflate online publication, issue publication, data cutoff, source observation or review date.",
+    "Do not turn aggregate group outcomes into individual prognosis or treatment recommendation.",
+    "Full regulatory originals, supplements, endpoint definitions and correction/retraction coverage remain unverified; bounded search absence is not proof of no correction."
+  ],
+  "regulator_checks": [
+    {
+      "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20240524110617125.html",
+      "status": "HTTP412_SOURCE_UNAVAILABLE"
+    },
+    {
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930.shtml",
+      "status": "HTTP412_SOURCE_UNAVAILABLE"
+    }
+  ],
+  "finding": "Public preview's stated post-TKI scope/data-cutoff boundary was compared with publisher abstract; no automatic correction or new efficacy conclusion. Source access improved for abstract only, not full review certification.",
+  "next_observable": "Human clinical review with complete original regulator text, full article/supplement/endpoints and source-native correction history. Keep folded until authorized otherwise.",
+  "knowledge_cutoff": "2026-11-29T14:02:21Z"
+}
