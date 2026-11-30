@@ -1,0 +1,361 @@
+{
+  "date": "2026-11-30",
+  "cutoff": "2026-11-30T14:09:56.365Z",
+  "bodies": [
+    {
+      "id": "home",
+      "url": "https://structurevidence.org/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.039Z",
+      "bytes": 8678,
+      "sha256": "ccc27c77d29434fa19477d0be3500122396c2576c9523e1905ca70927555612f",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "800v",
+      "url": "https://structurevidence.org/cases/800vdc/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.052Z",
+      "bytes": 21504,
+      "sha256": "06c69bfdbca2ccb5bce25c487319d04ecd5067eea7ff54d2c9228f5f42222cfa",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "sodium",
+      "url": "https://structurevidence.org/cases/sodium-ion-bess/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.053Z",
+      "bytes": 19467,
+      "sha256": "23c6496694b933888aceafecf1cc25eaf9b65651a6404873accdb8bc065956ea",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "irk",
+      "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.054Z",
+      "bytes": 16214,
+      "sha256": "9f3183aaea8ff49c4a69bc43093442e5abc840a7a67b49cc10234c9bb97eb022",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "onc",
+      "url": "https://structurevidence.org/cases/nsq-nsclc-china/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.054Z",
+      "bytes": 14586,
+      "sha256": "091e80d9ccb3e0582367cd0002fc7745f6e81a5d9c2a59eb60aabebcb2f0f706",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "iren-page",
+      "url": "https://structurevidence.org/cases/iren-ai-cloud-transition/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.055Z",
+      "bytes": 55304,
+      "sha256": "f8067bb92b3b98ba4d4a95ab6ff38ca25b23eda222179abe19b49cb373c61a37",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "changes",
+      "url": "https://structurevidence.org/changes.json",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.055Z",
+      "bytes": 2027,
+      "sha256": "cfbcffb4f9e55f0900abb8d488364781552c34d417c22a7452e04504231468d3",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "envision",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.055Z",
+      "bytes": 181150,
+      "sha256": "c69a56a363fc90a716f80250fe812a80646e3e518e424715cb0dab27deaa18b3",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "benan",
+      "url": "https://www.benanenergy.com/site/news-detail/191",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.056Z",
+      "bytes": 28436,
+      "sha256": "fbd63fe8032fc5e202c99cf1c53e231b95df8dd06b47f4a234702903a7de4bb9",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "who",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.056Z",
+      "bytes": 116495,
+      "sha256": "e93f2b50c58c7746b3b0240f6608187cc0d9de58aed04ca186bc3d5d7712a7e7",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "nmpa",
+      "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20240524110617125.html",
+      "status": 412,
+      "observed_at": "2026-11-30T14:07:35.056Z",
+      "bytes": 2624,
+      "sha256": "c41b8754127416166006cf2174b6740702ce0c8634f8d51109b5a2fab67bd438",
+      "source_access": "SOURCE_UNAVAILABLE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "pubmed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307937/",
+      "status": 203,
+      "observed_at": "2026-11-30T14:07:35.057Z",
+      "bytes": 5590,
+      "sha256": "aa4cf36bcffd41673c84f1fb78b986f9535ef1993540d6ad8b33213d1fab1e7e",
+      "source_access": "SOURCE_UNAVAILABLE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "figure",
+      "url": "https://www.figure.ai/news/f-02-decommission",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.057Z",
+      "bytes": 39233,
+      "sha256": "06b6fc111b6c33b410a4ae6e4c3fee42374c9f1270d30189a324d2b85e6dab0a",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "iren-ir",
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.057Z",
+      "bytes": 171598,
+      "sha256": "deb9a9e686816cdba1a5b37e239d9a21b1e1335e3716b52a2b74b739a9a9744f",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "citation",
+      "url": "https://thuthuatai.net/anthropic-900-ty-junk-bond/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.057Z",
+      "bytes": 113487,
+      "sha256": "05051b7936b56c3da9ba48fea3b805d23ed9422e200b7a8c3503d8e0ec9a4606",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-CML-001",
+      "url": "https://structevidence.com/api/gaps/OEG-CML-001",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.057Z",
+      "bytes": 1749,
+      "sha256": "575e02f4dd1eb55fd9c27e899edec4c856408241129deb494975ec6b350b3205",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-CML-002",
+      "url": "https://structevidence.com/api/gaps/OEG-CML-002",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.058Z",
+      "bytes": 1759,
+      "sha256": "a8f84e449012a27fd23e3387bed2f70dfb9e4ff98bd18e6441690db4ab4d77a5",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-BESS-001",
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-001",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.058Z",
+      "bytes": 1715,
+      "sha256": "3ac2bd40436a56cedb4485ef900763f8f42924e92373c036e1665215efa6531b",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-BESS-002",
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-002",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.058Z",
+      "bytes": 2375,
+      "sha256": "50ea1be59240d5131977c9d01b41591d2084d48da074ea35ab92565ed172faf4",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-ONC-001",
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-001",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.058Z",
+      "bytes": 2008,
+      "sha256": "aa9a8fb647ce9d5b581384ba12359f52b5caa10863135197db5a5d7b1eb485db",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "OEG-ONC-002",
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-002",
+      "status": 200,
+      "observed_at": "2026-11-30T14:07:35.058Z",
+      "bytes": 2220,
+      "sha256": "c8615f815d396f3847a3951cc1d433d5cad0f461b4c7e1cce37b10364add3ab5",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "obs-js",
+      "url": "https://structurevidence.org/assets/observations.js",
+      "status": 200,
+      "observed_at": "2026-11-30T14:08:15.221Z",
+      "bytes": 3300,
+      "sha256": "a6b83a83070cf2b2eebb2f027af2b63d991a84a7eeb06d1abfbe7c97b8939c7f",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "vantage",
+      "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+      "status": 403,
+      "observed_at": "2026-11-30T14:08:15.236Z",
+      "bytes": 4544,
+      "sha256": "23777e0eb7470d14dfc1372a7c7cfd7d132a2049fdb2492230a0eddc4e79fcb8",
+      "source_access": "SOURCE_UNAVAILABLE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "liangshan",
+      "url": "https://epaper.scdaily.cn/shtml/scrb/20261127/1095526.html",
+      "status": 503,
+      "observed_at": "2026-11-30T14:08:15.239Z",
+      "bytes": 91,
+      "sha256": "2f85832e31ca57711e6107af6b142363351ae516adb71c69afc643fac26be7f6",
+      "source_access": "SOURCE_UNAVAILABLE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "iren-index",
+      "url": "https://www.iren.com/investors/news",
+      "status": 200,
+      "observed_at": "2026-11-30T14:08:15.242Z",
+      "bytes": 162742,
+      "sha256": "8bd230355fcfe86e49b1754a6f08316804457721f0731042a84a8c957ff866fb",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "anthropic-page",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/",
+      "status": 200,
+      "observed_at": "2026-11-30T14:08:15.243Z",
+      "bytes": 67248,
+      "sha256": "54cb99f1cca85b8702a816360992f28fc9dbbfd7ea9c50a1b948a036f3fa2400",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "feed",
+      "url": "https://structurevidence.org/observations/feed.json",
+      "status": 200,
+      "bytes": 133,
+      "sha256": "21f311803318582e4ac6e20f764c8fa5e1f8d9299100fc74449deea6cf336e3f",
+      "observed_at": "2026-11-30T14:09:01.808Z",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    },
+    {
+      "id": "product-js",
+      "url": "https://structurevidence.org/assets/product.js",
+      "status": 200,
+      "bytes": 11008,
+      "sha256": "714f5ab74157df505baa4f305b601470dfe678d70e3a8730f240f3cdfede2c5b",
+      "observed_at": "2026-11-30T14:09:01.816Z",
+      "source_access": "READABLE_RESPONSE_VERIFY_SCOPE",
+      "raw_bytes_archive": "NOT_PERSISTED_THIS_RUN_HASH_ONLY"
+    }
+  ],
+  "wrong_path_attempt": {
+    "url": "https://structurevidence.org/data/case-watch/public-observations.json",
+    "status": "UNVERIFIED_OUTPUT_TRUNCATED; not canonical feed",
+    "correct_url": "https://structurevidence.org/observations/feed.json"
+  },
+  "primary_source_reader_access": {
+    "b01": "Publisher text accessible through DOI reader, direct403; not part of six-case daily record"
+  },
+  "PRs": [
+    {
+      "state": "closed",
+      "merged": true,
+      "head": "8d87688334e620f47054e760243a3e29749aa70b",
+      "branch": "codex/se-review-20261021-cloud-01",
+      "draft": false
+    },
+    {
+      "state": "closed",
+      "merged": true,
+      "head": "5aa2eb02c174f27638bf9995a7ad7b6b371d9347",
+      "branch": "codex/se-review-20261022-cloud-01",
+      "draft": false
+    },
+    {
+      "state": "closed",
+      "merged": true,
+      "head": "dc41a38ff2ffa6875f2beb82391f6e39ea9808dd",
+      "branch": "codex/se-review-20261023-cloud-01",
+      "draft": false
+    },
+    {
+      "number": 101,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-27T14:26:40Z",
+      "merge_commit_sha": "8783b641779a4ac64db835683175bf6974b5d80a",
+      "url": "https://github.com/roalstoney-alt/structurevidence/pull/101"
+    },
+    {
+      "number": 102,
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-27T14:27:29Z",
+      "merge_commit_sha": "58de405bd7889e88725b01311ee919c4b196df16",
+      "url": "https://github.com/roalstoney-alt/structurevidence/pull/102"
+    },
+    {
+      "state": "open",
+      "merged": false,
+      "head": "46c457b31879dba1d2402b825f087385d51769bc",
+      "branch": "ops/se-daily-2026-11-28",
+      "draft": true
+    },
+    {
+      "state": "open",
+      "merged": false,
+      "head": "fdf89475e63f33c1654f48a2ba60edd3e325da84",
+      "branch": "ops/se-daily-2026-11-29",
+      "draft": true
+    }
+  ],
+  "production_observation_feed": {
+    "items": 0,
+    "body_sha256": "21f311803318582e4ac6e20f764c8fa5e1f8d9299100fc74449deea6cf336e3f"
+  },
+  "material_change_feed": {
+    "records": 2,
+    "recorded_totals": {
+      "cases": 1,
+      "evidence": 1,
+      "unknowns_resolved": 0,
+      "states_changed": 1
+    },
+    "complete_30_day_coverage": false
+  }
+}
