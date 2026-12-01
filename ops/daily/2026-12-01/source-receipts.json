@@ -1,0 +1,291 @@
+{
+  "date": "2026-12-01",
+  "cutoff": "2026-12-01T14:03:32.079Z",
+  "github": {
+    "main": {
+      "sha": "58de405bd7889e88725b01311ee919c4b196df16",
+      "tree": "f75cea413caf41f969deb622f1b363781e673ece"
+    },
+    "dual": {
+      "sha": "acc203395d46e6a6c74a6bca5ec77404ab0c3e68",
+      "tree": "5926f592d4d0a2a6f6d873cd95b6918a4505146c"
+    },
+    "prs": [
+      {
+        "number": 38,
+        "state": "closed",
+        "merged": true,
+        "head": "8d87688334e620f47054e760243a3e29749aa70b"
+      },
+      {
+        "number": 39,
+        "state": "closed",
+        "merged": true,
+        "head": "5aa2eb02c174f27638bf9995a7ad7b6b371d9347"
+      },
+      {
+        "number": 40,
+        "state": "closed",
+        "merged": true,
+        "head": "dc41a38ff2ffa6875f2beb82391f6e39ea9808dd"
+      },
+      {
+        "number": 103,
+        "state": "open",
+        "merged": false,
+        "head": "46c457b31879dba1d2402b825f087385d51769bc"
+      },
+      {
+        "number": 104,
+        "state": "open",
+        "merged": false,
+        "head": "fdf89475e63f33c1654f48a2ba60edd3e325da84"
+      },
+      {
+        "number": 105,
+        "state": "open",
+        "merged": false,
+        "head": "e9a6118f35e461695f8d0c1f61a706d5438143fb"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://structurevidence.org/",
+      "observed_at": "2026-12-01T14:01:16.581Z",
+      "status": 200,
+      "bytes": 8678,
+      "sha256": "ccc27c77d29434fa19477d0be3500122396c2576c9523e1905ca70927555612f",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "feed",
+      "url": "https://structurevidence.org/observations/feed.json",
+      "observed_at": "2026-12-01T14:01:16.594Z",
+      "status": 200,
+      "bytes": 133,
+      "sha256": "21f311803318582e4ac6e20f764c8fa5e1f8d9299100fc74449deea6cf336e3f",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "changes",
+      "url": "https://structurevidence.org/changes.json",
+      "observed_at": "2026-12-01T14:01:16.596Z",
+      "status": 200,
+      "bytes": 2027,
+      "sha256": "cfbcffb4f9e55f0900abb8d488364781552c34d417c22a7452e04504231468d3",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "CML-PDRE-001",
+      "url": "https://structurevidence.org/cases/800vdc/",
+      "observed_at": "2026-12-01T14:01:16.596Z",
+      "status": 200,
+      "bytes": 21504,
+      "sha256": "06c69bfdbca2ccb5bce25c487319d04ecd5067eea7ff54d2c9228f5f42222cfa",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-BESS-SODIUM-001",
+      "url": "https://structurevidence.org/cases/sodium-ion-bess/",
+      "observed_at": "2026-12-01T14:01:16.597Z",
+      "status": 200,
+      "bytes": 19467,
+      "sha256": "23c6496694b933888aceafecf1cc25eaf9b65651a6404873accdb8bc065956ea",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-IRK-LAB-001",
+      "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/",
+      "observed_at": "2026-12-01T14:01:16.597Z",
+      "status": 200,
+      "bytes": 16214,
+      "sha256": "9f3183aaea8ff49c4a69bc43093442e5abc840a7a67b49cc10234c9bb97eb022",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-ONC-NSQNSCLC-CN-001",
+      "url": "https://structurevidence.org/cases/nsq-nsclc-china/",
+      "observed_at": "2026-12-01T14:01:16.598Z",
+      "status": 200,
+      "bytes": 14586,
+      "sha256": "091e80d9ccb3e0582367cd0002fc7745f6e81a5d9c2a59eb60aabebcb2f0f706",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-NEW-BUSINESS-001",
+      "url": "https://structurevidence.org/cases/iren-ai-cloud-transition/",
+      "observed_at": "2026-12-01T14:01:16.598Z",
+      "status": 200,
+      "bytes": 55304,
+      "sha256": "f8067bb92b3b98ba4d4a95ab6ff38ca25b23eda222179abe19b49cb373c61a37",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "CML-PDRE-001-S0",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+      "observed_at": "2026-12-01T14:01:16.598Z",
+      "status": 200,
+      "bytes": 181150,
+      "sha256": "a82d9141782c31bb66c7b2377ce8f02bbf27abec7d8c4449539a911c810bcb78",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "CML-PDRE-001-S1",
+      "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+      "observed_at": "2026-12-01T14:01:16.599Z",
+      "status": 403,
+      "bytes": 4544,
+      "sha256": "6b0642df7228b6be70ecc45fb095c5b740ceb9cf93b6b117663226c65e3e09dc",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-BESS-SODIUM-001-S0",
+      "url": "https://epaper.scdaily.cn/shtml/scrb/20261127/1095526.html",
+      "observed_at": "2026-12-01T14:01:16.600Z",
+      "status": 200,
+      "bytes": 12067,
+      "sha256": "65a6e3a0b929b21c2e56b4d84c50826285fda27e1e981ad5d43fec5e23b4f1c1",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-BESS-SODIUM-001-S1",
+      "url": "https://www.benanenergy.com/site/news-detail/191",
+      "observed_at": "2026-12-01T14:01:16.600Z",
+      "status": 200,
+      "bytes": 28436,
+      "sha256": "fbd63fe8032fc5e202c99cf1c53e231b95df8dd06b47f4a234702903a7de4bb9",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-IRK-LAB-001-S0",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620",
+      "observed_at": "2026-12-01T14:01:16.600Z",
+      "status": 200,
+      "bytes": 116499,
+      "sha256": "4e97354398818f26eedd1ad4d47230af99744fbc01146d90f645b0442e6eec84",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-ONC-NSQNSCLC-CN-001-S0",
+      "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20240524110617125.html",
+      "observed_at": "2026-12-01T14:01:16.601Z",
+      "status": 412,
+      "bytes": 2629,
+      "sha256": "39651662d51f123d3737ee56716c06f8058874d710356034ff4775cd46bb7e4d",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-ONC-NSQNSCLC-CN-001-S1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307937/",
+      "observed_at": "2026-12-01T14:01:16.601Z",
+      "status": 203,
+      "bytes": 5590,
+      "sha256": "80a7f4219e84192f5e2eafd463d6e94f844a8d750847b703aff0440fcee72251",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-PHYSICAL-AI-001-S0",
+      "url": "https://www.figure.ai/news/f-02-decommission",
+      "observed_at": "2026-12-01T14:01:16.601Z",
+      "status": 200,
+      "bytes": 39237,
+      "sha256": "a34606e03ab8a40f6df385952536266931d614d1b5891063d9de0607d6365ba7",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-NEW-BUSINESS-001-S0",
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results",
+      "observed_at": "2026-12-01T14:01:16.601Z",
+      "status": 200,
+      "bytes": 171598,
+      "sha256": "deb9a9e686816cdba1a5b37e239d9a21b1e1335e3716b52a2b74b739a9a9744f",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "SE-NEW-BUSINESS-001-S1",
+      "url": "https://www.iren.com/investors/news",
+      "observed_at": "2026-12-01T14:01:16.602Z",
+      "status": 200,
+      "bytes": 162871,
+      "sha256": "74476bf4ed3342d14944c1706b661fc5538b0a24b326d86595a0ddb0c45ff8b6",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-CML-001",
+      "url": "https://structevidence.com/api/gaps/OEG-CML-001",
+      "observed_at": "2026-12-01T14:01:16.602Z",
+      "status": 200,
+      "bytes": 1749,
+      "sha256": "575e02f4dd1eb55fd9c27e899edec4c856408241129deb494975ec6b350b3205",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-CML-002",
+      "url": "https://structevidence.com/api/gaps/OEG-CML-002",
+      "observed_at": "2026-12-01T14:01:16.602Z",
+      "status": 200,
+      "bytes": 1759,
+      "sha256": "a8f84e449012a27fd23e3387bed2f70dfb9e4ff98bd18e6441690db4ab4d77a5",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-BESS-001",
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-001",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "bytes": 1715,
+      "sha256": "3ac2bd40436a56cedb4485ef900763f8f42924e92373c036e1665215efa6531b",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-BESS-002",
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-002",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "bytes": 2375,
+      "sha256": "50ea1be59240d5131977c9d01b41591d2084d48da074ea35ab92565ed172faf4",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-ONC-001",
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-001",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "bytes": 2008,
+      "sha256": "aa9a8fb647ce9d5b581384ba12359f52b5caa10863135197db5a5d7b1eb485db",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "OEG-ONC-002",
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-002",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "bytes": 2220,
+      "sha256": "c8615f815d396f3847a3951cc1d433d5cad0f461b4c7e1cce37b10364add3ab5",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "citation",
+      "url": "https://thuthuatai.net/anthropic-900-ty-junk-bond/",
+      "observed_at": "2026-12-01T14:01:16.605Z",
+      "status": 200,
+      "bytes": 113584,
+      "sha256": "161688dc644f6df72bdeeee33d120c405378372de0dbd16df9c7e048e9b7acb3",
+      "raw_bytes_archived": false
+    },
+    {
+      "id": "heron",
+      "url": "https://heronpower.com/news-stories/vantage-and-heron-power-electronics-announce-gigawatt-scale-agreement",
+      "observed_at": "2026-12-01T14:02:17.626Z",
+      "status": 200,
+      "bytes": 27603,
+      "sha256": "fa1220d797f6c17db0dd5ffc69dbb1b7dd97e9d3499925a8a81da50c04022682",
+      "raw_bytes_archived": false
+    }
+  ],
+  "feed_items": 0,
+  "material_change_records": 2,
+  "complete_30_day_coverage": false
+}
