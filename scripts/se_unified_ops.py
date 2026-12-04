@@ -255,6 +255,21 @@ def _date_from_timestamp(value: str) -> dt.date:
     return dt.date.fromisoformat(value[:10])
 
 
+def adapt_archived_envision_event(record: dict[str, Any], root: Path) -> dict[str, Any]:
+    """Validate the archived event through its existing source capture, without rewriting it."""
+    if record.get("event_id") != "CML-PDRE-001-EV-ENVISION-20261108-001" or "snapshot_file" in record:
+        return record
+    source = record["source_refs"][0]
+    snapshot = Path("rdl/research/records/CML-PDRE-001-ENVISION-2026-11-10/sources/envision-prnewswire-20261102.snapshot.json")
+    raw = (root / snapshot).read_bytes()
+    if hashlib.sha256(raw).hexdigest() != source["capture_sha256"] or json.loads(raw)["source_url"] != source["url"]:
+        raise GateBlocked("archived Envision capture identity check failed")
+    stop = record["historical_transition"]["previous_recorded_state"]
+    return dict(record, original_url=source["url"], snapshot_file=str(snapshot),
+                snapshot_sha256=source["capture_sha256"], verification_status="PRIMARY_SOURCE_READ",
+                old_stop=stop, candidate_stop=stop, classifications=["NEW_EVENT", "NO_STATE_CHANGE"])
+
+
 def validate_event_record(event: dict[str, Any]) -> None:
     if event.get("schema_version") == "se-information-event-v1":
         required = {
@@ -581,7 +596,7 @@ def run_orchestrator(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str
 
         event_records = []
         for path in sorted(root.glob("cases/*/events/*/index.json")):
-            record = json.loads(path.read_text(encoding="utf-8"))
+            record = adapt_archived_envision_event(json.loads(path.read_text(encoding="utf-8")), root)
             validate_event_record(record)
             event_records.append(record)
         publication_receipts = {}

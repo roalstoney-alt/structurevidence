@@ -1,0 +1,13 @@
+.lr-nav{max-width:72rem;margin:auto;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;align-items:center;gap:.75rem 1.5rem}
+.lr-nav a{color:inherit;text-underline-offset:.2em}
+.lr-nav a:first-child{font-weight:700;margin-inline-end:auto}
+.lr-main{max-width:72rem;margin:auto;padding:clamp(1.25rem,5vw,4rem);overflow-wrap:anywhere}
+.lr-main h1{font-size:clamp(2rem,5vw,4rem);letter-spacing:-.035em;line-height:1.05;margin-block:.25em}
+.lr-main h2{font-size:1.15rem;line-height:1.3}
+.lr-lead{font-size:clamp(1.05rem,2vw,1.35rem);max-width:52ch}
+.lr-programs,.lr-boundary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,16rem),1fr));gap:1rem;margin-block:2rem}
+.lr-programs{padding:0;list-style:none}
+.lr-programs li,.lr-boundary section{border:1px solid currentColor;border-radius:.7rem;padding:1rem 1.25rem}
+.lr-programs a{font-weight:700}
+.lr-programs p,.lr-boundary p{margin-block:.5rem}
+.lr-main a:focus-visible,.lr-nav a:focus-visible,.lr-main summary:focus-visible{outline:2px solid currentColor;outline-offset:.25rem}
