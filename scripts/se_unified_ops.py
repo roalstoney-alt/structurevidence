@@ -511,6 +511,14 @@ def render_report(run: dict[str, Any], candidate: dict[str, Any], cross_project:
         "- next checkpoint: next bounded run at the existing single 22:00 Asia/Singapore trigger",
         "- confirmed platform connectivity: X automatic publication paused; no write interface called",
     ]
+    if "aev" in run:
+        aev = run["aev"]
+        lines += ["", "## Autonomous evidence verification", "",
+                  f"- Research execution: {canonical_json(aev['research_execution'])}",
+                  f"- Conclusion validity: {canonical_json(aev['conclusion_validity'])}",
+                  f"- Website publication: {aev['publication']}",
+                  f"- Independent production readback: {aev['production_readback']}",
+                  f"- Report delivery: {aev['delivery']}"]
     return "\n".join(lines) + "\n"
 
 
@@ -521,6 +529,8 @@ def run_orchestrator(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str
     baseline_sha = args.baseline_sha or config["baseline_main_sha"]
     run = new_run(date_sgt, baseline_sha)
     state_root = Path(os.environ.get("SE_OPS_STATE_DIR", root / "data/ops/se"))
+    if getattr(args, "aev_output", None) and state_root.resolve().is_relative_to(root):
+        raise GateBlocked("AEV requires a separate SE_OPS_STATE_DIR outside the public checkout")
     run_file = state_root / "runs" / f"{date_sgt}.json"
     candidate_file = state_root / "x-candidates" / f"{date_sgt}.json"
     ledger = state_root / "ledger.jsonl"
@@ -579,6 +589,28 @@ def run_orchestrator(args: argparse.Namespace) -> tuple[dict[str, Any], dict[str
         else:
             run["pipeline"]["cases"] = "BLOCKED"
             run["alerts"].append({"code": "SOURCE_BLOCKED_NEW", "dedupe_key": f"CASE_REVIEW_MISSING:{date_sgt}", "detail": "No validated daily review-input bundle exists."})
+
+        if aev_output := getattr(args, "aev_output", None):
+            if __package__:
+                from . import se_aev as aev
+            else:
+                import se_aev as aev
+            try:
+                result = aev.run_cycle(
+                    root, Path(aev_output) / date_sgt, run,
+                    fetch=aev.live.fetch_https if getattr(args, "aev_fetch", False) else None,
+                    select=getattr(args, "aev_claim", None),
+                    research_input=getattr(args, "aev_research_input", None),
+                )
+                run["aev"] = {key: result[key] for key in (
+                    "research_execution", "conclusion_validity", "publication", "production_readback", "delivery")}
+                run["aev"]["cycle_sha256"] = aev.live.digest(aev.live.canonical(result))
+            except (ValueError, TypeError, KeyError, OSError, aev.subprocess.SubprocessError):
+                run["aev"] = {"research_execution": {"CHECK_FAILED": 1}, "conclusion_validity": {},
+                              "publication": "BLOCKED", "production_readback": "NOT_ATTEMPTED",
+                              "delivery": "UNVERIFIED"}
+                run["alerts"].append({"code": "AEV_VALIDATION_BLOCKED", "dedupe_key": f"AEV:{date_sgt}",
+                                      "detail": "AEV input, validation or offline staging failed."})
 
         cross_project: dict[str, Any] = {}
         cross_path_value = args.cross_project_status or os.environ.get("SE_CROSS_PROJECT_STATUS")
@@ -646,7 +678,15 @@ def main() -> int:
     parser.add_argument("--baseline-sha")
     parser.add_argument("--cross-project-status")
     parser.add_argument("--mode", choices=("report-only", "dry-run"), default="report-only")
+    parser.add_argument("--aev-output", help="Private, external directory for the offline AEV cycle")
+    parser.add_argument("--aev-fetch", action="store_true", help="Read the registered public source URLs")
+    parser.add_argument("--aev-claim", action="append", help="Limit the offline AEV run to a frozen claim")
+    parser.add_argument("--aev-research-input", type=Path, help="Private, external staged research packet")
     args = parser.parse_args()
+    if (args.aev_fetch or args.aev_claim or args.aev_research_input) and not args.aev_output:
+        parser.error("AEV options require --aev-output")
+    if args.aev_fetch and args.date and args.date != dt.datetime.now(SGT).date().isoformat():
+        parser.error("live AEV source checks cannot fill a historical period")
     run, _ = run_orchestrator(args)
     print(canonical_json({"run_id": run["run_id"], "outcome": run["outcome"], "x_result": run["x"]["result"]}))
     return 0 if run["outcome"] in {"PASS", "PARTIAL"} else 2

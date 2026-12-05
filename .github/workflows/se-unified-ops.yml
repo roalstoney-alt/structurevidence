@@ -12,6 +12,10 @@ on:
       date_sgt:
         description: Scheduled Asia/Singapore date (YYYY-MM-DD)
         required: true
+      aev_preview:
+        description: Include the offline AEV evidence check (read-only)
+        type: boolean
+        default: false
 
 concurrency:
   group: se-unified-ops-${{ inputs.date_sgt }}
@@ -27,6 +31,7 @@ jobs:
       SE_DATE_SGT: ${{ inputs.date_sgt }}
       SE_RUN_MODE: ${{ inputs.mode }}
       SE_OPS_STATE_DIR: ${{ runner.temp }}/se-ops
+      SE_AEV_PREVIEW: ${{ inputs.aev_preview }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         with:
@@ -35,9 +40,15 @@ jobs:
         with:
           python-version: '3.12'
       - name: Regression tests
-        run: python -m unittest scripts.test_se_unified_ops scripts.test_se_live_research
+        run: python -m unittest scripts.test_se_unified_ops scripts.test_se_live_research scripts.test_se_aev
       - name: Execute bounded workflow
-        run: python scripts/se_unified_ops.py --mode "$SE_RUN_MODE" --date "$SE_DATE_SGT" --baseline-sha "$(git rev-parse HEAD)"
+        run: |
+          aev_args=()
+          if [[ "$SE_AEV_PREVIEW" == true ]]; then
+            aev_args=(--aev-output "$RUNNER_TEMP/se-aev" --aev-fetch)
+          fi
+          python scripts/se_unified_ops.py --mode "$SE_RUN_MODE" --date "$SE_DATE_SGT" \
+            --baseline-sha "$(git rev-parse HEAD)" "${aev_args[@]}"
       - name: Export public-safe handoff receipt
         run: |
           python scripts/se_live_research.py handoff \

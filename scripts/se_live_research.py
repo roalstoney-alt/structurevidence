@@ -41,6 +41,10 @@ RECORD_FIELDS = {
     "id", "kind", "permission", "visibility", "title", "summary", "limitations",
     "event_at", "observed_at", "knowledge_cutoff", "sources", "supersedes",
 }
+AEV_FIELDS = {"claim_id", "subject", "verdict", "coverage", "independence", "policy_sha256",
+              "alternative", "falsifier", "next_step"}
+AEV_VERDICTS = {"SUPPORTED_AS_ATTRIBUTED", "QUALIFIED", "CONTRADICTED", "FALSIFIED",
+                "INSUFFICIENT_EVIDENCE", "UNVERIFIED_HYPOTHESIS"}
 PILLARS = {
     "market-structure": ("Market structure", "Observe venue access, liquidity and the timing of market activity.", "Program registered. The Nasdaq 23/5 study is awaiting a verified first session."),
     "value-migration": ("Value migration", "Explore how economic value moves between activities when costs or constraints change.", "Proposed. No execution receipt for SE-VMR-001 is verified."),
@@ -93,7 +97,7 @@ def public_url(value):
 
 
 def validate_record(row):
-    if not isinstance(row, dict) or row.keys() != RECORD_FIELDS:
+    if not isinstance(row, dict) or row.keys() not in (RECORD_FIELDS, RECORD_FIELDS | {"aev"}):
         raise ValueError("projection has missing or unexpected fields")
     if not ID.fullmatch(row["id"]) or row["visibility"] != "PUBLIC":
         raise ValueError("record identity or visibility is invalid")
@@ -101,6 +105,18 @@ def validate_record(row):
         raise ValueError("only the matching P0 and P1 kinds are eligible")
     for field, limit in (("title", 120), ("summary", 800), ("limitations", 500)):
         public_text(row[field], limit)
+    if "aev" in row:
+        aev = row["aev"]
+        if (aev.keys() != AEV_FIELDS or not re.fullmatch(r"[a-z0-9-]{3,64}", aev["claim_id"])
+                or not re.fullmatch(r"[A-Z0-9-]{3,64}", aev["subject"])
+                or not SHA.fullmatch(aev["policy_sha256"]) or aev["verdict"] not in AEV_VERDICTS
+                or aev["coverage"] not in {"COMPLETE_FOR_REGISTERED_SCOPE", "INCOMPLETE", "NOT_APPLICABLE"}
+                or aev["independence"] != "EMPIRICAL_INDEPENDENCE_NOT_ESTABLISHED"
+                or (row["permission"] == "P1") != (aev["verdict"] == "UNVERIFIED_HYPOTHESIS")
+                or (row["kind"] == "OPERATIONAL_STATUS") != (aev["verdict"] == "INSUFFICIENT_EVIDENCE")):
+            raise ValueError("invalid autonomous research projection")
+        for field in ("alternative", "falsifier", "next_step"):
+            public_text(aev[field], 420)
     observed = checked_time(row["observed_at"])
     if checked_time(row["knowledge_cutoff"]) > observed:
         raise ValueError("knowledge cutoff exceeds observation time")
@@ -136,6 +152,8 @@ def validate_record(row):
 
 def verify_review(row, approval):
     validate_record(row)
+    if "aev" in row:
+        raise ValueError("autonomous records must come from the deterministic research path")
     expected = {
         "schema": "se-live-owner-review-v1",
         "reviewer": OWNER,
@@ -256,12 +274,27 @@ def website_files(root, records):
         predecessor = row["supersedes"]
         correction = (f'<p><a href="../{predecessor["record_id"]}/">Earlier record</a><br>'
                       f'SHA-256 <code>{predecessor["sha256"]}</code></p>' if predecessor else "")
+        aev = row.get("aev")
+        assessment = ""
+        if aev:
+            assessment = (
+                f'<p>Claim <code>{escape(aev["claim_id"])}</code> · '
+                f'{escape(aev["verdict"].replace("_", " ").title())}</p>'
+                f'<p>Coverage: {escape(aev["coverage"].replace("_", " ").lower())}. '
+                'Independent empirical confirmation has yet to be established.</p>'
+                f'<p>Evidence cutoff {escape(row["knowledge_cutoff"])}.</p>'
+                f'<dl><dt>Competing explanation</dt><dd>{escape(aev["alternative"])}</dd>'
+                f'<dt>What would change this conclusion?</dt><dd>{escape(aev["falsifier"])}</dd>'
+                f'<dt>Next check</dt><dd>{escape(aev["next_step"])}</dd></dl>'
+                f'<p><a href="/research/aev-policy-v1.json">Frozen verification policy</a> · '
+                f'<code>{aev["policy_sha256"]}</code></p>'
+            )
         kind = "Unverified hypothesis" if row["permission"] == "P1" else row["kind"].replace("_", " ").capitalize()
         put(path, row["title"], row["title"], (
             f'<p data-record-id="{record_id}">{kind}</p><p>{escape(row["summary"])}</p>'
             f'<p>Event time {escape(row["event_at"] or "Unknown")}. Observed {escape(row["observed_at"])}.</p>'
             f'<p><a href="index.json">Structured record</a> · SHA-256 <code>{digest(canonical(row))}</code></p>'
-            f'<ul>{source_links}</ul>{correction}'),
+            f'<ul>{source_links}</ul>{assessment}{correction}'),
             boundary("See the timestamped record and source roles.", "P1 entries remain unverified.",
                      "Accepted conclusion is maintained separately.", row["limitations"],
                      "See the relevant program for experimental status.",
@@ -309,6 +342,10 @@ def verify_predecessor(row, records):
     if (not predecessor or digest(canonical(predecessor)) != reference["sha256"]
             or checked_time(predecessor["observed_at"]) >= checked_time(row["observed_at"])):
         raise ValueError("correction must bind an earlier record and its exact digest")
+    if "aev" in row:
+        older = predecessor.get("aev", {})
+        if any(row["aev"][key] != older.get(key) for key in ("claim_id", "subject")):
+            raise ValueError("correction cannot cross a research claim")
 
 
 def stage(root, output, candidate_path, approval_path):
@@ -323,18 +360,26 @@ def stage(root, output, candidate_path, approval_path):
         raise ValueError("same record identity has different bytes")
     verify_predecessor(row, records)
     records[row["id"]] = row
+    return stage_projection(root, output, records, [row["id"]], content_sha)
+
+
+def stage_projection(root, output, records, record_ids, content_sha, *, autonomous=False):
+    record_id = record_ids[-1]
     files = website_files(root, records)
     # Stage only the daily projection. Program pages and protocols have their own reviewed source.
     files = {rel: data for rel, data in files.items() if rel.startswith("research/daily/")}
-    manifest = canonical({
-        "schema": "se-live-research-stage-v1",
-        "state": "STAGED_FOR_RELEASE_REVIEW",
-        "record_id": row["id"],
+    metadata = {
+        "schema": "se-live-research-stage-v2" if autonomous else "se-live-research-stage-v1",
+        "state": "STAGED_AEV_OFFLINE" if autonomous else "STAGED_FOR_RELEASE_REVIEW",
+        "record_id": record_id,
         "content_sha256": content_sha,
         "files": {rel: digest(data) for rel, data in sorted(files.items())},
-    })
+    }
+    if autonomous:
+        metadata["new_records"] = record_ids
+    manifest = canonical(metadata)
     output.mkdir(parents=True, exist_ok=True)
-    target = output / row["id"]
+    target = output / record_id
     if target.exists():
         if (target / "manifest.json").read_bytes() != manifest:
             raise ValueError("staged record identity already exists with different bytes")
@@ -362,9 +407,14 @@ def verify_stage(bundle, expected_manifest_sha):
         raise ValueError("manifest digest differs from the trusted handoff")
     manifest = read_json(bundle / "manifest.json")
     record_id = manifest["record_id"]
-    if (manifest.get("schema") != "se-live-research-stage-v1" or not ID.fullmatch(record_id)
-            or manifest["state"] != "STAGED_FOR_RELEASE_REVIEW"):
+    schema = manifest.get("schema")
+    states = {"se-live-research-stage-v1": "STAGED_FOR_RELEASE_REVIEW",
+              "se-live-research-stage-v2": "STAGED_AEV_OFFLINE"}
+    if schema not in states or manifest["state"] != states[schema] or not ID.fullmatch(record_id):
         raise ValueError("unexpected release manifest")
+    ids = manifest["new_records"] if schema == "se-live-research-stage-v2" else [record_id]
+    if not ids or len(ids) != len(set(ids)) or ids[-1] != record_id or any(not ID.fullmatch(i) for i in ids):
+        raise ValueError("invalid staged record identities")
     record_path = f"research/daily/records/{record_id}/index.json"
     if (manifest["files"].get(record_path) != manifest["content_sha256"]
             or not {"research/daily/index.html", "research/daily/feed.json", record_path,
@@ -379,6 +429,16 @@ def verify_stage(bundle, expected_manifest_sha):
             if file.is_symlink() or not file.resolve().is_relative_to(bundle.resolve()) or digest(file.read_bytes()) != sha:
                 raise ValueError("release body or mirror digest mismatch")
             expected_paths.add(name)
+    for identity in ids:
+        stem = f"research/daily/records/{identity}/index"
+        if any(stem + ext not in expected_paths for ext in (".json", ".html")):
+            raise ValueError("new record is missing its public projection")
+        row = read_json(bundle / (stem + ".json"))
+        validate_record(row)
+        if row["id"] != identity or (schema == "se-live-research-stage-v2" and "aev" not in row):
+            raise ValueError("new record has an unrelated identity")
+        if f'data-record-id="{identity}"'.encode() not in (bundle / (stem + ".html")).read_bytes():
+            raise ValueError("new record marker missing")
     actual_paths = {str(file.relative_to(bundle)) for file in bundle.rglob("*") if file.is_file() or file.is_symlink()}
     if actual_paths != expected_paths:
         raise ValueError("bundle contains missing or unexpected files")
@@ -430,8 +490,9 @@ def verify_live(bundle, manifest_sha, deployment_id, commit, fetch=fetch_https):
         body = fetch(f"{PUBLIC_ROOT}/{public_path}")
         if digest(body) != sha:
             raise ValueError(f"stale or different production body: {rel}")
-        if rel == f"research/daily/records/{record_id}/index.html":
-            if f'data-record-id="{record_id}"'.encode() not in body:
+        if rel.startswith("research/daily/records/") and rel.endswith("/index.html"):
+            identity = rel.split("/")[3]
+            if f'data-record-id="{identity}"'.encode() not in body:
                 raise ValueError("expected production record marker missing")
     return {
         "schema": "se-live-public-readback-v1", "website_publication": "PUBLISHED_VERIFIED",
@@ -443,12 +504,19 @@ def verify_live(bundle, manifest_sha, deployment_id, commit, fetch=fetch_https):
 
 def write_once(output, data):
     output.parent.mkdir(parents=True, exist_ok=True)
+    fd, temporary = tempfile.mkstemp(dir=output.parent, prefix=".se-record-")
     try:
-        with output.open("xb") as handle:
+        with os.fdopen(fd, "wb") as handle:
             handle.write(data)
-    except FileExistsError:
-        if output.is_symlink() or output.read_bytes() != data:
-            raise ValueError("artifact identity collision")
+            handle.flush()
+            os.fsync(handle.fileno())
+        try:
+            os.link(temporary, output)
+        except FileExistsError:
+            if output.is_symlink() or output.read_bytes() != data:
+                raise ValueError("artifact identity collision")
+    finally:
+        os.unlink(temporary)
 
 
 def export_handoff(run_path, ledger_path, output):
