@@ -1,0 +1,60 @@
+{
+  "aev": {
+    "alternative": "System-status messages, testing and a different venue’s prints can appear without trading in Nasdaq’s new session.",
+    "claim_id": "mos-launch-plan",
+    "coverage": "COMPLETE_FOR_REGISTERED_SCOPE",
+    "falsifier": "A later authoritative launch notice changing or withdrawing the schedule revises the planning conclusion. Actual T0 requires the separate frozen live-print gate.",
+    "independence": "EMPIRICAL_INDEPENDENCE_NOT_ESTABLISHED",
+    "next_step": "Check later exchange and SIP notices. Verify session activity with a venue-identified eligible print and official operational proof.",
+    "policy_sha256": "704da15645be838f2a0ba674637c5da0d1587b13ff1f4263e39597aa54555ea8",
+    "subject": "MOS-SE-235-001",
+    "verdict": "QUALIFIED"
+  },
+  "event_at": null,
+  "id": "lr-aev-6ef0757fd58ebf63733c9385c2a786cc007b3db6",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-05T01:56:30.044303+00:00",
+  "limitations": "Bounded check of the registered sources. Source attestations establish what was stated. Source coverage and underlying empirical confirmation are separate. Accepted case state is recorded elsewhere.",
+  "observed_at": "2026-12-05T01:56:30.045791+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T01:56:19.406357+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "159c45ffb8578a549a355b65dd3bf3d9a3183b1628ef42e7a5513a07e33fd8e2",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+    },
+    {
+      "depends_on": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      ],
+      "retrieved_at": "2026-12-05T01:56:20.980042+00:00",
+      "role": "DEPENDENT",
+      "sha256": "c298b87724d79bac368e168a8598f408a57ee5a01c5b3ce2c6b863d85f381bfc",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-72"
+    },
+    {
+      "depends_on": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      ],
+      "retrieved_at": "2026-12-05T01:56:29.050476+00:00",
+      "role": "DEPENDENT",
+      "sha256": "b7e21d2f8df028839f3d5298cffe1e804852a78de6bd2f393d789c8378a84c5c",
+      "url": "https://www.nasdaq.com/23-5-trading"
+    },
+    {
+      "depends_on": [
+        "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77"
+      ],
+      "retrieved_at": "2026-12-05T01:56:30.044303+00:00",
+      "role": "DEPENDENT",
+      "sha256": "f4821cd629a06f836ee67ef62103c8b84d6828355799582aa66e8e03a30a614d",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-08/html/2026-20605.htm"
+    }
+  ],
+  "summary": "The registered public source supports the attributed statement, with a qualification. Nasdaq alerted participants to a planned December 6, 2026 US Eastern night-session launch.",
+  "supersedes": null,
+  "title": "Nasdaq’s planned overnight session",
+  "visibility": "PUBLIC"
+}

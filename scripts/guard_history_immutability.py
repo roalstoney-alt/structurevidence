@@ -28,6 +28,12 @@ PATTERNS = (
     "release/SE-IREN-TRACKER-PUBLIC-MVP-001/PUBLICATION_RECEIPT*.json",
     "cases/ekn-necessity/case.md",
     "docs/cases/ekn-necessity/case.md",
+    "research/daily/records/*/index.*",
+    "docs/research/daily/records/*/index.*",
+    "research/market-structure/mos-se-235-001/protocol-v*.json",
+    "docs/research/market-structure/mos-se-235-001/protocol-v*.json",
+    "research/aev-policy-v*.json",
+    "docs/research/aev-policy-v*.json",
 )
 IDENTITY_PATTERNS = {
     "review": ("data/case-watch/reviews/*.json", "cases/*/search-review-*.json"),

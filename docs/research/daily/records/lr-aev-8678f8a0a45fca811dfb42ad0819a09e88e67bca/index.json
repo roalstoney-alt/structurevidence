@@ -1,0 +1,25 @@
+{
+  "aev": {
+    "alternative": "Coverage changes, venue composition or calendar effects could account for an apparent difference.",
+    "claim_id": "mos-h1",
+    "coverage": "NOT_APPLICABLE",
+    "falsifier": "Use matched intervals and the frozen coverage and evaluation conditions. Insufficient coverage leaves the hypothesis untested.",
+    "independence": "EMPIRICAL_INDEPENDENCE_NOT_ESTABLISHED",
+    "next_step": "Collect licensed venue-identified quotes and prints for T0 and the frozen comparison windows.",
+    "policy_sha256": "704da15645be838f2a0ba674637c5da0d1587b13ff1f4263e39597aa54555ea8",
+    "subject": "MOS-SE-235-001",
+    "verdict": "UNVERIFIED_HYPOTHESIS"
+  },
+  "event_at": null,
+  "id": "lr-aev-8678f8a0a45fca811dfb42ad0819a09e88e67bca",
+  "kind": "UNVERIFIED_HYPOTHESIS",
+  "knowledge_cutoff": "2026-12-05T01:56:30.048929+00:00",
+  "limitations": "Bounded check of the registered sources. Source attestations establish what was stated. Source coverage and underlying empirical confirmation are separate. Accepted case state is recorded elsewhere.",
+  "observed_at": "2026-12-05T01:56:30.048929+00:00",
+  "permission": "P1",
+  "sources": [],
+  "summary": "Venue-identified QQQ and IBIT trading activity in the new session may differ from comparable prelaunch overnight activity.",
+  "supersedes": null,
+  "title": "Hypothesis on overnight trading activity",
+  "visibility": "PUBLIC"
+}

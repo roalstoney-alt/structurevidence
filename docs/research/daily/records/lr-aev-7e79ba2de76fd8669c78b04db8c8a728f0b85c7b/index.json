@@ -1,0 +1,42 @@
+{
+  "aev": {
+    "alternative": "A manufacturer launch and a future delivery expectation do not establish named customer acceptance or measured field operation.",
+    "claim_id": "sodium-launch",
+    "coverage": "COMPLETE_FOR_REGISTERED_SCOPE",
+    "falsifier": "An issuer correction changes the attributed launch record. Independently scoped commissioning and acceptance evidence addresses the downstream gap.",
+    "independence": "EMPIRICAL_INDEPENDENCE_NOT_ESTABLISHED",
+    "next_step": "Check an owner or operator record naming the site, exact system, operating interval and acceptance criteria.",
+    "policy_sha256": "704da15645be838f2a0ba674637c5da0d1587b13ff1f4263e39597aa54555ea8",
+    "subject": "SE-BESS-SODIUM-001",
+    "verdict": "QUALIFIED"
+  },
+  "event_at": null,
+  "id": "lr-aev-7e79ba2de76fd8669c78b04db8c8a728f0b85c7b",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-05T01:56:30.493885+00:00",
+  "limitations": "Bounded check of the registered sources. Source attestations establish what was stated. Source coverage and underlying empirical confirmation are separate. Accepted case state is recorded elsewhere.",
+  "observed_at": "2026-12-05T01:56:30.501612+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T01:56:30.411423+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [
+        "https://www.catl.com/en/news/6861.html"
+      ],
+      "retrieved_at": "2026-12-05T01:56:30.493885+00:00",
+      "role": "DEPENDENT",
+      "sha256": "a84c97f8c99a5b8a01ff2cd6969af576caca1944138c7cc7ecb79942e6fcdf54",
+      "url": "https://www.catl.com/en/news/6812.html"
+    }
+  ],
+  "summary": "The registered public source supports the attributed statement, with a qualification. CATL announced its TENER Sodium storage system in June 2026.",
+  "supersedes": null,
+  "title": "CATL’s TENER Sodium launch",
+  "visibility": "PUBLIC"
+}

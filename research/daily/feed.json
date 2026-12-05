@@ -1,0 +1,29 @@
+{
+  "records": [
+    {
+      "event_at": null,
+      "id": "lr-aev-7e79ba2de76fd8669c78b04db8c8a728f0b85c7b",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-05T01:56:30.501612+00:00",
+      "sha256": "67166ee17113fac059c5b988fe0b9a5c176d25e7b6bab9aa50cd5ead8d5d46ac",
+      "url": "https://structurevidence.org/research/daily/records/lr-aev-7e79ba2de76fd8669c78b04db8c8a728f0b85c7b/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-aev-8678f8a0a45fca811dfb42ad0819a09e88e67bca",
+      "kind": "UNVERIFIED_HYPOTHESIS",
+      "observed_at": "2026-12-05T01:56:30.048929+00:00",
+      "sha256": "3f8c34d71a7a1c0748a1ffb6e9dda9a42498851b8c2de007a91eece46fd2dc79",
+      "url": "https://structurevidence.org/research/daily/records/lr-aev-8678f8a0a45fca811dfb42ad0819a09e88e67bca/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-aev-6ef0757fd58ebf63733c9385c2a786cc007b3db6",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-05T01:56:30.045791+00:00",
+      "sha256": "740ac52472444fd3df38b4afe4b50055e5481d30b27e50e7e9e11f0fdd70153b",
+      "url": "https://structurevidence.org/research/daily/records/lr-aev-6ef0757fd58ebf63733c9385c2a786cc007b3db6/"
+    }
+  ],
+  "schema": "se-live-research-feed-v1"
+}
