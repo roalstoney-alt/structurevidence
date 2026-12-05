@@ -2,6 +2,14 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2026-12-05",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-05T04:14:48.306276+00:00",
+      "sha256": "c3404722b0923b5b90a96e3e843eb0a834e8c7997fce9d9bda42e0d1d6044ee1",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-05/"
+    },
+    {
+      "event_at": null,
       "id": "lr-aev-7e79ba2de76fd8669c78b04db8c8a728f0b85c7b",
       "kind": "PUBLIC_OBSERVATION",
       "observed_at": "2026-12-05T01:56:30.501612+00:00",
