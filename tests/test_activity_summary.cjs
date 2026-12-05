@@ -47,7 +47,7 @@ async function renderResearch(data) {
   const research = JSON.parse(fs.readFileSync('research/daily/feed.json','utf8'));
   const later = {id:'lr-next-coverage',url:'https://structurevidence.org/research/daily/records/lr-next-coverage/'};
   const live = await renderResearch({...research, records:[later,...research.records]});
-  assert.equal(live.count.textContent, '5');
+  assert.equal(live.count.textContent, String(research.records.length + 1));
   assert.equal(live.latest.href, '/research/daily/records/lr-next-coverage/');
   const invalid = await renderResearch({...research, records:[{...later,url:'https://example.org/'}]});
   assert.equal(invalid.latest.textContent, 'Last verified research record');
