@@ -1,0 +1,43 @@
+{
+  "event_at": null,
+  "id": "lr-research-closeout-2026-12-05",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-05T05:23:08.721657+00:00",
+  "limitations": "The Heze report is supplier-attributed. Independent operator acceptance and sustained operation of the exact subsystem remain unverified in this review. The checked sources do not establish a commissioned CATL TENER Sodium customer site. The reviewed public SE-VMR-001 material contains no executable frozen protocol or authenticated run receipt. Formal case states remain unchanged.",
+  "observed_at": "2026-12-05T05:23:40.654081+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T05:23:05.034595+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "fbd63fe8032fc5e202c99cf1c53e231b95df8dd06b47f4a234702903a7de4bb9",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T05:23:03.070043+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T05:23:03.112159+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-05T05:23:03.076293+00:00",
+      "role": "PRIMARY",
+      "sha256": "f6a13fad38b77262a3b7d48b4415f7c394d6888feea435be3423ed63cc605dda",
+      "url": "https://structurevidence.org/research/value-migration/"
+    }
+  ],
+  "summary": "BENAN reported grid-connection commissioning on 21 October for its 2.5 MW / 5 MWh sodium-ion subsystem at Heze Puyuan. The 200 MW / 400 MWh figure describes the mixed station. CATL’s TENER Sodium disclosure concerns a different product. The Anthropic case is publicly visible with formal activation pending. SE-VMR-001 remains proposed in the public registry.",
+  "supersedes": null,
+  "title": "Named-site evidence and research status · 5 December 2026",
+  "visibility": "PUBLIC"
+}

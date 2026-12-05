@@ -2,6 +2,14 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-research-closeout-2026-12-05",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-05T05:23:40.654081+00:00",
+      "sha256": "96ee33804f59629280aed51323d82c17c7955647c4d1d8dc9d29045cdcfc6c13",
+      "url": "https://structurevidence.org/research/daily/records/lr-research-closeout-2026-12-05/"
+    },
+    {
+      "event_at": null,
       "id": "lr-coverage-2026-12-05",
       "kind": "OPERATIONAL_STATUS",
       "observed_at": "2026-12-05T04:14:48.306276+00:00",
