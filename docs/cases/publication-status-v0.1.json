@@ -1,0 +1,185 @@
+{
+  "schema_version": "SE-PUBLICATION-OBSERVATION-v1",
+  "observed_at": "2026-12-05T05:06:08+00:00",
+  "deployed_sha": "7c44cafd768292474d360bd6da7926bf72bbe780",
+  "pages_deployment_id": 8303844949,
+  "pages_status_id": 24006858138,
+  "events": [
+    {
+      "event_id": "CML-PDRE-001-EV-ENVISION-20261108-001",
+      "canonical_url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/",
+      "record_url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/",
+        "http_status": 200,
+        "body_sha256": "2281616777b2982ce5c10ad9a5835141bb11d0f0e3bee7de2deb06d085c4115c"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "36108ac9dd9d58cc80f58811ba9f490ce9f2ea1988b27ff369bd6a1a80353150"
+      },
+      "historical_status": null,
+      "current_visibility": "PUBLIC_BYTES_VERIFIED"
+    },
+    {
+      "event_id": "SE-EVENT-CML-PDRE-001-20261013-SOLAREDGE-OCP",
+      "canonical_url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/",
+      "record_url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/",
+        "http_status": 200,
+        "body_sha256": "4db090fcab2b974c885a6b736df11ab164d29b2bd333d9bcaae78bc4565c66ac"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "73e8e1c70ae9e89098950cbbc681913a35977ad7fc5a43dc3d59e47becd7f997"
+      },
+      "historical_status": "PENDING_PRODUCTION_VERIFICATION",
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "snapshot": {
+        "url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/snapshot-v1.json",
+        "http_status": 200,
+        "body_sha256": "34fe5c45ce6eb0f9c29521c6ea7a596ce62a93af4607f56619749733385b0950"
+      }
+    },
+    {
+      "event_id": "SE-EVENT-CML-PDRE-001-20261015-SUNGROW-CERTIFICATION",
+      "canonical_url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/",
+      "record_url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/",
+        "http_status": 200,
+        "body_sha256": "0c6b7fcdcb880ce3898aad180f9905ac407ed2d66ba818a686132417a279bc5d"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "e7871b4c68464f6b9362eb06a062fc6c2af2bd5c89aa2e9d48246ec2343d10e1"
+      },
+      "historical_status": "DRAFT_NOT_DEPLOYED",
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "snapshot": {
+        "url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/snapshot-v1.json",
+        "http_status": 200,
+        "body_sha256": "574c58de9d696546fed3f268b9fa02786e4a50ffe4e04616ddd0e06fdaf69f2a"
+      }
+    },
+    {
+      "event_id": "SE-EVENT-CML-PDRE-001-20261021-VANTAGE-HERON",
+      "canonical_url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/",
+      "record_url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/",
+        "http_status": 200,
+        "body_sha256": "2907a4a369bfe69ca7981ff24c3bfeb46cccf053f18f39d872c8ae0633b16ef8"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "31d1c5c189e763ff44df56b132522a3e670843df6908e48992d7787aca0300ef"
+      },
+      "historical_status": null,
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "snapshot": {
+        "url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/snapshot-v1.json",
+        "http_status": 200,
+        "body_sha256": "69b61c5ea87e5adf9ec8e272e8f07c47bceaccc159600be2854952096a73adda"
+      }
+    },
+    {
+      "event_id": "SE-EVENT-IRK-LAB-001-20261016-ECDC-W42",
+      "canonical_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/",
+      "record_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/",
+        "http_status": 200,
+        "body_sha256": "e533e4feea4937f67c4272da40a60d4e98fb3247e2f3159b6d460915e84a907e"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "5f3747653324f62f0df818f6eca63893b42005dcc0d4072cc27dbe3a0605f208"
+      },
+      "historical_status": "PENDING_PRODUCTION_VERIFICATION",
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "snapshot": {
+        "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/snapshot-v1.json",
+        "http_status": 200,
+        "body_sha256": "1ed4847133cbee992f3c7155b20c1746db1910ffe71962d5c68af4bf793c88d8"
+      }
+    },
+    {
+      "event_id": "SE-EVENT-ONC-NSQNSCLC-CN-001-202609-HARMONI",
+      "canonical_url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/",
+      "record_url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/index.json",
+      "page": {
+        "url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/",
+        "http_status": 200,
+        "body_sha256": "62a00ec4c574c50b7cab95ab72eebc70a042109aa87024354d8cc5172dbe1bcb"
+      },
+      "record": {
+        "url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/index.json",
+        "http_status": 200,
+        "body_sha256": "7899850b7e9c873a8aee36bf090329d0edf103142f30ff5c0bf84acd9f329451"
+      },
+      "historical_status": "PENDING_PRODUCTION_VERIFICATION",
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "snapshot": {
+        "url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/snapshot-v1.json",
+        "http_status": 200,
+        "body_sha256": "7f010524e1be1820b65c87b25ebcf3fb93b5d6b25d76fbfc91d053510ab7b6e3"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "SE-AI-COMPUTE-OBLIGATIONS-001",
+      "current_visibility": "PUBLIC_BYTES_VERIFIED",
+      "authorized_scope": "FIRST_PHASE_PAGES_DEPLOYMENT",
+      "formal_activation_status": "OVERLAY_REVIEW_PENDING",
+      "canonical_url": "https://structurevidence.org/cases/anthropic-compute-obligations/",
+      "owner_authorization_url": "https://github.com/roalstoney-alt/structurevidence/pull/97#issuecomment-7077538463",
+      "authorized_head": "a9916b6c6c0795c58bd8664f5bbf19f5bc7cf089",
+      "initial_deployment": {
+        "sha": "0c65ba830e28db694bb627ca6602648f64d4a491",
+        "id": 7977126832,
+        "status_id": 22847199071,
+        "succeeded_at": "2026-11-22T10:03:50Z"
+      },
+      "readbacks": [
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/claims-v0.2.jsonl",
+          "http_status": 200,
+          "body_sha256": "8952849a7841a443daee63052649e61aa1d556919205afa3ad5905edb9f5c2b6"
+        },
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/events-v0.2.jsonl",
+          "http_status": 200,
+          "body_sha256": "f40f00bbe2e0c5ebd193e3d8e0f351d6b449251ea71e83a79fc2e57d83cf0616"
+        },
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/",
+          "http_status": 200,
+          "body_sha256": "54cb99f1cca85b8702a816360992f28fc9dbbfd7ea9c50a1b948a036f3fa2400"
+        },
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/index.json",
+          "http_status": 200,
+          "body_sha256": "5c0aeb946e3c91941691827b3c1761fba3ff365d74c7335959e2c14a02505c4e"
+        },
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/source-registry-public-v0.2.json",
+          "http_status": 200,
+          "body_sha256": "8683e29fe0ceb0b93973db24ba5739fd07af2166fba4b7f00a02a7aac49f41e1"
+        },
+        {
+          "url": "https://structurevidence.org/cases/anthropic-compute-obligations/structured-metadata-v0.2.json",
+          "http_status": 200,
+          "body_sha256": "91c4501af9e6f53f4460ac224b0eccc3bcd33b2d1590c3d195c19a2d76c11144"
+        }
+      ]
+    }
+  ]
+}

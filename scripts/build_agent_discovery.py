@@ -419,46 +419,6 @@ def build_outputs():
     }
     if adapter:
         discovery["versioned_case_adapters"] = [adapter]
-    changes = {
-        "version": "0.1",
-        "generated_at": registry["generated_at"],
-        "changes": [
-            {
-                "id": "CML-PDRE-001-2026-09-20",
-                "type": "STATE_CHANGE",
-                "date": "2026-09-20",
-                "case_id": "CML-PDRE-001",
-                "case_url": "https://structurevidence.org/cases/800vdc/",
-                "previous_state": "R5_FIELD_DEPLOYED_NOT_ESTABLISHED",
-                "new_state": "R5_ARCHITECTURE_FIELD_DEPLOYMENT_EVIDENCE_ACCEPTED_SINGLE_INSTANCE",
-                "why": "Human review accepted one attributable operator record for one named commercial deployment.",
-                "triggering_evidence": "L1-EV-CML-PDRE-001-FIELD-DEPLOYMENT-001",
-                "triggering_evidence_url": "https://structurevidence.org/e/L1-EV-CML-PDRE-001-FIELD-DEPLOYMENT-001/",
-                "qualifying_evidence_added": 1,
-                "unknowns_resolved": 0,
-                "state_changed": True,
-            },
-            {
-                "id": "SE-EVENT-CML-PDRE-001-20261013-SOLAREDGE-OCP",
-                "type": "VERIFIED_EVENT",
-                "date": "2026-10-13",
-                "retrieved_at": "2026-10-15T15:28:53Z",
-                "case_id": "CML-PDRE-001",
-                "case_url": "https://structurevidence.org/cases/800vdc/",
-                "event_url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/",
-                "previous_state": "R5_ARCHITECTURE_FIELD_DEPLOYMENT_EVIDENCE_ACCEPTED_SINGLE_INSTANCE",
-                "new_state": "R5_ARCHITECTURE_FIELD_DEPLOYMENT_EVIDENCE_ACCEPTED_SINGLE_INSTANCE",
-                "why": "A verified technology-showcase announcement is citable even though it does not change the accepted stop.",
-                "triggering_evidence": "SE-SNAPSHOT-CML-PDRE-001-SOLAREDGE-20261013-v1",
-                "triggering_evidence_url": "https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/snapshot-v1.json",
-                "qualifying_evidence_added": 0,
-                "unknowns_resolved": 0,
-                "classifications": ["NEW_EVENT", "NO_STATE_CHANGE"],
-                "state_changed": False,
-            }
-        ],
-        "note": "Verified events are recorded even when the accepted evidence stop does not change. Publication baselines and cosmetic site changes remain distinct.",
-    }
     capabilities = {
         "provider": "StructEvidence",
         "version": "0.1",
@@ -474,7 +434,6 @@ def build_outputs():
         ".well-known/structurevidence.json": compact(discovery),
         "method-contract.json": compact(method_contract()),
         "claims/index.json": compact(index),
-        "changes.json": compact(changes),
         "agent/index.html": agent_html(len(claims)).encode("utf-8"),
         "protocol/state-normalization-v0.1.json": compact(state_normalization(claims)),
         "protocol/state-normalization/schema-v0.1.json": (ROOT / "protocol/state-normalization/schema-v0.1.json").read_bytes(),

@@ -54,12 +54,16 @@ class QuestionEvidenceCommerceProtocolTest(unittest.TestCase):
 
     def test_t_u_public_history_and_changes_feed_remain_append_only(self):
         feed = load("changes.json")
-        self.assertEqual(len(feed["changes"]), 2)
-        self.assertEqual(feed["changes"][0]["id"], "CML-PDRE-001-2026-09-20")
-        self.assertTrue(feed["changes"][0]["state_changed"])
-        self.assertEqual(feed["changes"][1]["type"], "VERIFIED_EVENT")
-        self.assertEqual(feed["changes"][1]["classifications"], ["NEW_EVENT", "NO_STATE_CHANGE"])
-        self.assertFalse(feed["changes"][1]["state_changed"])
+        legacy, verified, *appended = feed["changes"]
+        self.assertTrue(all(row["state_changed"] is False for row in appended))
+        self.assertTrue(all(row["qualifying_evidence_added"] == 0 and row["unknowns_resolved"] == 0
+                            for row in appended))
+        self.assertEqual(len({row["id"] for row in feed["changes"]}), len(feed["changes"]))
+        self.assertEqual(legacy["id"], "CML-PDRE-001-2026-09-20")
+        self.assertTrue(legacy["state_changed"])
+        self.assertEqual(verified["type"], "VERIFIED_EVENT")
+        self.assertEqual(verified["classifications"], ["NEW_EVENT", "NO_STATE_CHANGE"])
+        self.assertFalse(verified["state_changed"])
 
     def test_x_public_claims_and_primitives_are_byte_immutable(self):
         self.assertEqual(changed("claims", "docs/claims"), [])

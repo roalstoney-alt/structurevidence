@@ -276,6 +276,19 @@ def build(root: Path) -> dict:
             'new_qualifying_evidence_count': None,
             'new_counter_evidence_count': None,
         })
+    publication_file = root / 'cases/publication-status-v0.1.json'
+    if publication_file.is_file():
+        observation = load(root, 'cases/publication-status-v0.1.json')
+        for status_row in observation['cases']:
+            row, = [entry for entry in rows if entry['case_id'] == status_row['case_id']]
+            assert status_row['canonical_url'] == 'https://structurevidence.org' + row['canonical_path']
+            assert all(entry['http_status'] == 200 for entry in status_row['readbacks'])
+            row['publication_observation'] = {
+                'observed_at': observation['observed_at'],
+                'current_visibility': status_row['current_visibility'],
+                'formal_activation_status': status_row['formal_activation_status'],
+                'receipt_url': '/cases/publication-status-v0.1.json',
+            }
     rows.sort(key=lambda row: (row['last_material_change'], row['case_id']), reverse=True)
     return {'schema_version': '1.0', 'status_recorded_at': status['status_recorded_at'],
             'timestamp_semantics': {'status_recorded_at': 'Administrative status observation; not a scientific review timestamp.',
@@ -316,6 +329,11 @@ def render_row(row: dict) -> str:
         review += f'<br><small>{esc(period["id"])} · {esc(period["scope"])}</small>'
     if row['latest_review_file']:
         review += f'<br><a href="/{esc(row["latest_review_file"])}">Review record</a>'
+    publication = row.get('publication_observation')
+    if publication:
+        review += (f'<br><small>Website visibility verified. Formal activation: '
+                   f'{esc(publication["formal_activation_status"].replace("_", " ").lower())}. '
+                   f'<a href="{esc(publication["receipt_url"])}">Publication receipt</a></small>')
     public_event = row.get('latest_public_event')
     if public_event:
         boundary = 'canonical state changed' if public_event['state_changed'] else 'canonical state unchanged'

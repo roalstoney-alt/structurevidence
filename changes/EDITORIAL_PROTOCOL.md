@@ -26,3 +26,9 @@ Each `stop-v0.1.html` is an immutable **derived public summary**. The case page 
 - BESS `NOT_ESTABLISHED` does not become `NOT_FOUND_WITHIN_SCOPE` or a proof of absence.
 - Medical trial-group estimates never become a patient-specific probability or a cross-modality ranking. The submission form rejects patient records by instruction and acknowledgement, but human moderation must still screen incoming mail.
 - A newly accepted source appends a new version and change entry. Existing v0.1 records remain accessible.
+
+## Public indexing of already-published events
+
+The change JSON records transitions and verified or source-attributed public events. The change page also retains first-publication baselines. Atom retains existing subscriptions and carries eligible events whose interpretation is outside a required human gate. A factual index entry can link to an already-public event under human review, with that gate intact and zero accepted additions, resolutions and transitions. Live Research observations use the separate daily research feed.
+
+For this projection, the generator reads the existing case event indexes and records, with exact public readback observations in `cases/publication-status-v0.1.json`. It checks original source links and dates, validates preserved snapshot hashes where present, and emits the public projections and mirrors together. Run `python3 scripts/build_public_feed.py` to regenerate them and `python3 scripts/build_public_feed.py --check` to verify the recorded build without moving its timestamp. A website visibility observation leaves scientific review dates and formal publication activation intact.

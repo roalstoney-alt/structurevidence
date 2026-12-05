@@ -1,6 +1,6 @@
 {
   "version": "0.1",
-  "generated_at": "2026-09-29",
+  "generated_at": "2026-12-05T05:11:26Z",
   "changes": [
     {
       "id": "CML-PDRE-001-2026-09-20",
@@ -37,7 +37,180 @@
         "NO_STATE_CHANGE"
       ],
       "state_changed": false
+    },
+    {
+      "id": "CML-PDRE-001-EV-ENVISION-20261108-001",
+      "type": "ATTRIBUTED_EVIDENCE_EVENT",
+      "title": "Envision 800VDC/SST deployment",
+      "date": "2026-11-02",
+      "event_at": "2026-11-02",
+      "published_at": "2026-11-02T07:42:00Z",
+      "retrieved_at": "2026-11-09T21:54:45Z",
+      "case_id": "CML-PDRE-001",
+      "case_url": "https://structurevidence.org/cases/800vdc/",
+      "event_url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/",
+      "public_record_url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/index.json",
+      "triggering_evidence": "CML-PDRE-001-EV-ENVISION-20261108-001",
+      "triggering_evidence_url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/index.json",
+      "claim_ref": "ENVISION_GALAXY_800VDC_LIVE_DEPLOYMENT",
+      "sources": [
+        {
+          "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+          "source_id": "CML-PDRE-001-SRC-ENVISION-PRN-20261102",
+          "capture_sha256": "8ef86099d6f3549807c140c8dcf69e1f5681d51d1a545847280895322d0f1461"
+        },
+        {
+          "url": "https://www.energy-storage.news/industry-updates/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-centre/",
+          "source_id": "CML-PDRE-001-SRC-ENVISION-ESN-20261104",
+          "capture_sha256": "5bbc767959427c796e582328456be939f96f3898dbba6f0fa99192c9ee27ff50"
+        }
+      ],
+      "classifications": [
+        "NEW_EVIDENCE_EVENT",
+        "STRENGTHENS_EXISTING_STATE",
+        "PUBLIC_STATE_UNCHANGED"
+      ],
+      "previous_state": "R5_ARCHITECTURE_FIELD_DEPLOYMENT_EVIDENCE_ACCEPTED_SINGLE_INSTANCE",
+      "new_state": "R5_ARCHITECTURE_FIELD_DEPLOYMENT_EVIDENCE_ACCEPTED_SINGLE_INSTANCE",
+      "qualifying_evidence_added": 0,
+      "unknowns_resolved": 0,
+      "state_changed": false,
+      "indexing_scope": "ALREADY_PUBLIC_FACTUAL_EVENT_ONLY",
+      "syndication": "ELIGIBLE"
+    },
+    {
+      "id": "SE-EVENT-CML-PDRE-001-20261021-VANTAGE-HERON",
+      "type": "VERIFIED_EVENT",
+      "title": "Vantage and Heron announce an 800 VDC manufacturing-capacity agreement",
+      "date": "2026-10-21",
+      "event_at": "2026-10-21",
+      "published_at": "2026-10-21",
+      "retrieved_at": "2026-10-22T14:02:00Z",
+      "case_id": "CML-PDRE-001",
+      "case_url": "https://structurevidence.org/cases/800vdc/",
+      "event_url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/",
+      "public_record_url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/index.json",
+      "triggering_evidence": "SE-EVENT-CML-PDRE-001-20261021-VANTAGE-HERON",
+      "triggering_evidence_url": "https://structurevidence.org/cases/800vdc/events/vantage-heron-capacity-agreement-2026/snapshot-v1.json",
+      "snapshot_sha256": "69b61c5ea87e5adf9ec8e272e8f07c47bceaccc159600be2854952096a73adda",
+      "sources": [
+        {
+          "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/"
+        }
+      ],
+      "classifications": [
+        "NEW_EVENT",
+        "NO_STATE_CHANGE",
+        "HUMAN_GATE_REQUIRED"
+      ],
+      "previous_state": "HUMAN-REVIEWED SINGLE-INSTANCE EVIDENCE",
+      "new_state": "HUMAN-REVIEWED SINGLE-INSTANCE EVIDENCE",
+      "qualifying_evidence_added": 0,
+      "unknowns_resolved": 0,
+      "state_changed": false,
+      "indexing_scope": "ALREADY_PUBLIC_FACTUAL_EVENT_ONLY",
+      "syndication": "HELD_HUMAN_GATE_REQUIRED"
+    },
+    {
+      "id": "SE-EVENT-ONC-NSQNSCLC-CN-001-202609-HARMONI",
+      "type": "VERIFIED_EVENT",
+      "title": "Multinational HARMONi phase 3 trial record indexed in Lancet Oncology",
+      "date": null,
+      "event_at": "2026-09-01/2026-09-30",
+      "published_at": "2026-09-01",
+      "publication_date_precision": "MONTH",
+      "retrieved_at": "2026-10-18T14:04:05Z",
+      "case_id": "SE-ONC-NSQNSCLC-CN-001",
+      "case_url": "https://structurevidence.org/cases/nsq-nsclc-china/",
+      "event_url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/",
+      "public_record_url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/index.json",
+      "triggering_evidence": "SE-EVENT-ONC-NSQNSCLC-CN-001-202609-HARMONI-SNAPSHOT-v1",
+      "triggering_evidence_url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/snapshot-v1.json",
+      "snapshot_sha256": "7f010524e1be1820b65c87b25ebcf3fb93b5d6b25d76fbfc91d053510ab7b6e3",
+      "sources": [
+        {
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42636833/"
+        }
+      ],
+      "classifications": [
+        "NEWLY_DISCOVERED_OLD_EVIDENCE",
+        "NO_STATE_CHANGE",
+        "HUMAN_GATE_REQUIRED"
+      ],
+      "previous_state": "PUBLIC_RESEARCH_PREVIEW_PERSONAL_ESTIMATE_NOT_ESTABLISHED",
+      "new_state": "PUBLIC_RESEARCH_PREVIEW_PERSONAL_ESTIMATE_NOT_ESTABLISHED",
+      "qualifying_evidence_added": 0,
+      "unknowns_resolved": 0,
+      "state_changed": false,
+      "indexing_scope": "ALREADY_PUBLIC_FACTUAL_EVENT_ONLY",
+      "syndication": "HELD_HUMAN_GATE_REQUIRED"
+    },
+    {
+      "id": "SE-EVENT-CML-PDRE-001-20261015-SUNGROW-CERTIFICATION",
+      "type": "VERIFIED_EVENT",
+      "title": "Sungrow reports EnerNeo SST certification at OCP",
+      "date": "2026-10-15",
+      "event_at": "2026-10-15",
+      "published_at": "2026-10-15",
+      "retrieved_at": "2026-10-17T14:04:05Z",
+      "case_id": "CML-PDRE-001",
+      "case_url": "https://structurevidence.org/cases/800vdc/",
+      "event_url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/",
+      "public_record_url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/index.json",
+      "triggering_evidence": "SE-EVENT-CML-PDRE-001-20261015-SUNGROW-CERTIFICATION-SNAPSHOT-v1",
+      "triggering_evidence_url": "https://structurevidence.org/cases/800vdc/events/sungrow-enerneo-certification-2026/snapshot-v1.json",
+      "snapshot_sha256": "574c58de9d696546fed3f268b9fa02786e4a50ffe4e04616ddd0e06fdaf69f2a",
+      "sources": [
+        {
+          "url": "https://cn.sungrowpower.com/news/1749.html"
+        }
+      ],
+      "classifications": [
+        "NEWLY_DISCOVERED_OLD_EVIDENCE",
+        "NO_STATE_CHANGE",
+        "HUMAN_GATE_REQUIRED"
+      ],
+      "previous_state": "HUMAN-REVIEWED SINGLE-INSTANCE EVIDENCE",
+      "new_state": "HUMAN-REVIEWED SINGLE-INSTANCE EVIDENCE",
+      "qualifying_evidence_added": 0,
+      "unknowns_resolved": 0,
+      "state_changed": false,
+      "indexing_scope": "ALREADY_PUBLIC_FACTUAL_EVENT_ONLY",
+      "syndication": "HELD_HUMAN_GATE_REQUIRED"
+    },
+    {
+      "id": "SE-EVENT-IRK-LAB-001-20261016-ECDC-W42",
+      "type": "VERIFIED_EVENT",
+      "title": "ECDC publishes Week 42 follow-up on the Irkutsk pneumonia event",
+      "date": "2026-10-16",
+      "event_at": "2026-10-16",
+      "published_at": "2026-10-16",
+      "retrieved_at": "2026-10-16T22:45:36Z",
+      "case_id": "SE-IRK-LAB-001",
+      "case_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/",
+      "event_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/",
+      "public_record_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/index.json",
+      "triggering_evidence": "SE-SNAPSHOT-IRK-LAB-001-ECDC-W42-20261016-v1",
+      "triggering_evidence_url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/snapshot-v1.json",
+      "snapshot_sha256": "1ed4847133cbee992f3c7155b20c1746db1910ffe71962d5c68af4bf793c88d8",
+      "sources": [
+        {
+          "url": "https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-42-2026.pdf"
+        }
+      ],
+      "classifications": [
+        "NEW_EVENT",
+        "NO_STATE_CHANGE",
+        "HUMAN_GATE_REQUIRED"
+      ],
+      "previous_state": "DEATH_REPORTED_CAUSE_NOT_ESTABLISHED_REVIEW_INCOMPLETE",
+      "new_state": "DEATH_REPORTED_CAUSE_NOT_ESTABLISHED_REVIEW_INCOMPLETE",
+      "qualifying_evidence_added": 0,
+      "unknowns_resolved": 0,
+      "state_changed": false,
+      "indexing_scope": "ALREADY_PUBLIC_FACTUAL_EVENT_ONLY",
+      "syndication": "HELD_HUMAN_GATE_REQUIRED"
     }
   ],
-  "note": "Verified events are recorded even when the accepted evidence stop does not change. Publication baselines and cosmetic site changes remain distinct."
+  "note": "Recorded accepted transitions and verified or attributed public events. Publication baselines and research observations use separate surfaces. Public event indexing does not accept evidence or change any case state."
 }

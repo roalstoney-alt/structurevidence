@@ -34,7 +34,13 @@
         "enabled": false
       },
       "new_qualifying_evidence_count": null,
-      "new_counter_evidence_count": null
+      "new_counter_evidence_count": null,
+      "publication_observation": {
+        "observed_at": "2026-12-05T05:06:08+00:00",
+        "current_visibility": "PUBLIC_BYTES_VERIFIED",
+        "formal_activation_status": "OVERLAY_REVIEW_PENDING",
+        "receipt_url": "/cases/publication-status-v0.1.json"
+      }
     },
     {
       "case_id": "SE-BINANCE-SECURITY-001",

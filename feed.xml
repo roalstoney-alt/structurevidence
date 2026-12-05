@@ -4,8 +4,11 @@
   <id>https://structurevidence.org/feed.xml</id>
   <link href="https://structurevidence.org/feed.xml" rel="self"/>
   <link href="https://structurevidence.org/changes/"/>
-  <updated>2026-10-15T23:28:53+08:00</updated>
+  <updated>2026-12-05T05:11:26Z</updated>
   <author><name>StructEvidence</name></author>
+<!-- verified-public-event-index -->
+<entry><title>Envision 800VDC/SST deployment</title><id>https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/</id><link href="https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/"/><updated>2026-12-05T05:11:26Z</updated><summary>Source dated 2026-11-02. Operator-attributed public evidence. The accepted case state is unchanged.</summary></entry>
+<!-- /verified-public-event-index -->
   <entry>
     <title>SolarEdge 800 VDC OCP showcase: verified event, stop unchanged</title>
     <id>https://structurevidence.org/cases/800vdc/events/solaredge-ocp-2026/</id>

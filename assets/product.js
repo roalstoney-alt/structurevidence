@@ -116,6 +116,30 @@ document.querySelectorAll("[data-copy-citation]").forEach((button) => {
   });
 });
 
+const researchActivity = document.querySelector("[data-research-source]");
+if (researchActivity) {
+  const count = researchActivity.querySelector("[data-research-record-count]");
+  const latest = researchActivity.querySelector("[data-latest-research-record]");
+  fetch(researchActivity.dataset.researchSource, { cache: "no-cache" })
+    .then(response => response.ok ? response.json() : Promise.reject(new Error("research feed unavailable")))
+    .then(feed => {
+      if (feed.schema !== "se-live-research-feed-v1" || !Array.isArray(feed.records) || !feed.records.length)
+        throw new Error("invalid research feed");
+      const base = "https://structurevidence.org/research/daily/records/";
+      const ids = new Set();
+      for (const record of feed.records) {
+        if (!record || typeof record.id !== "string" || !/^[a-z0-9-]+$/.test(record.id) || ids.has(record.id) ||
+            record.url !== base + record.id + "/") throw new Error("invalid research record");
+        ids.add(record.id);
+      }
+      count.textContent = String(ids.size);
+      latest.href = "/research/daily/records/" + feed.records[0].id + "/";
+    })
+    .catch(() => {
+      latest.textContent = "Last verified research record";
+    });
+}
+
 const activitySummary = document.querySelector("[data-activity-summary]");
 if (activitySummary) {
   const status = document.querySelector("[data-activity-status]");
@@ -125,21 +149,39 @@ if (activitySummary) {
       // All recorded totals: do not manufacture a current window from an old generated_at.
       const validDate = value => typeof value === "string" && /^\d{4}-\d{2}-\d{2}$/.test(value) &&
         Number.isFinite(Date.parse(value)) && new Date(value).toISOString().slice(0, 10) === value;
-      if (!Array.isArray(feed.changes) || !validDate(feed.generated_at)) throw new Error("invalid feed");
+      const generationDay = typeof feed.generated_at === "string" ? feed.generated_at.slice(0, 10) : "";
+      if (!Array.isArray(feed.changes) || !validDate(generationDay) ||
+          !(feed.generated_at === generationDay ||
+            /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$/.test(feed.generated_at) &&
+            Number.isFinite(Date.parse(feed.generated_at)))) throw new Error("invalid feed");
       const seen = new Set();
       const recent = feed.changes;
       const today = new Date().toISOString().slice(0, 10);
+      const countedEvidence = new Set();
+      const dateBounds = item => item.date === null && typeof item.event_at === "string"
+        ? item.event_at.split("/") : [item.date];
       recent.forEach(item => {
         if (!item || typeof item.id !== "string" || !item.id || seen.has(item.id) ||
-            typeof item.case_id !== "string" || !item.case_id || !validDate(item.date) || item.date > today ||
-            !["STATE_CHANGE", "VERIFIED_EVENT"].includes(item.type) ||
+            typeof item.case_id !== "string" || !item.case_id || !dateBounds(item).every(day => validDate(day) && day <= today) ||
+            dateBounds(item).length > 2 || dateBounds(item)[0] > dateBounds(item).at(-1) ||
+            !["STATE_CHANGE", "VERIFIED_EVENT", "ATTRIBUTED_EVIDENCE_EVENT"].includes(item.type) ||
             !Number.isSafeInteger(item.qualifying_evidence_added) || item.qualifying_evidence_added < 0 ||
             !Number.isSafeInteger(item.unknowns_resolved) || item.unknowns_resolved < 0 ||
             typeof item.state_changed !== "boolean") throw new Error("invalid change record");
+        const transition = item.type === "STATE_CHANGE";
+        if (item.state_changed !== transition || (!transition && (item.qualifying_evidence_added || item.unknowns_resolved)))
+          throw new Error("event would change evidence metrics");
+        if (item.qualifying_evidence_added) {
+          if (typeof item.triggering_evidence !== "string" || !item.triggering_evidence ||
+              countedEvidence.has(item.triggering_evidence)) throw new Error("duplicate evidence ID");
+          countedEvidence.add(item.triggering_evidence);
+        }
         seen.add(item.id);
       });
       const values = {
         cases: new Set(recent.map((item) => item.case_id)).size,
+        verified: recent.filter(item => item.type === "VERIFIED_EVENT").length,
+        attributed: recent.filter(item => item.type === "ATTRIBUTED_EVIDENCE_EVENT").length,
         evidence: recent.reduce((sum, item) => sum + (item.qualifying_evidence_added || 0), 0),
         unknowns: recent.reduce((sum, item) => sum + (item.unknowns_resolved || 0), 0),
         states: recent.filter((item) => item.state_changed).length,
@@ -147,11 +189,11 @@ if (activitySummary) {
       Object.entries(values).forEach(([key, value]) => {
         activitySummary.querySelector(`[data-activity="${key}"]`).textContent = String(value);
       });
-      const dates = recent.map(item => item.date).sort();
+      const dates = recent.flatMap(dateBounds).sort();
       const range = dates.length ? `${dates[0]} to ${dates[dates.length - 1]}` : "no dated entries";
       activitySummary.dataset.coverage = "INCOMPLETE";
       if (status) status.textContent = `INCOMPLETE COVERAGE · ${recent.length} recorded entries · Event dates: ${range}. Feed generation metadata: ${feed.generated_at}. These are historical recorded totals, not current operational metrics or a complete case audit.`;
-      if (dates.length && dates[dates.length - 1] > feed.generated_at && status)
+      if (dates.length && dates[dates.length - 1] > generationDay && status)
         status.textContent += " Metadata predates the latest entry; freshness cannot be established.";
     })
     .catch(() => {
