@@ -18,25 +18,25 @@
       ],
       "checks": [
         {
-          "id": "nasdaq-alert-72",
-          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-72",
+          "id": "nasdaq-alert-77",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77",
           "origin": "NASDAQ",
           "relation": "SUPPORT",
           "anchors": [
-            "december 6, 2026 launch",
-            "trading commences"
+            "effective sunday, december 6, 2026",
+            "trading will commence at 9 p.m."
           ],
           "depends_on": []
         },
         {
-          "id": "nasdaq-alert-77",
-          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-77",
+          "id": "nasdaq-alert-72",
+          "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-72",
           "origin": "NASDAQ",
           "relation": "CONTEXT",
           "anchors": [
-            "23/5 trading"
+            "all open orders will be cancelled at the end of the session at 3:55 a.m."
           ],
-          "depends_on": []
+          "depends_on": ["nasdaq-alert-77"]
         },
         {
           "id": "nasdaq-hub",
@@ -47,7 +47,7 @@
             "pending sip readiness"
           ],
           "depends_on": [
-            "nasdaq-alert-72"
+            "nasdaq-alert-77"
           ]
         },
         {
@@ -60,7 +60,7 @@
             "equity data plans"
           ],
           "depends_on": [
-            "nasdaq-alert-72"
+            "nasdaq-alert-77"
           ]
         }
       ],
