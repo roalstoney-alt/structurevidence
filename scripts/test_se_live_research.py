@@ -37,7 +37,8 @@ class LiveResearchTests(unittest.TestCase):
 
     def test_seven_routes_mirror_and_protocol_is_preregistered(self):
         files = live.website_files(live.ROOT, live.load_records(live.ROOT))
-        self.assertEqual(len([p for p in files if p.endswith("index.html")]), 7)
+        self.assertEqual(len([p for p in files if p.endswith("index.html")
+                              and not p.startswith("research/daily/records/")]), 7)
         for name, expected in files.items():
             self.assertEqual((live.ROOT / name).read_bytes(), expected)
             self.assertEqual((live.ROOT / "docs" / name).read_bytes(), expected)

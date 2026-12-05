@@ -32,7 +32,9 @@ class EvidenceTests(unittest.TestCase):
 
     def ready(self, **kwargs):
         defaults = {"fetch": self.bodies.__getitem__, "clock": lambda: FIRST}
-        cycle = aev.run_cycle(live.ROOT, self.output, self.run, **(defaults | kwargs))
+        # Synthetic outcomes do not share history with the deployed research feed.
+        with patch.object(live, "load_records", return_value={}):
+            cycle = aev.run_cycle(live.ROOT, self.output, self.run, **(defaults | kwargs))
         return cycle, self.output / "release" / cycle["bundle"]["id"] if cycle["bundle"] else None
 
     def test_registry_applies_to_both_six_case_inventories_and_three_programs(self):
