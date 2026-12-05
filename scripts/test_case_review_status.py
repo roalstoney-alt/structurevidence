@@ -16,7 +16,7 @@ class ReviewStatusTest(unittest.TestCase):
         self.temp = tempfile.TemporaryDirectory()
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
-        for directory in ('data/case-watch', 'cases', 'docs/cases'):
+        for directory in ('data/case-watch', 'cases', 'docs/cases', 'research/daily/records'):
             shutil.copytree(ROOT / directory, self.root / directory)
         # Exercise an unrun period in a fixture; the live schedule may advance.
         metadata = self.metadata()
@@ -102,6 +102,12 @@ class ReviewStatusTest(unittest.TestCase):
         self.assertIn('RECORDED REVIEW / PERIOD', page)
         self.assertIn('Pending review · 2026-W41', page)
         self.assertIn('FOLDED FROM HOMEPAGE', page)
+        export(self.root, check=True)
+        target = self.root / 'docs/cases/index.html'
+        target.write_bytes(target.read_bytes() + b'\n<!-- stale -->')
+        with self.assertRaisesRegex(ValueError, 'Stale case projection'):
+            export(self.root, check=True)
+        target.write_bytes(first['cases/index.html'])
         self.assertIn('SE-IREN-AI-CLOUD-001', page)
         self.assertIn('PUBLICATION AUTHORIZED', page)
         self.assertIn('SE-AI-COMPUTE-OBLIGATIONS-001', page)

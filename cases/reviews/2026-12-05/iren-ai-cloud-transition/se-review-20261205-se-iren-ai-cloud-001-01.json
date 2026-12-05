@@ -1,0 +1,100 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-IREN-AI-CLOUD-001",
+  "case_slug": "iren-ai-cloud-transition",
+  "review_id": "SE-REVIEW-20261205-SE-IREN-AI-CLOUD-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.422907+00:00",
+  "scope": "Check post-October issuer disclosures on Horizon milestones, acceptance, recognized revenue and changed delivery timing. Check later filings for superseding disclosures.",
+  "queries": [
+    "site:sec.gov IREN December 2026 November 10 Q AI Cloud Microsoft GPU delivery acceptance revenue IREN 2026 November December 2026",
+    "site:iren.com 2026 November December December 2 Horizon 1 2 3 4 acceptance Q1 FY27 deliveries",
+    "site:iren.com 2026 December IREN AI Cloud December November 2026 quarterly investor report ARR GPU acceptance"
+  ],
+  "sources": [
+    {
+      "id": "SRC-IREN-10Q-20261105",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "publisher": "IREN via SEC EDGAR",
+      "role": "ISSUER_FILING",
+      "published_at": "2026-11-05",
+      "retrieved_at": "2026-12-05T05:42:15.998189+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "31b13d9df859c15887c4a6432a598f78b46c044bfb01b9764f6979a48aac14a2",
+      "boundary": "Quarterly filing distinguishes Horizon 1 acceptance and recognized revenue from later contracted capacity.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-IREN-Q1-20261105",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/irenreportsq1-fy27result.htm",
+      "publisher": "IREN via SEC EDGAR",
+      "role": "ISSUER_RESULTS",
+      "published_at": "2026-11-05",
+      "retrieved_at": "2026-12-05T05:42:13.893106+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "59dc7c5fdd4f6c4640bc12bfd8b68dab2d6992eb00252c736060ed797146acd5",
+      "boundary": "Issuer results report approximately $200 million in quarterly AI Cloud revenue and describe revised target timing.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-IREN-EDGAR-SUBMISSIONS",
+      "url": "https://data.sec.gov/submissions/CIK0001878848.json",
+      "publisher": "SEC EDGAR",
+      "role": "FILING_INDEX",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:14.262908+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "cb8205c2066c412939f72f154ab0611fcda1fdd700e476b669ded84cd55e438a",
+      "boundary": "Check for a newer announcement that supersedes the quarterly milestones.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-IREN-8K-20261201",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036126046374/ef20086906_8k.htm",
+      "publisher": "IREN via SEC EDGAR",
+      "role": "ISSUER_FILING",
+      "published_at": "2026-12-01",
+      "retrieved_at": "2026-12-05T05:45:29.812228+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "124e965de66bef1b41f5681620994899166bb88462682b78a4a80ed2f3535f39",
+      "boundary": "December filing records shareholder voting and does not supply a new capacity-acceptance milestone.",
+      "direct_fetch_outcome": "HTTP_200"
+    }
+  ],
+  "findings": [
+    "IREN reports Microsoft accepted Horizon 1 in August and revenue under relevant AI Cloud leases began during the quarter.",
+    "Q1 FY27 results report approximately $200 million in AI Cloud segment revenue. Segment revenue is broader than the Horizon 1 contract.",
+    "IREN reports that some contracted capacity targeted for December would shift into the following quarter. The later 8-K is a shareholder-vote filing."
+  ],
+  "counterevidence": [
+    "The reported delivery delay qualifies the earlier timing expectation. The quarterly documents did not establish customer acceptance for all later phases."
+  ],
+  "alternative_explanations": [
+    "Contracted ARR, operating ARR, recognized segment revenue, billed cash and grid capacity measure separate stages."
+  ],
+  "conclusion": "The new issuer filings strengthen the attributed Horizon 1 and recognized-revenue record. They qualify timing for later capacity. Later phase acceptance, cash collection and project returns remain open.",
+  "unknowns": [
+    "Later phase-by-phase buyer acceptance, invoicing and cash collection; returns after financing and capex."
+  ],
+  "falsification_conditions": [
+    "A later filing or buyer certificate with exact delivered capacity and acceptance date could update the milestone. Contract-level cash reconciliation would reopen the conversion assessment."
+  ],
+  "limitations": "Issuer filings supply attributed milestones. No independent contract-level audit or financial advice is represented.",
+  "review_complete": true,
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "new_evidence_ids": [
+    "SRC-IREN-10Q-20261105",
+    "SRC-IREN-Q1-20261105"
+  ],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/iren-ai-cloud-transition/tracker-v0.1.json",
+    "/cases/iren-ai-cloud-transition/events-v0.3.json"
+  ]
+}

@@ -4,7 +4,12 @@
   "timestamp_semantics": {
     "status_recorded_at": "Administrative status observation; not a scientific review timestamp.",
     "evidence_state_as_of": "Cutoff of the currently published evidence state; retained until evidence changes.",
-    "last_reviewed_at": "Actual recorded review; null when no completed or bounded current review is recorded."
+    "last_reviewed_at": "Legacy source-pointer projection. Historical publication approvals may appear in this field.",
+    "latest_recorded_review": "Most recent valid evidence review attempt. An incomplete attempt remains incomplete.",
+    "latest_complete_review": "Most recent record marked complete within its stated review scope.",
+    "latest_evidence_event": "Published case event, with its own event, retrieval and scoped-review dates.",
+    "last_canonical_state_change": "Last explicit canonical transition in the public state history. Null when absent.",
+    "administrative_projection_generated_at": "Generation time for this projection. It does not establish research coverage."
   },
   "cases": [
     {
@@ -40,6 +45,53 @@
         "current_visibility": "PUBLIC_BYTES_VERIFIED",
         "formal_activation_status": "OVERLAY_REVIEW_PENDING",
         "receipt_url": "/cases/publication-status-v0.1.json"
+      },
+      "last_canonical_state_change": null,
+      "latest_evidence_event": null,
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-AI-COMPUTE-OBLIGATIONS-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.421479+00:00",
+        "scope": "Review the filed prospectus, later reporting and the already public release receipt for compute obligations, liquidity and formal activation scope.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-AICO-8K-20261125"
+        ],
+        "conclusion": "Retain the issuer-attributed compute-obligation boundaries. The IPO closing can be cited separately. Formal case activation remains pending its documented overlay gate.",
+        "receipt_url": "/cases/reviews/2026-12-05/anthropic-compute-obligations/se-review-20261205-se-ai-compute-obligations-001-01.json"
+      },
+      "latest_complete_review": {
+        "review_id": "SE-REVIEW-20261205-SE-AI-COMPUTE-OBLIGATIONS-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.421479+00:00",
+        "scope": "Review the filed prospectus, later reporting and the already public release receipt for compute obligations, liquidity and formal activation scope.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-AICO-8K-20261125"
+        ],
+        "conclusion": "Retain the issuer-attributed compute-obligation boundaries. The IPO closing can be cited separately. Formal case activation remains pending its documented overlay gate.",
+        "receipt_url": "/cases/reviews/2026-12-05/anthropic-compute-obligations/se-review-20261205-se-ai-compute-obligations-001-01.json"
+      },
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-AI-COMPUTE-OBLIGATIONS-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.421479+00:00",
+        "scope": "Review the filed prospectus, later reporting and the already public release receipt for compute obligations, liquidity and formal activation scope.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-AICO-8K-20261125"
+        ],
+        "conclusion": "Retain the issuer-attributed compute-obligation boundaries. The IPO closing can be cited separately. Formal case activation remains pending its documented overlay gate.",
+        "receipt_url": "/cases/reviews/2026-12-05/anthropic-compute-obligations/se-review-20261205-se-ai-compute-obligations-001-01.json"
+      },
+      "review_summary_url": "/cases/anthropic-compute-obligations/current-assessment/",
+      "current_review_period": {
+        "start": null,
+        "assessed_date": "2026-12-05",
+        "status": "BOUNDED_REVIEW_COMPLETE"
       }
     },
     {
@@ -69,7 +121,44 @@
         "enabled": true
       },
       "new_qualifying_evidence_count": 0,
-      "new_counter_evidence_count": 0
+      "new_counter_evidence_count": 0,
+      "last_canonical_state_change": null,
+      "latest_evidence_event": null,
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-BINANCE-SECURITY-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.424454+00:00",
+        "scope": "Assess later public operator, law-enforcement and court records for incident attribution and the separate recovery, reserve and customer-outcome questions.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-FBI-BINANCE-20261031",
+          "SRC-DOJ-BINANCE-COMPLAINT-20261123"
+        ],
+        "conclusion": "Later official records add attributable investigative and legal evidence. The reviewed material leaves final loss reconciliation, net recovery, reserves and completed customer compensation open.",
+        "receipt_url": "/cases/reviews/2026-12-05/binance-security-2026/se-review-20261205-se-binance-security-001-01.json"
+      },
+      "latest_complete_review": null,
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-BINANCE-SECURITY-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.424454+00:00",
+        "scope": "Assess later public operator, law-enforcement and court records for incident attribution and the separate recovery, reserve and customer-outcome questions.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-FBI-BINANCE-20261031",
+          "SRC-DOJ-BINANCE-COMPLAINT-20261123"
+        ],
+        "conclusion": "Later official records add attributable investigative and legal evidence. The reviewed material leaves final loss reconciliation, net recovery, reserves and completed customer compensation open.",
+        "receipt_url": "/cases/reviews/2026-12-05/binance-security-2026/se-review-20261205-se-binance-security-001-01.json"
+      },
+      "review_summary_url": "/cases/binance-security-2026/current-assessment/",
+      "current_review_period": {
+        "start": null,
+        "assessed_date": "2026-12-05",
+        "status": "REVIEW_INCOMPLETE"
+      }
     },
     {
       "case_id": "SE-IREN-AI-CLOUD-001",
@@ -98,7 +187,57 @@
         "enabled": true
       },
       "new_qualifying_evidence_count": 0,
-      "new_counter_evidence_count": 0
+      "new_counter_evidence_count": 0,
+      "last_canonical_state_change": null,
+      "latest_evidence_event": null,
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-IREN-AI-CLOUD-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.422907+00:00",
+        "scope": "Check post-October issuer disclosures on Horizon milestones, acceptance, recognized revenue and changed delivery timing. Check later filings for superseding disclosures.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-IREN-10Q-20261105",
+          "SRC-IREN-Q1-20261105"
+        ],
+        "conclusion": "The new issuer filings strengthen the attributed Horizon 1 and recognized-revenue record. They qualify timing for later capacity. Later phase acceptance, cash collection and project returns remain open.",
+        "receipt_url": "/cases/reviews/2026-12-05/iren-ai-cloud-transition/se-review-20261205-se-iren-ai-cloud-001-01.json"
+      },
+      "latest_complete_review": {
+        "review_id": "SE-REVIEW-20261205-SE-IREN-AI-CLOUD-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.422907+00:00",
+        "scope": "Check post-October issuer disclosures on Horizon milestones, acceptance, recognized revenue and changed delivery timing. Check later filings for superseding disclosures.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-IREN-10Q-20261105",
+          "SRC-IREN-Q1-20261105"
+        ],
+        "conclusion": "The new issuer filings strengthen the attributed Horizon 1 and recognized-revenue record. They qualify timing for later capacity. Later phase acceptance, cash collection and project returns remain open.",
+        "receipt_url": "/cases/reviews/2026-12-05/iren-ai-cloud-transition/se-review-20261205-se-iren-ai-cloud-001-01.json"
+      },
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-IREN-AI-CLOUD-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.422907+00:00",
+        "scope": "Check post-October issuer disclosures on Horizon milestones, acceptance, recognized revenue and changed delivery timing. Check later filings for superseding disclosures.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-IREN-10Q-20261105",
+          "SRC-IREN-Q1-20261105"
+        ],
+        "conclusion": "The new issuer filings strengthen the attributed Horizon 1 and recognized-revenue record. They qualify timing for later capacity. Later phase acceptance, cash collection and project returns remain open.",
+        "receipt_url": "/cases/reviews/2026-12-05/iren-ai-cloud-transition/se-review-20261205-se-iren-ai-cloud-001-01.json"
+      },
+      "review_summary_url": "/cases/iren-ai-cloud-transition/current-assessment/",
+      "current_review_period": {
+        "start": null,
+        "assessed_date": "2026-12-05",
+        "status": "BOUNDED_REVIEW_COMPLETE"
+      }
     },
     {
       "case_id": "SE-IRK-LAB-001",
@@ -132,7 +271,53 @@
         "schedule_timezone": "Asia/Singapore"
       },
       "new_qualifying_evidence_count": 0,
-      "new_counter_evidence_count": 0
+      "new_counter_evidence_count": 0,
+      "last_canonical_state_change": null,
+      "latest_evidence_event": {
+        "event_id": "SE-EVENT-IRK-LAB-001-20261016-ECDC-W42",
+        "subject": "ECDC publishes Week 42 follow-up on the Irkutsk pneumonia event",
+        "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/",
+        "event_at": "2026-10-16",
+        "published_at": "2026-10-16",
+        "retrieved_at": "2026-10-16T22:45:36Z",
+        "event_reviewed_at": null,
+        "claim_status": null,
+        "state_changed": false,
+        "classifications": [
+          "NEW_EVENT",
+          "NO_STATE_CHANGE",
+          "HUMAN_GATE_REQUIRED"
+        ]
+      },
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-IRK-LAB-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.425823+00:00",
+        "scope": "Public health agency reporting on the death, diagnostic and occupational attribution, additional cases and later official corrections. No person-specific or technical investigation.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [],
+        "conclusion": "Retain the reported death and undetermined etiology. The checked public record leaves a specific pathogen or occupational causal link unestablished.",
+        "receipt_url": "/cases/reviews/2026-12-05/irkutsk-lab-worker-death/se-review-20261205-se-irk-lab-001-01.json"
+      },
+      "latest_complete_review": null,
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-IRK-LAB-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.425823+00:00",
+        "scope": "Public health agency reporting on the death, diagnostic and occupational attribution, additional cases and later official corrections. No person-specific or technical investigation.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [],
+        "conclusion": "Retain the reported death and undetermined etiology. The checked public record leaves a specific pathogen or occupational causal link unestablished.",
+        "receipt_url": "/cases/reviews/2026-12-05/irkutsk-lab-worker-death/se-review-20261205-se-irk-lab-001-01.json"
+      },
+      "review_summary_url": "/cases/irkutsk-lab-worker-death/current-assessment/",
+      "current_review_period": {
+        "start": "2026-12-04",
+        "assessed_date": "2026-12-05",
+        "status": "REVIEW_INCOMPLETE"
+      }
     },
     {
       "case_id": "SE-ONC-NSQNSCLC-CN-001",
@@ -168,7 +353,61 @@
         "previous_candidate_complete": false
       },
       "new_qualifying_evidence_count": null,
-      "new_counter_evidence_count": null
+      "new_counter_evidence_count": null,
+      "last_canonical_state_change": null,
+      "latest_evidence_event": {
+        "event_id": "SE-EVENT-ONC-NSQNSCLC-CN-001-202609-HARMONI",
+        "subject": "Multinational HARMONi phase 3 trial record indexed in Lancet Oncology",
+        "url": "https://structurevidence.org/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/",
+        "event_at": "2026-09-01/2026-09-30",
+        "published_at": "2026-09-01",
+        "retrieved_at": "2026-10-18T14:04:05Z",
+        "event_reviewed_at": null,
+        "claim_status": null,
+        "state_changed": false,
+        "classifications": [
+          "NEWLY_DISCOVERED_OLD_EVIDENCE",
+          "NO_STATE_CHANGE",
+          "HUMAN_GATE_REQUIRED"
+        ]
+      },
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-ONC-NSQNSCLC-CN-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:52:08.927131+00:00",
+        "scope": "Review public aggregate trial, retrospective hospital cohort and China regulatory evidence for the specific populations and treatment lines in the folded research preview.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-NMPA-IVONESCIMAB-20250219",
+          "SRC-PMID-42703567",
+          "SRC-PMID-42805208"
+        ],
+        "conclusion": "Keep the public preview folded. Existing scoped approval and aggregate studies are identifiable. The reviewed record leaves generalizable hospital-level conclusions and patient-specific inference outside the established boundary.",
+        "receipt_url": "/cases/reviews/2026-12-05/nsq-nsclc-china/se-review-20261205-se-onc-nsqnsclc-cn-001-01.json"
+      },
+      "latest_complete_review": null,
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-ONC-NSQNSCLC-CN-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:52:08.927131+00:00",
+        "scope": "Review public aggregate trial, retrospective hospital cohort and China regulatory evidence for the specific populations and treatment lines in the folded research preview.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-NMPA-IVONESCIMAB-20250219",
+          "SRC-PMID-42703567",
+          "SRC-PMID-42805208"
+        ],
+        "conclusion": "Keep the public preview folded. Existing scoped approval and aggregate studies are identifiable. The reviewed record leaves generalizable hospital-level conclusions and patient-specific inference outside the established boundary.",
+        "receipt_url": "/cases/reviews/2026-12-05/nsq-nsclc-china/se-review-20261205-se-onc-nsqnsclc-cn-001-01.json"
+      },
+      "review_summary_url": "/cases/nsq-nsclc-china/current-assessment/",
+      "current_review_period": {
+        "start": "2026-11-29",
+        "assessed_date": "2026-12-05",
+        "status": "REVIEW_INCOMPLETE"
+      }
     },
     {
       "case_id": "SE-BESS-SODIUM-001",
@@ -204,7 +443,60 @@
         "previous_candidate_complete": false
       },
       "new_qualifying_evidence_count": 1,
-      "new_counter_evidence_count": 0
+      "new_counter_evidence_count": 0,
+      "last_canonical_state_change": null,
+      "latest_evidence_event": null,
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-SE-BESS-SODIUM-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.419711+00:00",
+        "scope": "Compare the named Heze and Qianjiang evidence with issuer statements on the exact CATL TENER Sodium product. Test whether a named customer or grid acceptance record bridges these product and project boundaries.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-DATANG-QIANJIANG-OPERATOR-20251124",
+          "SRC-QIANJIANG-COMMITTEE-REPORT-20250716",
+          "SRC-CATL-AU-MOUS-20261029"
+        ],
+        "conclusion": "Named-site sodium-ion operation or commissioning is supported at the stated source-party and project scopes. The checked record leaves independent customer acceptance and sustained operation for an exact CATL TENER Sodium installation unestablished.",
+        "receipt_url": "/cases/reviews/2026-12-05/sodium-ion-bess/se-review-20261205-se-bess-sodium-001-01.json"
+      },
+      "latest_complete_review": {
+        "review_id": "SE-REVIEW-20261205-SE-BESS-SODIUM-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.419711+00:00",
+        "scope": "Compare the named Heze and Qianjiang evidence with issuer statements on the exact CATL TENER Sodium product. Test whether a named customer or grid acceptance record bridges these product and project boundaries.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-DATANG-QIANJIANG-OPERATOR-20251124",
+          "SRC-QIANJIANG-COMMITTEE-REPORT-20250716",
+          "SRC-CATL-AU-MOUS-20261029"
+        ],
+        "conclusion": "Named-site sodium-ion operation or commissioning is supported at the stated source-party and project scopes. The checked record leaves independent customer acceptance and sustained operation for an exact CATL TENER Sodium installation unestablished.",
+        "receipt_url": "/cases/reviews/2026-12-05/sodium-ion-bess/se-review-20261205-se-bess-sodium-001-01.json"
+      },
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-BESS-SODIUM-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.419711+00:00",
+        "scope": "Compare the named Heze and Qianjiang evidence with issuer statements on the exact CATL TENER Sodium product. Test whether a named customer or grid acceptance record bridges these product and project boundaries.",
+        "result": "BOUNDED_REVIEW_COMPLETE",
+        "review_complete": true,
+        "new_evidence_ids": [
+          "SRC-DATANG-QIANJIANG-OPERATOR-20251124",
+          "SRC-QIANJIANG-COMMITTEE-REPORT-20250716",
+          "SRC-CATL-AU-MOUS-20261029"
+        ],
+        "conclusion": "Named-site sodium-ion operation or commissioning is supported at the stated source-party and project scopes. The checked record leaves independent customer acceptance and sustained operation for an exact CATL TENER Sodium installation unestablished.",
+        "receipt_url": "/cases/reviews/2026-12-05/sodium-ion-bess/se-review-20261205-se-bess-sodium-001-01.json"
+      },
+      "review_summary_url": "/cases/sodium-ion-bess/current-assessment/",
+      "current_review_period": {
+        "start": "2026-12-04",
+        "assessed_date": "2026-12-05",
+        "status": "BOUNDED_REVIEW_COMPLETE"
+      }
     },
     {
       "case_id": "CML-PDRE-001",
@@ -247,7 +539,85 @@
         "previous_candidate_complete": false
       },
       "new_qualifying_evidence_count": 0,
-      "new_counter_evidence_count": 0
+      "new_counter_evidence_count": 0,
+      "last_canonical_state_change": "2026-09-20",
+      "latest_evidence_event": {
+        "event_id": "CML-PDRE-001-EV-ENVISION-20261108-001",
+        "subject": "Envision 800VDC/SST deployment",
+        "url": "https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/",
+        "event_at": "2026-11-02",
+        "published_at": "2026-11-02T07:42:00Z",
+        "retrieved_at": "2026-11-09T21:54:45Z",
+        "event_reviewed_at": "2026-11-10",
+        "claim_status": "OPERATOR_REPORTED_LIVE_DEPLOYMENT",
+        "state_changed": false,
+        "classifications": [
+          "NEW_EVIDENCE_EVENT",
+          "STRENGTHENS_EXISTING_STATE",
+          "PUBLIC_STATE_UNCHANGED"
+        ]
+      },
+      "latest_recorded_review": {
+        "review_id": "SE-REVIEW-20261205-CML-PDRE-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.416872+00:00",
+        "scope": "Public proof of site-level SST-to-800 VDC field operation, commissioning, technical acceptance and replication. Reconciles all five named events and searches for newer first-party or independent evidence. Also checked the retained 27 November daily review material against published event identities.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-TI-TIDA-011012"
+        ],
+        "conclusion": "Retain the accepted Chindata single-instance state. Galaxy adds a distinct operator-reported named-site deployment, with independent technical acceptance and replication still open.",
+        "receipt_url": "/cases/reviews/2026-12-05/800vdc/se-review-20261205-cml-pdre-001-01.json"
+      },
+      "latest_complete_review": {
+        "review_id": "SE-800V-REVIEW-20261015-01",
+        "started_at": null,
+        "completed_at": "2026-10-15T15:28:53Z",
+        "scope": "SolarEdge official HTML announcement, official PDF rendering and the explicitly linked Business Wire distribution copy. No broad market census or independent performance search was performed.",
+        "result": "NO_STATE_CHANGE",
+        "review_complete": true,
+        "receipt_url": "/cases/800vdc/search-review-20261015-01.json"
+      },
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-CML-PDRE-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.416872+00:00",
+        "scope": "Public proof of site-level SST-to-800 VDC field operation, commissioning, technical acceptance and replication. Reconciles all five named events and searches for newer first-party or independent evidence. Also checked the retained 27 November daily review material against published event identities.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [
+          "SRC-TI-TIDA-011012"
+        ],
+        "conclusion": "Retain the accepted Chindata single-instance state. Galaxy adds a distinct operator-reported named-site deployment, with independent technical acceptance and replication still open.",
+        "receipt_url": "/cases/reviews/2026-12-05/800vdc/se-review-20261205-cml-pdre-001-01.json"
+      },
+      "review_summary_url": "/cases/800vdc/current-assessment/",
+      "current_review_period": {
+        "start": "2026-12-04",
+        "assessed_date": "2026-12-05",
+        "status": "REVIEW_INCOMPLETE"
+      }
     }
-  ]
+  ],
+  "external_provisional_studies": [
+    {
+      "case_id": "SE-PHYSICAL-AI-001",
+      "category": "EXTERNAL_PROVISIONAL",
+      "study_url": "https://github.com/roalstoney-alt/se-dual-case-public/blob/main/SE-PHYSICAL-AI-001.md",
+      "latest_bounded_assessment": {
+        "review_id": "SE-REVIEW-20261205-SE-PHYSICAL-AI-001-01",
+        "started_at": "2026-12-05T05:39:55.228272+00:00",
+        "completed_at": "2026-12-05T05:49:01.428582+00:00",
+        "scope": "External provisional study. Recheck evidence for Figure 02 body-shop work versus Figure 03 sequencing performance and the distinct BMW Leipzig deployment.",
+        "result": "REVIEW_INCOMPLETE",
+        "review_complete": false,
+        "new_evidence_ids": [],
+        "conclusion": "The provisional study continues to support bounded Figure 02 production use as attributed. Figure 03 logistics demonstration is documented, with sustained customer acceptance still unresolved in this review.",
+        "receipt_url": "/cases/reviews/2026-12-05/figure-ai-bmw/se-review-20261205-se-physical-ai-001-01.json"
+      },
+      "review_summary_url": "/cases/external/figure-ai-bmw/current-assessment/"
+    }
+  ],
+  "administrative_projection_generated_at": "2026-12-05T05:52:09+00:00"
 }

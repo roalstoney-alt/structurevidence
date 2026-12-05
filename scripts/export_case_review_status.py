@@ -6,11 +6,18 @@ from recorded artifacts; generating the page never makes a case freshly checked.
 """
 from __future__ import annotations
 
+import argparse
+from datetime import timezone
 import html
 import json
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+
+try:
+    from scripts import case_review_projection as assessments
+except ModuleNotFoundError:
+    import case_review_projection as assessments
 
 ROOT = Path(__file__).resolve().parents[1]
 CASE_IDS = {'CML-PDRE-001', 'SE-BESS-SODIUM-001', 'SE-ONC-NSQNSCLC-CN-001', 'SE-IRK-LAB-001'}
@@ -21,7 +28,7 @@ def load(root: Path, relative: str):
     return json.loads((root / relative).read_text(encoding='utf-8'))
 
 
-def build(root: Path) -> dict:
+def build(root: Path, *, now=None, period_as_of=None) -> dict:
     registry = load(root, 'data/case-watch/case-registry.json')
     status = load(root, 'data/case-watch/monitoring-status.json')
     inputs = {row['case_id']: row for row in status['cases']}
@@ -290,11 +297,18 @@ def build(root: Path) -> dict:
                 'receipt_url': '/cases/publication-status-v0.1.json',
             }
     rows.sort(key=lambda row: (row['last_material_change'], row['case_id']), reverse=True)
+    now = now or datetime.now(timezone.utc)
+    external = assessments.project(root, rows, now=now, period_as_of=period_as_of or now)
     return {'schema_version': '1.0', 'status_recorded_at': status['status_recorded_at'],
             'timestamp_semantics': {'status_recorded_at': 'Administrative status observation; not a scientific review timestamp.',
                                     'evidence_state_as_of': 'Cutoff of the currently published evidence state; retained until evidence changes.',
-                                    'last_reviewed_at': 'Actual recorded review; null when no completed or bounded current review is recorded.'},
-            'cases': rows}
+                                    'last_reviewed_at': 'Legacy source-pointer projection. Historical publication approvals may appear in this field.',
+                                    'latest_recorded_review': 'Most recent valid evidence review attempt. An incomplete attempt remains incomplete.',
+                                    'latest_complete_review': 'Most recent record marked complete within its stated review scope.',
+                                    'latest_evidence_event': 'Published case event, with its own event, retrieval and scoped-review dates.',
+                                    'last_canonical_state_change': 'Last explicit canonical transition in the public state history. Null when absent.',
+                                    'administrative_projection_generated_at': 'Generation time for this projection. It does not establish research coverage.'},
+            'cases': rows, 'external_provisional_studies': [external]}
 
 
 def esc(value) -> str:
@@ -334,7 +348,16 @@ def render_row(row: dict) -> str:
         review += (f'<br><small>Website visibility verified. Formal activation: '
                    f'{esc(publication["formal_activation_status"].replace("_", " ").lower())}. '
                    f'<a href="{esc(publication["receipt_url"])}">Publication receipt</a></small>')
-    public_event = row.get('latest_public_event')
+    public_event = row.get('latest_evidence_event')
+    assessment = row.get('latest_bounded_assessment')
+    if assessment:
+        status = row['current_review_period']['status']
+        review = (f'<strong>{esc(assessment["result"])}</strong> · {date(assessment["completed_at"])}'
+                  f'<br><a href="{esc(row["review_summary_url"])}">Current evidence assessment</a> · '
+                  f'<a href="{esc(assessment["receipt_url"])}">Dated review and sources</a>'
+                  f'<br><small>Review period status: {esc(status)} · Canonical state transition: '
+                  f'{assessments.render_time(row["last_canonical_state_change"])}</small>'
+                  f'<details><summary>Earlier review and administrative record</summary>{review}</details>')
     if public_event:
         boundary = 'canonical state changed' if public_event['state_changed'] else 'canonical state unchanged'
         claim_status = public_event.get('claim_status') or 'ATTRIBUTED PUBLIC EVENT'
@@ -347,11 +370,17 @@ def render_row(row: dict) -> str:
             f'<td>{review}</td></tr>')
 
 
-def export(root: Path = ROOT) -> dict:
-    public = build(root)
-    text = json.dumps(public, ensure_ascii=False, indent=2) + '\n'
-    for prefix in ('', 'docs/'):
-        (root / prefix / 'cases/review-status.json').write_text(text, encoding='utf-8')
+def export(root: Path = ROOT, *, check=False) -> dict:
+    now = datetime.now(timezone.utc)
+    status_path = 'cases/review-status.json'
+    previous = load(root, status_path) if (root / status_path).is_file() else {}
+    stamp = previous.pop('administrative_projection_generated_at', None)
+    public = build(root, now=now, period_as_of=assessments.instant(stamp) if stamp else now)
+    if not stamp or (not check and public != previous):
+        stamp = now.isoformat(timespec='seconds')
+        public = build(root, now=now, period_as_of=assessments.instant(stamp))
+    public['administrative_projection_generated_at'] = stamp
+    outputs = {status_path: json.dumps(public, ensure_ascii=False, indent=2) + '\n'}
     page = (root / 'cases/index.html').read_text(encoding='utf-8')
     begin = page.index('<table class="watch-table case-index">')
     end = page.index('</table>', begin) + len('</table>')
@@ -360,8 +389,9 @@ def export(root: Path = ROOT) -> dict:
     page = page[:begin] + table + page[end:]
     start_marker = '<!-- review-clock-note -->'
     end_marker = '<!-- /review-clock-note -->'
-    note = (start_marker + '<p>Evidence-state dates advance when accepted evidence changes. Review dates record actual checks; '
-            'a pending period is not a no-change finding. <a href="/cases/review-status.json">Review status JSON</a></p>' + end_marker)
+    note = (start_marker + '<p>The evidence cutoff, published event and evidence assessment have separate dates. '
+            'An incomplete review displays its checked scope and unresolved questions. '
+            '<a href="/cases/review-status.json">Review status JSON</a></p>' + end_marker)
     if start_marker in page:
         left = page.index(start_marker)
         right = page.index(end_marker, left) + len(end_marker)
@@ -369,11 +399,49 @@ def export(root: Path = ROOT) -> dict:
     else:
         marker = '<div class="table-scroll"'
         page = page.replace(marker, note + marker, 1)
-    for prefix in ('', 'docs/'):
-        (root / prefix / 'cases/index.html').write_text(page, encoding='utf-8')
+    external, = public['external_provisional_studies']
+    if external['latest_bounded_assessment']:
+        assessment = external['latest_bounded_assessment']
+        marker = '<!-- external-current-assessment -->'
+        end = '<!-- /external-current-assessment -->'
+        fragment = (marker + f'<p><a href="{esc(external["review_summary_url"])}">Current provisional assessment</a> · '
+                    f'<a href="{esc(assessment["receipt_url"])}">Dated review and sources</a></p>' + end)
+        if marker in page:
+            left = page.index(marker)
+            page = page[:left] + fragment + page[page.index(end, left) + len(end):]
+        else:
+            left = page.index('</section>', page.index('aria-labelledby="external-research-title"'))
+            page = page[:left] + fragment + page[left:]
+    outputs['cases/index.html'] = page
+    for row in [*public['cases'], external]:
+        if assessment := row['latest_bounded_assessment']:
+            url = row['review_summary_url'].lstrip('/') + 'index.html'
+            outputs[url] = assessments.summary_page(row, load(root, assessment['receipt_url'].lstrip('/')))
+    for relative, content in outputs.items():
+        for target in (root / relative, root / 'docs' / relative):
+            if check:
+                if not target.is_file() or target.read_bytes() != content.encode():
+                    raise ValueError(f'Stale case projection: {target.relative_to(root)}')
+            else:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(content, encoding='utf-8')
     return public
 
 
 if __name__ == '__main__':
-    value = export()
-    print(f'PASS: exported {len(value["cases"])} case review statuses without advancing evidence cutoffs')
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--check', action='store_true', help='Verify generated root/docs projections')
+    parser.add_argument('--check-freshness', action='store_true', help='Check due periods at the current Singapore time')
+    parser.add_argument('--require-current-on', help='Require a dated assessment for all trackers and the provisional study (YYYY-MM-DD)')
+    args = parser.parse_args()
+    value = export(check=args.check)
+    if args.check_freshness or args.require_current_on:
+        moment = datetime.now(timezone.utc)
+        rows = value['cases']
+        if args.require_current_on:
+            moment = datetime.fromisoformat(args.require_current_on + 'T12:00:00+08:00')
+            rows = [*rows, *value['external_provisional_studies']]
+        overdue = assessments.audit_freshness(rows, as_of=moment, all_cases=bool(args.require_current_on))
+        if overdue:
+            raise SystemExit('Overdue evidence review:\n' + '\n'.join(overdue))
+    print(f'PASS: {len(value["cases"])} case review statuses, evidence clocks and root/docs projections')

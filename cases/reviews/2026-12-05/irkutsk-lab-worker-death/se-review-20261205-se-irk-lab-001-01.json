@@ -1,0 +1,97 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-IRK-LAB-001",
+  "case_slug": "irkutsk-lab-worker-death",
+  "review_id": "SE-REVIEW-20261205-SE-IRK-LAB-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.425823+00:00",
+  "scope": "Public health agency reporting on the death, diagnostic and occupational attribution, additional cases and later official corrections. No person-specific or technical investigation.",
+  "queries": [
+    "site:ecdc.europa.eu Irkutsk laboratory worker pneumonia death 2026 November December outbreak ECDC WHO laboratory cause 2026",
+    "Иркутск сотрудница противочумный институт пневмония ноябрь декабрь 2026 Роспотребнадзор результат причина",
+    "site:who.int \"pneumonia of undetermined aetiology\" Russian Federation 10 October 2026 Irkutsk WHO latest"
+  ],
+  "sources": [
+    {
+      "id": "SRC-WHO-DON620",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620",
+      "publisher": "World Health Organization",
+      "role": "PUBLIC_HEALTH_AGENCY",
+      "published_at": "2026-10-10",
+      "retrieved_at": "2026-12-05T05:45:29.534528+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "b3917942bda33951eda809714ca44cb1eb2c48426f4fce4611fc31c05f174f09",
+      "boundary": "Publishes information attributed to national health authorities about the reported event and unresolved etiology.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-ECDC-EIP-00034-20261012",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00034/2026-10-12",
+      "publisher": "ECDC",
+      "role": "PUBLIC_HEALTH_AGENCY",
+      "published_at": "2026-10-12",
+      "retrieved_at": "2026-12-05T05:42:16.877215+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "4652120a619d9827c85f5f1c7bf9b66017b49ef1b344e1dc87cd5d13b21f96f4",
+      "boundary": "ECDC reports the national health authority account and recognizes the evidence limitations.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-ECDC-CDTR-W42-2026",
+      "url": "https://www.ecdc.europa.eu/sites/default/files/documents/communicable-disease-threats-report-week-42-2026.pdf",
+      "publisher": "ECDC",
+      "role": "PUBLIC_HEALTH_AGENCY",
+      "published_at": "2026-10-16",
+      "retrieved_at": "2026-12-05T05:42:28.027220+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "777fb97f0d9700cbee8cab85fdc626f602b1e76448637019ceda69b8968c8a75",
+      "boundary": "Historical Week 42 follow-up for this case.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-ECDC-CDTR-ARCHIVE",
+      "url": "https://www.ecdc.europa.eu/en/publications-and-data/monitoring/all-communicable-disease-threats-reports",
+      "publisher": "ECDC",
+      "role": "SURVEILLANCE_INDEX",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:16.306109+00:00",
+      "http_status": 404,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Archive URL returned an access failure in this run.",
+      "direct_fetch_outcome": "HTTP_404"
+    }
+  ],
+  "findings": [
+    "WHO and ECDC publish the national authority account describing a reported death and pneumonia of undetermined cause.",
+    "ECDC records the limits on the available evidence. Some agency reports share the same upstream national authority information."
+  ],
+  "counterevidence": [
+    "Early press speculation does not independently substantiate a specific diagnosis, an occupational incident or further cases.",
+    "The available reports do not conclusively establish the underlying cause."
+  ],
+  "alternative_explanations": [
+    "An undetermined etiology and an unresolved occupational relation can coexist. Repeated accounts may share one primary information chain."
+  ],
+  "conclusion": "Retain the reported death and undetermined etiology. The checked public record leaves a specific pathogen or occupational causal link unestablished.",
+  "unknowns": [
+    "Authoritative final diagnostic finding, occupational investigation outcome and verified scope of any additional cases."
+  ],
+  "falsification_conditions": [
+    "An attributable final public health correction with diagnostic and case linkage evidence would reopen the affected conclusion."
+  ],
+  "limitations": "The archive endpoint returned 404, and the broader international record was only searched within this public scope. No inference about unpublished health information.",
+  "review_complete": false,
+  "result": "REVIEW_INCOMPLETE",
+  "new_evidence_ids": [],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/irkutsk-lab-worker-death/stop-v0.1.html",
+    "/cases/irkutsk-lab-worker-death/events/ecdc-week-42-2026/"
+  ]
+}

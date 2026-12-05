@@ -1,0 +1,116 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-ONC-NSQNSCLC-CN-001",
+  "case_slug": "nsq-nsclc-china",
+  "review_id": "SE-REVIEW-20261205-SE-ONC-NSQNSCLC-CN-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:52:08.927131+00:00",
+  "scope": "Review public aggregate trial, retrospective hospital cohort and China regulatory evidence for the specific populations and treatment lines in the folded research preview.",
+  "queries": [
+    "site:pubmed.ncbi.nlm.nih.gov HARMONi ivonescimab multinational phase 3 non squamous 2026 December published China aggregate real world",
+    "site:nmpa.gov.cn 依沃西单抗 注射液 非鳞状 非小细胞肺癌 2024 2025 2026 批准",
+    "\"42703567\" \"Ivonescimab Plus Chemotherapy\" journal retrospective 2026 Doi two center non-small cell",
+    "\"10.1016/S1470-2045(26)00473-0\" correction HARMONi Lancet specific errors 2026"
+  ],
+  "sources": [
+    {
+      "id": "SRC-NMPA-IVONESCIMAB-20250219",
+      "url": "https://english.nmpa.gov.cn/2025-02/19/c_1073547.htm",
+      "publisher": "China NMPA",
+      "role": "REGULATOR",
+      "published_at": "2025-02-19",
+      "retrieved_at": "2026-12-05T05:42:17.351018+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "06b5519b3fa574ec2389005020e1a207144f384ff179fd4a9fd13dd224fc72f5",
+      "boundary": "Public approval notice specifies a prior-EGFR-TKI population and combination indication. The notice date is not treated as the original approval date.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-PMID-42636833",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42636833/",
+      "publisher": "HARMONi trial authors via PubMed",
+      "role": "RANDOMIZED_TRIAL",
+      "published_at": "2026-09",
+      "retrieved_at": "2026-12-05T05:49:01.427176+00:00",
+      "http_status": 203,
+      "access": "PUBLIC_TEXT_READ",
+      "sha256": null,
+      "boundary": "Multinational trial in the defined post-EGFR-TKI population. The abstract is read through an indexed public-text rendering; the direct HTTP response did not supply the article.",
+      "direct_fetch_outcome": "HTTP_203"
+    },
+    {
+      "id": "SRC-PMID-42703567",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42703567/",
+      "publisher": "Study authors via PubMed",
+      "role": "RETROSPECTIVE_AGGREGATE",
+      "published_at": "2026-09-02",
+      "retrieved_at": "2026-12-05T05:49:01.427194+00:00",
+      "http_status": 203,
+      "access": "PUBLIC_TEXT_READ",
+      "sha256": null,
+      "boundary": "The public author abstract describes a two-center retrospective matched cohort. Direct article response bytes were unavailable.",
+      "direct_fetch_outcome": "HTTP_203"
+    },
+    {
+      "id": "SRC-EUROPE-PMC-AGGREGATE-LOOKUP",
+      "url": "https://www.ebi.ac.uk/EuropePMC/webservices/rest/search?query=EXT_ID%3A42636833%20OR%20EXT_ID%3A42703567%20OR%20EXT_ID%3A42307937&format=json&resultType=core",
+      "publisher": "Europe PMC",
+      "role": "LITERATURE_INDEX",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:45:30.803250+00:00",
+      "http_status": 404,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Alternate structured endpoint did not provide a usable result.",
+      "direct_fetch_outcome": "HTTP_404"
+    },
+    {
+      "id": "SRC-PMID-42805208",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42805208/",
+      "publisher": "The Lancet Oncology via PubMed",
+      "role": "JOURNAL_CORRECTION_METADATA",
+      "published_at": "2026-10",
+      "retrieved_at": "2026-12-05T05:52:08.926810+00:00",
+      "http_status": null,
+      "access": "PUBLIC_TEXT_READ",
+      "sha256": null,
+      "boundary": "Bibliographic metadata verifies the linked erratum. The correction text and its effect were not verified.",
+      "direct_fetch_outcome": "RENDERED_BIBLIOGRAPHIC_METADATA_ONLY"
+    }
+  ],
+  "findings": [
+    "The NMPA notice documents a defined combination indication in China. Its scope is specific to a prior-treatment and genetic subgroup.",
+    "The multinational HARMONi trial and an identifiable two-center retrospective study are distinct evidence designs. The retrospective study is newly indexed here as an aggregate lead.",
+    "The literature index lists an erratum for the HARMONi article. Its implications require the full correction to be checked."
+  ],
+  "counterevidence": [
+    "The retrospective study is susceptible to residual confounding. Trials and observational results have different populations, interventions and endpoints.",
+    "A scoped authorization cannot transfer to other lines, histologies or individual predictions."
+  ],
+  "alternative_explanations": [
+    "Different comparison groups, prior lines and patient selection can explain apparent outcome differences without a generalizable effect."
+  ],
+  "conclusion": "Keep the public preview folded. Existing scoped approval and aggregate studies are identifiable. The reviewed record leaves generalizable hospital-level conclusions and patient-specific inference outside the established boundary.",
+  "unknowns": [
+    "Full verified correction, comparable cohort and treatment-line alignment, and independent external validation of aggregate findings."
+  ],
+  "falsification_conditions": [
+    "A verified correction or appropriately matched prospective outcome dataset could change the relevant aggregate conclusion after existing substantive review."
+  ],
+  "limitations": "Direct article bodies were unavailable in this run. The public-text abstract supports identification and study design only. This is a research receipt and provides no patient-specific or treatment recommendation.",
+  "review_complete": false,
+  "result": "REVIEW_INCOMPLETE",
+  "new_evidence_ids": [
+    "SRC-NMPA-IVONESCIMAB-20250219",
+    "SRC-PMID-42703567",
+    "SRC-PMID-42805208"
+  ],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/nsq-nsclc-china/stop-v0.1.html",
+    "/cases/nsq-nsclc-china/events/harmoni-multinational-phase3-2026/"
+  ]
+}

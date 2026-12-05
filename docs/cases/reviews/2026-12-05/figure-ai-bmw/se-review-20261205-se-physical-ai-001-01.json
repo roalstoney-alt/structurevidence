@@ -1,0 +1,108 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-PHYSICAL-AI-001",
+  "case_slug": "figure-ai-bmw",
+  "review_id": "SE-REVIEW-20261205-SE-PHYSICAL-AI-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.428582+00:00",
+  "scope": "External provisional study. Recheck evidence for Figure 02 body-shop work versus Figure 03 sequencing performance and the distinct BMW Leipzig deployment.",
+  "queries": [
+    "site:press.bmwgroup.com Figure 02 Figure 03 Spartanburg December 2026 November humanoid plant BMW latest results operating period acceptance",
+    "site:figure.ai BMW Figure 02 2026 11 months 30000 Figure 03 Spartanburg Leipzig December 2026 operational replacement",
+    "site:press.bmwgroup.com T0458778EN Figure 03 Spartanburg logistics published deployment trial concluded duration"
+  ],
+  "sources": [
+    {
+      "id": "SRC-FIGURE-EXTERNAL-PROVISIONAL",
+      "url": "https://raw.githubusercontent.com/roalstoney-alt/se-dual-case-public/main/SE-PHYSICAL-AI-001.md",
+      "publisher": "StructEvidence external study",
+      "role": "PRIOR_BOUNDED_REVIEW",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:17.347329+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "4117ab14eb4dbc8715bdda008ed6cd21cd724a1db23db0e4e379e6dcee28fbd0",
+      "boundary": "Separately hosted historical research with a 21 October 2026 evidence cutoff.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-FIGURE-02-BMW-20251119",
+      "url": "https://www.figure.ai/news/production-at-bmw",
+      "publisher": "Figure",
+      "role": "VENDOR",
+      "published_at": "2025-11-19",
+      "retrieved_at": "2026-12-05T05:42:16.553482+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "c45aedeb9ad0bbfce495c30516d4e02d8e034fcb31af080c1dec1937f01798f5",
+      "boundary": "Source-party reporting of Figure 02 body-shop throughput and project metrics.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-BMW-LEIPZIG-T0455864EN",
+      "url": "https://newsroom.bmwgroup.com/global/bmw-group-to-deploy-humanoid-robots-in-production-in-germany-for-the-first-time",
+      "publisher": "BMW",
+      "role": "BUYER",
+      "published_at": "2026-02-27",
+      "retrieved_at": "2026-12-05T05:42:19.859789+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "4618e1ed95f4f8cc70c9dacdc2d16f545e0751d5f177c78de3fcc0ca85f58ccc",
+      "boundary": "Retrospective on BMW production experience and a separately scoped Leipzig project.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-BMW-FIGURE03-20260625",
+      "url": "https://newsroom.bmwgroup.com/americas/en-ca/bmw-group-advances-the-use-of-physical-ai-in-production-with-figure-03-project-in-spartanburg",
+      "publisher": "BMW",
+      "role": "BUYER",
+      "published_at": "2026-06-25",
+      "retrieved_at": "2026-12-05T05:42:19.868858+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "0005a5d11bbd64ad40a258b758afd82120738a92fa6e7eb1119bdb601ffac677",
+      "boundary": "Buyer describes a new logistics sequencing use case at Spartanburg.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-FIGURE-03-BMW-20260630",
+      "url": "https://www.figure.ai/news/f-03-at-bmw",
+      "publisher": "Figure",
+      "role": "VENDOR",
+      "published_at": "2026-06-30",
+      "retrieved_at": "2026-12-05T05:42:16.852448+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "a6cd83065895519ea5018d674cd6a606afdd4bb73c8ff95c46b3dbce223dd390",
+      "boundary": "Vendor describes first demonstration in the manufacturing environment.",
+      "direct_fetch_outcome": "HTTP_200"
+    }
+  ],
+  "findings": [
+    "BMW and Figure document bounded Figure 02 work in the Spartanburg body shop and describe reported aggregate contribution to production.",
+    "The buyer and vendor announce or show the Figure 03 logistics use case separately."
+  ],
+  "counterevidence": [
+    "Buyer and vendor project totals are attributed disclosures with shared project provenance.",
+    "The searched material did not provide authenticated Figure 03 acceptance, measured reliability, intervention rates or running economics."
+  ],
+  "alternative_explanations": [
+    "Pilot demonstrations and tracked operational shifts can produce credible task-level evidence while leaving long-run fleet performance open.",
+    "The distinct Leipzig project cannot serve as direct evidence of Figure 03 acceptance at Spartanburg."
+  ],
+  "conclusion": "The provisional study continues to support bounded Figure 02 production use as attributed. Figure 03 logistics demonstration is documented, with sustained customer acceptance still unresolved in this review.",
+  "unknowns": [
+    "Exact generation-specific acceptance criteria, observed operational duration, intervention rate, costs and safety evidence."
+  ],
+  "falsification_conditions": [
+    "A dated buyer acceptance or independently reviewable operating dataset identifying the Figure 03 logistics workflow would reopen the conclusion."
+  ],
+  "limitations": "The study remains externally hosted and provisional. Public manufacturer and buyer statements do not constitute independent certification.",
+  "review_complete": false,
+  "result": "REVIEW_INCOMPLETE",
+  "new_evidence_ids": [],
+  "canonical_state_changed": false,
+  "prior_records": []
+}

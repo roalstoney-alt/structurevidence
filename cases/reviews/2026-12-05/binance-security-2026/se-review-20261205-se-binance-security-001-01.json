@@ -1,0 +1,100 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-BINANCE-SECURITY-001",
+  "case_slug": "binance-security-2026",
+  "review_id": "SE-REVIEW-20261205-SE-BINANCE-SECURITY-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.424454+00:00",
+  "scope": "Assess later public operator, law-enforcement and court records for incident attribution and the separate recovery, reserve and customer-outcome questions.",
+  "queries": [
+    "Binance October 29 30 2026 security incident November December Binance statement root cause official investigation withdrawal disclosure",
+    "site:fbi.gov Binance North Korea October 2026 public attribution Binance TraderTraitor",
+    "site:justice.gov Binance October 29 2026 December December 1 complaint FBI official crypto assets disputed amount 2026"
+  ],
+  "sources": [
+    {
+      "id": "SRC-BINANCE-INITIAL-20261030",
+      "url": "https://www.binance.com/en-GB/support/announcement/security-incident-update-2026-10-30-c5a8729a97ac486d963784d96c5642d7",
+      "publisher": "Binance",
+      "role": "OPERATOR",
+      "published_at": "2026-10-30",
+      "retrieved_at": "2026-12-05T05:42:13.955651+00:00",
+      "http_status": null,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Direct transport unavailable. The frozen case source registry retains the preliminary operator statement.",
+      "direct_fetch_outcome": "TRANSPORT_UNAVAILABLE"
+    },
+    {
+      "id": "SRC-BINANCE-FOLLOWUP",
+      "url": "https://www.binance.com/en-JP/square/post/384312159834579",
+      "publisher": "Binance",
+      "role": "OPERATOR",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:14.231864+00:00",
+      "http_status": null,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Direct transport unavailable on this review. Search leads alone are excluded from findings.",
+      "direct_fetch_outcome": "TRANSPORT_UNAVAILABLE"
+    },
+    {
+      "id": "SRC-FBI-BINANCE-20261031",
+      "url": "https://www.fbi.gov/investigate/cyber/alerts/2026/north-korea-responsible-for-6-billion-binance-attack",
+      "publisher": "FBI",
+      "role": "LAW_ENFORCEMENT",
+      "published_at": "2026-10-31",
+      "retrieved_at": "2026-12-05T05:42:14.993272+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "cd9c244cc50ef84628416786681830271c5b634c7313a809e302888cd901e828",
+      "boundary": "Official public attribution assessment and event-scale statement.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-DOJ-BINANCE-COMPLAINT-20261123",
+      "url": "https://www.justice.gov/usao-dc/media/1473936/dl?inline",
+      "publisher": "US Department of Justice",
+      "role": "COURT_FILING",
+      "published_at": "2026-11-23",
+      "retrieved_at": "2026-12-05T05:42:15.875318+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "034c90959e58d4feb0f8df0be96863a9b6b4f06257355467e66dddeee7a0940d",
+      "boundary": "Verified civil forfeiture complaint records government allegations and a defined subset of assets.",
+      "direct_fetch_outcome": "HTTP_200"
+    }
+  ],
+  "findings": [
+    "The FBI issued a public attribution assessment after the existing 30 October freeze.",
+    "A later federal civil complaint states the government case for forfeiture of a defined subset of assets."
+  ],
+  "counterevidence": [
+    "A law-enforcement assessment is an attributed finding. A filed complaint leaves adjudication and ultimate disposition open.",
+    "Asset identification, restraint, recovery and actual customer compensation have different meanings and denominators."
+  ],
+  "alternative_explanations": [
+    "Operator, analytics and enforcement totals may describe different dates, assets and procedural scopes."
+  ],
+  "conclusion": "Later official records add attributable investigative and legal evidence. The reviewed material leaves final loss reconciliation, net recovery, reserves and completed customer compensation open.",
+  "unknowns": [
+    "Final adjudication or recovery records, an auditable asset reconciliation and verified customer outcomes."
+  ],
+  "falsification_conditions": [
+    "A reconciled audited reserve snapshot, final orders and transaction-level reconciliation of returned customer assets would reopen the relevant finding."
+  ],
+  "limitations": "Current operator pages were not directly retrievable. This review summarizes published official assessments and allegations at a high level and omits operational attack detail.",
+  "review_complete": false,
+  "result": "REVIEW_INCOMPLETE",
+  "new_evidence_ids": [
+    "SRC-FBI-BINANCE-20261031",
+    "SRC-DOJ-BINANCE-COMPLAINT-20261123"
+  ],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/binance-security-2026/source-registry-v0.1.json",
+    "/cases/binance-security-2026/state-transitions-v0.1.json"
+  ]
+}

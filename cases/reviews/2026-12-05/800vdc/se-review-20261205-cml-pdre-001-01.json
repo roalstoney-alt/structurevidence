@@ -1,0 +1,133 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "review_id": "SE-REVIEW-20261205-CML-PDRE-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.416872+00:00",
+  "scope": "Public proof of site-level SST-to-800 VDC field operation, commissioning, technical acceptance and replication. Reconciles all five named events and searches for newer first-party or independent evidence. Also checked the retained 27 November daily review material against published event identities.",
+  "queries": [
+    "800 VDC data center site commissioning operation Envision Galaxy Chindata independent acceptance 2026 November December deployment 800 VDC SST",
+    "2026 December 800 VDC independent field site deployment Vertiv SolarEdge Sungrow Vantage Heron Envision Nasdaq December 2026 commissioning operator",
+    "site:ti.com TIDA-011012 November 2026 50-kW solid state transformer reference design 800 VDC",
+    "site:chindatagroup.com 2026 800VDC Sangyuan solid state transformer July Chindata 533"
+  ],
+  "sources": [
+    {
+      "id": "SRC-CHINDATA-533",
+      "url": "https://www.chindatagroup.com/media/news/533.html",
+      "publisher": "Chindata",
+      "role": "OPERATOR",
+      "published_at": "2026-07-02",
+      "retrieved_at": "2026-12-05T05:42:19.587038+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "f6574668d2562e3f31e9d7b3b8805540a5305a3b99428d9b6293ce30561fd024",
+      "boundary": "Commercial operation at the named Sangyuan site is the previously accepted single-instance evidence.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-SOLAREDGE-OCP-20261013",
+      "url": "https://solaredge.gcs-web.com/news-releases/news-release-details/solaredge-showcases-mvac-800-vdc-ai-factory-power-technology",
+      "publisher": "SolarEdge",
+      "role": "VENDOR",
+      "published_at": "2026-10-13",
+      "retrieved_at": "2026-12-05T05:42:13.267560+00:00",
+      "http_status": 403,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Direct recheck blocked; the earlier public event and frozen snapshot document a technology showcase.",
+      "direct_fetch_outcome": "HTTP_403"
+    },
+    {
+      "id": "SRC-SUNGROW-1749",
+      "url": "https://cn.sungrowpower.com/news/1749.html",
+      "publisher": "Sungrow",
+      "role": "VENDOR",
+      "published_at": "2026-10-15",
+      "retrieved_at": "2026-12-05T05:42:16.038614+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "a9ca3b6e64e84c891cc48409a2e2e5e551ad599b40ff303613134f391ac89556",
+      "boundary": "Vendor reports system-level standards certification, a distinct claim from named site operation.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-VANTAGE-HERON-20261021",
+      "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+      "publisher": "Vantage and Heron",
+      "role": "ISSUERS",
+      "published_at": "2026-10-21",
+      "retrieved_at": "2026-12-05T05:42:13.211377+00:00",
+      "http_status": 403,
+      "access": "SOURCE_UNAVAILABLE",
+      "sha256": null,
+      "boundary": "Direct recheck blocked; the earlier public event documents reserved future manufacturing capacity.",
+      "direct_fetch_outcome": "HTTP_403"
+    },
+    {
+      "id": "SRC-ENVISION-GALAXY-20261102",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+      "publisher": "Envision",
+      "role": "OPERATOR",
+      "published_at": "2026-11-02",
+      "retrieved_at": "2026-12-05T05:42:13.312822+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "d21790c67a4788b7c8df2041a4e0f919ab1f72600b0a94e5843fdcb1287eac8e",
+      "boundary": "Operator reports an integrated system powering live workloads at Galaxy.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-TI-TIDA-011012",
+      "url": "https://www.ti.com/tool/TIDA-011012",
+      "publisher": "Texas Instruments",
+      "role": "DESIGN_PUBLISHER",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:13.265607+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "df6b395ec1bdfc44ec6c46a43ab6d20314b9f1699f5540b561f1161f25ef344b",
+      "boundary": "Reference design is a separate engineering artifact rather than site acceptance.",
+      "direct_fetch_outcome": "HTTP_200"
+    }
+  ],
+  "findings": [
+    "Chindata retains the accepted Sangyuan single-instance position.",
+    "SolarEdge showed development hardware. Sungrow reported certification. Vantage and Heron reserved future manufacturing capacity.",
+    "Envision reported live workloads at Galaxy. The scoped public event review was recorded on 10 November 2026.",
+    "Texas Instruments publishes a modular SST reference design. Its documentation is newly linked in this assessment.",
+    "The later public-scope daily review material dated 27 November rechecks Envision and the already registered capacity agreement. It identifies no additional unique qualifying event in that review scope."
+  ],
+  "counterevidence": [
+    "The showcase, certification, capacity agreement and reference design do not establish an independently accepted field deployment.",
+    "The newer reports located in search did not supply an independently measured Galaxy operating interval or commissioning packet."
+  ],
+  "alternative_explanations": [
+    "The Galaxy disclosure could describe a bounded subsystem serving actual workloads within a broader development or pilot program.",
+    "Project capacity, subsystem IT load and reference-design ratings describe different scopes."
+  ],
+  "conclusion": "Retain the accepted Chindata single-instance state. Galaxy adds a distinct operator-reported named-site deployment, with independent technical acceptance and replication still open.",
+  "unknowns": [
+    "Galaxy acceptance protocol, qualified sustained load, measurement period, independent field performance and repeat deployment."
+  ],
+  "falsification_conditions": [
+    "A signed customer or independent commissioning record naming the exact architecture and site, accompanied by dated load and performance measurements, would reopen the acceptance question."
+  ],
+  "limitations": "SolarEdge and Vantage returned access denials on direct recheck. The historical public records retain their own captured sources. A complete later commercial-deployment census was outside the search scope.",
+  "review_complete": false,
+  "result": "REVIEW_INCOMPLETE",
+  "new_evidence_ids": [
+    "SRC-TI-TIDA-011012"
+  ],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/800vdc/stop-v0.1.html",
+    "/cases/800vdc/events/solaredge-ocp-2026/",
+    "/cases/800vdc/events/sungrow-enerneo-certification-2026/",
+    "/cases/800vdc/events/vantage-heron-capacity-agreement-2026/",
+    "/cases/800vdc/events/envision-galaxy-800vdc-2026/"
+  ]
+}

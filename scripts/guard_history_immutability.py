@@ -13,6 +13,8 @@ PATTERNS = (
     "data/ops/se/reports/*.md",
     "data/ops/se/x-candidates/*.json",
     "data/ops/se/reconciliations/*.json",
+    "cases/reviews/*/*/*.json",
+    "docs/cases/reviews/*/*/*.json",
     "cases/*/search-review-*.json",
     "docs/cases/*/search-review-*.json",
     "cases/*/events/*/index.json",

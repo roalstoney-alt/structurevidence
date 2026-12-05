@@ -1,0 +1,100 @@
+{
+  "schema": "se-public-bounded-case-review-v1",
+  "visibility": "PUBLIC",
+  "permission": "P0",
+  "case_id": "SE-AI-COMPUTE-OBLIGATIONS-001",
+  "case_slug": "anthropic-compute-obligations",
+  "review_id": "SE-REVIEW-20261205-SE-AI-COMPUTE-OBLIGATIONS-001-01",
+  "started_at": "2026-12-05T05:39:55.228272+00:00",
+  "completed_at": "2026-12-05T05:49:01.421479+00:00",
+  "scope": "Review the filed prospectus, later reporting and the already public release receipt for compute obligations, liquidity and formal activation scope.",
+  "queries": [
+    "site:sec.gov Anthropic compute obligations prospectus November 19 2026 Anthropic filing December 2026 commitments supplemental",
+    "site:sec.gov/Archives/edgar/data/2130357/ Anthropic December 2026 8-k compute capacity revised lease filing"
+  ],
+  "sources": [
+    {
+      "id": "SRC-AICO-424B4-20261119",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm",
+      "publisher": "Anthropic via SEC EDGAR",
+      "role": "ISSUER_FILING",
+      "published_at": "2026-11-19",
+      "retrieved_at": "2026-12-05T05:42:18.078472+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "870f5addf14e93ab6457c2b2047f138bf63cd8380d81f49e94deba7b2bab5e5e",
+      "boundary": "Final prospectus with contractual obligation definitions and temporal cutoffs.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-AICO-EDGAR-SUBMISSIONS",
+      "url": "https://data.sec.gov/submissions/CIK0002130357.json",
+      "publisher": "SEC EDGAR",
+      "role": "FILING_INDEX",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:13.763785+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "08b619a27f10da9d4dbfc506108ddaafa24144a6efba58456d90215418b31a09",
+      "boundary": "Latest listed records included an ownership Form 4 and an IPO-related Form 8-K.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-AICO-8K-20261125",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm",
+      "publisher": "Anthropic via SEC EDGAR",
+      "role": "ISSUER_FILING",
+      "published_at": "2026-11-25",
+      "retrieved_at": "2026-12-05T05:45:29.754771+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "fcf4037fdc8c2db8daecc1081de0f3c354689f6f06488145a049edbfd038d94d",
+      "boundary": "Confirms an IPO closing on 20 November. The filed event scope differs from a compute obligation schedule.",
+      "direct_fetch_outcome": "HTTP_200"
+    },
+    {
+      "id": "SRC-AICO-PUBLICATION-OBSERVATION",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json",
+      "publisher": "StructEvidence",
+      "role": "PUBLICATION_RECEIPT",
+      "published_at": null,
+      "retrieved_at": "2026-12-05T05:42:13.760726+00:00",
+      "http_status": 200,
+      "access": "HTTP_READ",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "boundary": "Phase 1 visibility verified. Formal activation overlay review remains pending.",
+      "direct_fetch_outcome": "HTTP_200"
+    }
+  ],
+  "findings": [
+    "The 424B4 remains the relevant issuer source for the frozen compute-obligation assessment.",
+    "The later 8-K reports the completed IPO. This is a separately bounded financing disclosure.",
+    "The first-phase publication is documented. No final activation overlay is registered in the reviewed public baseline."
+  ],
+  "counterevidence": [
+    "The selected later 8-K and Form 4 listings supply no replacement schedule for use in this case assessment.",
+    "Future service commitments, booked debt and cash burn measure different things."
+  ],
+  "alternative_explanations": [
+    "A change in available financing may affect liquidity without changing contracted capacity, timing, utilization or cash payments."
+  ],
+  "conclusion": "Retain the issuer-attributed compute-obligation boundaries. The IPO closing can be cited separately. Formal case activation remains pending its documented overlay gate.",
+  "unknowns": [
+    "Comparable realized compute spending, contract-specific utilization and formal overlay authorization tied to final deployment."
+  ],
+  "falsification_conditions": [
+    "A dated replacement schedule, amended agreement, reconciled cash-flow disclosure or a verifiable authorized activation overlay would reopen the corresponding question."
+  ],
+  "limitations": "Bounded review of public filings and release receipts. It makes no certification, valuation judgment or inference from nonpublic agreements.",
+  "review_complete": true,
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "new_evidence_ids": [
+    "SRC-AICO-8K-20261125"
+  ],
+  "canonical_state_changed": false,
+  "prior_records": [
+    "/cases/anthropic-compute-obligations/",
+    "/cases/anthropic-compute-obligations/claims-v0.2.jsonl",
+    "/cases/publication-status-v0.1.json"
+  ]
+}

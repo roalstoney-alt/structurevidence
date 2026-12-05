@@ -6,6 +6,9 @@ on:
     paths:
       - '.github/workflows/case-review-freshness.yml'
       - 'scripts/export_case_review_status.py'
+      - 'scripts/case_review_projection.py'
+      - 'scripts/test_case_review_projection.py'
+      - 'cases/reviews/**'
       - 'scripts/test_case_review_status.py'
       - 'scripts/validate_case_watch.py'
       - 'scripts/test_case_watch.py'
@@ -18,6 +21,9 @@ on:
     paths:
       - '.github/workflows/case-review-freshness.yml'
       - 'scripts/export_case_review_status.py'
+      - 'scripts/case_review_projection.py'
+      - 'scripts/test_case_review_projection.py'
+      - 'cases/reviews/**'
       - 'scripts/test_case_review_status.py'
       - 'data/case-watch/**'
       - 'cases/index.html'
@@ -42,10 +48,14 @@ jobs:
       - name: Review clocks and frozen case-watch controls
         run: |
           python scripts/test_case_review_status.py
+          python scripts/test_case_review_projection.py
           python scripts/test_case_watch.py
           python scripts/test_irkutsk_publication.py
           python scripts/test_irkutsk_alias_repair.py
       - name: Deterministic index and review status
         run: |
-          python scripts/export_case_review_status.py
-          git diff --exit-code -- cases/index.html docs/cases/index.html cases/review-status.json docs/cases/review-status.json
+          python scripts/export_case_review_status.py --check
+          python scripts/build_public_feed.py --check
+      - name: Check due evidence reviews
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/export_case_review_status.py --check --check-freshness
