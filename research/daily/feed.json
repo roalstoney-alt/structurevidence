@@ -1,6 +1,22 @@
 {
   "records": [
     {
+      "event_at": "2026-12-07T02:00:00+00:00",
+      "id": "lr-mos-235-night-session-2026-12-06",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-08T15:07:53.390661+00:00",
+      "sha256": "a6e966f53dcde21fdf5bf4ea0f6099670736b2e73ebb41d9930ed5d121859f71",
+      "url": "https://structurevidence.org/research/daily/records/lr-mos-235-night-session-2026-12-06/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-coverage-2026-12-08",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-08T15:07:53.390661+00:00",
+      "sha256": "be49b6b5a6e94c49aee030ce06e64996d87e62f40f3f3d7fb996f9d82b2a2045",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-08/"
+    },
+    {
       "event_at": null,
       "id": "lr-research-closeout-2026-12-05",
       "kind": "OPERATIONAL_STATUS",

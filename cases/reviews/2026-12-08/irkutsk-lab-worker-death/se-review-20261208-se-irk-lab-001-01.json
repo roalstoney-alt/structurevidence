@@ -1,0 +1,80 @@
+{
+  "alternative_explanations": [
+    "A source can confirm that a death was reported while the underlying cause and occupational link remain unresolved."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-IRK-LAB-001",
+  "case_slug": "irkutsk-lab-worker-death",
+  "completed_at": "2026-12-08T15:07:53.388514+00:00",
+  "conclusion": "Preserve the reported death and undetermined etiology in the established public source boundary. The follow-up coverage is incomplete.",
+  "counterevidence": [
+    "The accessible ECDC case entry provides attribution and context. No distinct updated primary classification was verified in these reads."
+  ],
+  "falsification_conditions": [
+    "A dated public correction or additional directly attributable statement from the responsible health authority could change the bounded conclusion."
+  ],
+  "findings": [
+    "The previously recorded WHO and ECDC documents remain accessible. Their decisive incident details trace to the same reporting chain."
+  ],
+  "limitations": "Coverage includes public authority documents only. The archive returned HTTP 404. No private information or substantive new medical conclusion is included.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-05/irkutsk-lab-worker-death/se-review-20261205-se-irk-lab-001-01.json"
+  ],
+  "queries": [
+    "December Irkutsk follow-up, official correction and WHO or ECDC notice",
+    "Prior WHO report and ECDC attribution or later surveillance entry"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261208-SE-IRK-LAB-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Consolidated direct and indirect public-source review of the reported Irkutsk incident and any public correction to the reported classification.",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "WHO attributes reported findings to the Russian national focal point and records undetermined etiology.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-IRKWHO",
+      "published_at": "2026-10-10",
+      "publisher": "World Health Organization",
+      "retrieved_at": "2026-12-08T15:05:03.944029+00:00",
+      "role": "PUBLIC_HEALTH_AUTHORITY",
+      "sha256": "1a505b251ded5405f1cefc18db3065e11a4c752dd5655783e3163ae093ba813c",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "ECDC cites WHO and the same reporting chain for the key classification.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-IRKECDC",
+      "published_at": "2026-10-12",
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-08T15:05:04.789905+00:00",
+      "role": "DERIVED_SURVEILLANCE",
+      "sha256": "82c460e26141443a100942032c6ff40892f1c63a8116f9c0eaabcd4d53354024",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00034/2026-10-12"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "The attempted surveillance archive route returned HTTP 404.",
+      "direct_fetch_outcome": "SOURCE_UNAVAILABLE",
+      "http_status": 404,
+      "id": "SRC-IRKECDC-ARCHIVE",
+      "published_at": null,
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-08T15:05:04.787565+00:00",
+      "role": "SURVEILLANCE_ARCHIVE",
+      "sha256": null,
+      "url": "https://www.ecdc.europa.eu/en/publications-and-data/monitoring/all-communicable-disease-threats-reports"
+    }
+  ],
+  "started_at": "2026-12-08T15:02:26.083+00:00",
+  "unknowns": [
+    "Etiology and occupational causal link remain outside verified public evidence. The checked archive did not resolve surveillance coverage."
+  ],
+  "visibility": "PUBLIC"
+}
