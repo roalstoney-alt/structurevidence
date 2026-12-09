@@ -2,137 +2,154 @@
 const evolution = document.querySelector('[data-mvr-asset]');
 
 if (evolution) {
-  const select = document.querySelector('#replay-date');
-  const previous = document.querySelector('#replay-prev');
-  const next = document.querySelector('#replay-next');
-  const play = document.querySelector('#replay-play');
+  const model = JSON.parse(document.querySelector('#atlas-data').textContent);
+  const dates = [...document.querySelectorAll('#replay-date [data-date]')];
+  const [previous, play, next, reset] = ['prev','play','next','reset'].map(id => document.querySelector('#replay-' + id));
   const state = document.querySelector('#replay-state');
   const inspector = document.querySelector('#node-inspector');
   const buttons = [...evolution.querySelectorAll('[data-inspect]')];
+  const captures = new Map(model.captures.map(shot => [shot.id, shot]));
+  const slots = model.real_replay;
+  let selected = model.default;
+  let metric = null;
+  let timer = null;
+  let byId = new Map();
 
-  const ele = (tag, content) => {
-    const element = document.createElement(tag);
-    element.textContent = content;
-    return element;
+  const ele = (tag,text) => {
+    const item = document.createElement(tag);
+    item.textContent = text;
+    return item;
   };
-  const addLink = (href, label) => {
-    const link = ele('a', label);
-    link.href = href;
-    return link;
+  const link = (url,label) => {
+    const anchor = ele('a',label);
+    anchor.href=url;
+    return anchor;
   };
-  const formatValue = row => {
-    const [whole, fraction] = String(row.normalized_value).split('.');
-    return whole.replace(/\B(?=(\d{3})+(?!\d))/g, ',')
-      + (fraction ? '.' + fraction.slice(0, 4) : '') + ' ' + row.unit;
+  const documentation = {
+    'eth-supplies':'https://ethereum.org/en/developers/docs/apis/json-rpc/#eth_call',
+    'hyper-spot':'https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/spot',
+    'hyper-perp':'https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint/perpetuals',
+  };
+  const title = key => key.replaceAll('_',' ').toLowerCase();
+  const fieldBlock = fields => {
+    const dl = document.createElement('dl');
+    dl.className='mvr-detail';
+    for (const [key,value] of Object.entries(fields)) dl.append(ele('dt',key),ele('dd',value));
+    return dl;
   };
 
-  async function start() {
-    const response = await fetch('evidence.json');
-    if (!response.ok) throw new Error('Evidence graph unavailable');
-    const graph = await response.json();
-    if (graph.asset !== evolution.dataset.mvrAsset || !Array.isArray(graph.snapshots)) {
-      throw new Error('Unexpected research registry');
-    }
-    const byId = new Map(graph.nodes.map(node => [node.id, node]));
-    let position = graph.snapshots.length - 1;
-    let selectedMetric = null;
-    let timer = null;
-
-    function records(metric) {
-      return graph.snapshots[position].evidence_ids
-        .map(id => byId.get(id).record)
-        .filter(record => record.metric_id === metric);
-    }
-
-    function showInspector(metric) {
-      if (!metric) return;
-      selectedMetric = metric;
-      const related = records(metric);
-      inspector.replaceChildren(ele('h3', graph.metrics[metric].label));
-      buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.inspect === metric)));
-      if (!related.length) inspector.append(ele('p', 'No comparable observation is recorded for this metric at the selected date.'));
-      for (const row of related) {
-        const details = document.createElement('details');
-        details.open = related.length === 1;
-        details.append(ele('summary', row.measure.replaceAll('_', ' ') + ' · ' + formatValue(row)));
-        const fields = document.createElement('dl');
-        fields.className = 'mvr-detail';
-        const relationships = graph.edges.filter(edge => edge.from === row.id)
-          .map(edge => edge.type + ' → ' + (byId.get(edge.to)?.label || edge.to)).join(' · ');
-        const fieldData = {
-          'Evidence ID': row.id, 'Original value': row.original_value,
-          'Normalized value': row.normalized_value + ' ' + row.unit, 'Effective observation': row.effective_at,
-          'Source published': row.published_at, 'First acquired': row.first_acquired_at, 'Last verified': row.last_verified_at,
-          'Previous comparable': row.previous_comparable || 'Unavailable', 'Source status': row.status.replaceAll('_', ' '),
-          'Relationships': relationships, 'Revision': row.supersedes || 'No superseding record', 'Source SHA-256': row.sha256,
-        };
-        for (const [key, val] of Object.entries(fieldData)) fields.append(ele('dt', key), ele('dd', val));
-        details.append(fields, ele('p', row.limitations));
-        const endpoint = row.source_id.startsWith('eth-')
-          ? 'https://ethereum.org/en/developers/docs/apis/json-rpc/#eth_call'
-          : row.source_id.startsWith('hyper-')
-            ? 'https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint'
-            : row.url;
-        details.append(addLink(endpoint, 'Open original source'), ele('p', 'Response endpoint: ' + row.url));
-        inspector.append(details);
-      }
-      const rules = graph.thresholds.filter(rule => rule.metric_id === metric);
-      for (const rule of rules) {
-        inspector.append(ele('p', rule.id + ' · Missing comparable evidence; first crossing and outcome unavailable. ' + rule.eligibility));
-      }
-    }
-
-    function stop() {
-      if (timer !== null) clearInterval(timer);
-      timer = null;
-      play.textContent = 'Play';
-      play.setAttribute('aria-pressed', 'false');
-    }
-
-    function render() {
-      const snapshot = graph.snapshots[position];
-      select.value = snapshot.id;
-      previous.disabled = position === 0;
-      next.disabled = position === graph.snapshots.length - 1;
-      state.textContent = snapshot.captured_at
-        ? 'Actual acquisition completed ' + snapshot.captured_at + '. Captured after the intended daily cutoff.'
-        : 'Historical snapshot unverified. No observation is carried into this cutoff.';
-      for (const button of buttons) {
-        const matched = records(button.dataset.inspect);
-        const stale = matched.length && matched.every(record => record.status === 'STALE_HISTORICAL_REFERENCE');
-        const tag = !matched.length ? 'Missing' : stale ? 'Stale reference' : matched.some(record =>
-          record.status === 'VERIFIED_CHAIN_READ') ? 'Finalized chain read' : 'Attributed capture';
-        button.closest('[data-metric]').dataset.state = !matched.length ? 'missing' : stale ? 'stale' : 'observed';
-        button.querySelector('[data-summary]').textContent = matched.length
-          ? matched[0].measure.replaceAll('_', ' ') + ' · ' + formatValue(matched[0])
-          : 'No observation at this date';
-        button.querySelector('[data-node-state]').textContent = tag;
-      }
-      showInspector(selectedMetric);
-    }
-
-    select.addEventListener('change', () => { stop(); position = select.selectedIndex; render(); });
-    previous.addEventListener('click', () => { stop(); position--; render(); });
-    next.addEventListener('click', () => { stop(); position++; render(); });
-    play.addEventListener('click', () => {
-      if (timer !== null) { stop(); return; }
-      if (position === graph.snapshots.length - 1) { position = 0; render(); }
-      play.textContent = 'Pause';
-      play.setAttribute('aria-pressed', 'true');
-      timer = setInterval(() => {
-        position++;
-        render();
-        if (position === graph.snapshots.length - 1) stop();
-      }, 1400);
+  function inspect(graph, id) {
+    metric=id;
+    const group=captures.get(selected).groups[id];
+    const label=graph.metrics[id].label;
+    inspector.replaceChildren(ele('h3',label),ele('p',title(group.state) + ' · ' + group.relationships.join(' / ')));
+    buttons.forEach(button => {
+      if(button.dataset.inspect===id) button.setAttribute('aria-current','true');
+      else button.removeAttribute('aria-current');
     });
-    buttons.forEach(button => button.addEventListener('click', () => showInspector(button.dataset.inspect)));
-    document.addEventListener('visibilitychange', () => { if (document.hidden) stop(); });
-    render();
-    evolution.dataset.ready = 'true';
+    if (!group.ids.length) inspector.append(ele('p','No observation supports this metric at the selected date.'));
+    for (const ident of group.ids) {
+      const row=byId.get(ident).record;
+      const details=document.createElement('details');
+      details.className='mvr-source';
+      details.open=ident===group.ids[0];
+      details.append(ele('summary',row.measure.replaceAll('_',' ') + ' · ' + row.normalized_value + ' ' + row.unit));
+      const prior=byId.get(row.previous_comparable)?.record;
+      const edges=graph.edges.filter(edge=>edge.from===row.id).map(edge=>edge.type + ' → ' + (byId.get(edge.to)?.label || edge.to));
+      details.append(fieldBlock({
+        'Evidence ID':row.id,'Definition':row.definition,'Unit':row.unit,'Original value':row.original_value,
+        'Effective observation':row.effective_at,'Source published':row.published_at,'First acquired':row.first_acquired_at,
+        'Last verified':row.last_verified_at,'Previous comparable':prior ? prior.normalized_value + ' ' + prior.unit + ' · ' + prior.id : (row.previous_comparable || 'Unavailable'),
+        'Verification':title(row.status),'Relations':edges.join(' · '),'Source SHA-256':row.sha256,
+        'Supersedes':row.supersedes || 'None',
+      }),ele('p',row.limitations),
+      link(documentation[row.source_id] || row.url,'Open original source'),
+      ele('p','Response endpoint: '+row.url));
+      inspector.append(details);
+    }
+    for (const rule of graph.thresholds.filter(row=>row.metric_id===id)) {
+      inspector.append(ele('p',rule.id+' · '+rule.eligibility));
+    }
   }
 
-  start().catch(() => {
-    state.textContent = 'Interactive replay is unavailable. The dated record and source register remain accessible below.';
-    [select, previous, next, play].forEach(control => { control.disabled = true; });
+  function stop() {
+    if(timer!==null) clearInterval(timer);
+    timer=null;
+    play.textContent='Play';
+    play.setAttribute('aria-pressed','false');
+  }
+
+  function render(graph) {
+    const shot=captures.get(selected);
+    dates.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.date===selected)));
+    evolution.dataset.snapshot=selected;
+    state.textContent=shot.captured_at
+      ? 'Actual acquisition · '+new Date(shot.captured_at).toLocaleString('en-GB',{day:'2-digit',month:'short',year:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'
+      : 'Unverified cutoff · no actual observation at '+shot.intended_cutoff+'.';
+    const index=slots.indexOf(selected);
+    const real=slots.length>1;
+    previous.disabled=!real || index <= 0;
+    next.disabled=!real || index < 0 || index>=slots.length-1;
+    play.disabled=!real;
+    reset.disabled=selected===model.default && timer===null;
+    for(const button of buttons) {
+      const id=button.dataset.inspect;
+      const group=shot.groups[id];
+      const [symbol,tag]=model.states[group.state];
+      button.dataset.state=group.state;
+      button.querySelector('title').textContent=graph.metrics[id].label+' · '+title(group.state);
+      button.setAttribute('aria-label',graph.metrics[id].label+' · '+title(group.state));
+      button.querySelector('[data-node-status]').textContent=symbol+' '+tag;
+      const edge=evolution.querySelector('[data-edge="'+id+'"]');
+      edge.dataset.state=group.state;
+      edge.dataset.relation=group.relationships.join(' / ');
+      edge.querySelector('title').textContent=edge.dataset.relation+' · '+id+' to '+model.claim;
+    }
+    if(metric) inspect(graph,metric);
+  }
+
+  async function start() {
+    const response=await fetch('evidence.json');
+    if(!response.ok) throw new Error('Evidence graph unavailable');
+    const graph=await response.json();
+    if(graph.asset!==model.asset || graph.asset!==evolution.dataset.mvrAsset) throw new Error('Evidence graph asset mismatch');
+    byId=new Map(graph.nodes.map(node=>[node.id,node]));
+    for(const shot of captures.values()) {
+      for(const [id,group] of Object.entries(shot.groups)) {
+        if(!group.ids.every(evidence=>byId.get(evidence)?.record?.metric_id===id)) throw new Error('Evidence is not bound to its registered slot');
+      }
+    }
+    const move=(id)=>{ stop(); selected=id; render(graph); };
+    dates.forEach(button=>button.addEventListener('click',()=>move(button.dataset.date)));
+    previous.addEventListener('click',()=>move(slots[slots.indexOf(selected)-1]));
+    next.addEventListener('click',()=>move(slots[slots.indexOf(selected)+1]));
+    reset.addEventListener('click',()=>move(model.default));
+    buttons.forEach(button=>button.addEventListener('click', event => {
+      event.preventDefault();
+      inspect(graph,button.dataset.inspect);
+      if(window.matchMedia('(max-width: 760px)').matches) inspector.scrollIntoView({block:'nearest',behavior:'instant'});
+    }));
+    play.addEventListener('click',()=>{
+      if(timer!==null) { stop(); render(graph); return; }
+      if(slots.length<2) return;
+      if(!slots.includes(selected) || selected===slots.at(-1)) selected=slots[0];
+      play.textContent='Pause';
+      play.setAttribute('aria-pressed','true');
+      timer=setInterval(()=>{
+        selected=slots[slots.indexOf(selected)+1];
+        if(selected===slots.at(-1)) stop();
+        render(graph);
+      },1700);
+      render(graph);
+    });
+    document.addEventListener('visibilitychange',()=>{if(document.hidden){stop();render(graph);}});
+    render(graph);
+    evolution.dataset.ready='true';
+  }
+
+  start().catch(error=>{
+    state.textContent='Interactive replay unavailable. Use the initial graph and the source records below.';
+    console.error(error.message);
+    [...dates,previous,play,next,reset].forEach(control=>{control.disabled=true;});
   });
 }

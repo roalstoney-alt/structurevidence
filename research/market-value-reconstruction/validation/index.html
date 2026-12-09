@@ -4,8 +4,10 @@
 <meta name="robots" content="noindex,nofollow">
 <title>Validation | StructEvidence</title>
 <link rel="canonical" href="https://structurevidence.org/research/market-value-reconstruction/validation/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/product.css">
 <link rel="stylesheet" href="/assets/se-mvr.css">
+<link rel="stylesheet" href="/assets/se-mvr-ui-002.css">
 <script src="/assets/se-mvr.js" defer></script>
 </head>
 <body class="product-site"><a class="skip-link" href="#main">Skip to content</a>
@@ -15,20 +17,62 @@
 <main class="mvr-wrap" id="main"><nav class="mvr-links" aria-label="Market Value Reconstruction">
 <a href="/research/market-value-reconstruction/">Overview</a><a href="/research/market-value-reconstruction/hype/">HYPE</a><a href="/research/market-value-reconstruction/sky/">SKY</a><a href="/research/market-value-reconstruction/syrup/">SYRUP</a>
 <a href="/research/market-value-reconstruction/methodology/">Methodology</a><a href="/research/market-value-reconstruction/validation/">Validation</a></nav>
-<div class="mvr-hero"><p class="eyebrow">SE-MVR-001</p><h1>Validation</h1><p class="mvr-lead">The candidate endpoint and paper comparison must be frozen before prospective scoring.</p></div><section class="mvr-section"><h2>Primary endpoint</h2><p>One-sided improvement: lower mean 80% central interval score for SE1 versus B1 on common eligible prospective rows, next 24-hour log return.</p><p>Features require effective and first acquisition timestamps at or before cutoff. No retrofill; purge/embargo at least 168h between fitting and evaluation blocks. Block bootstrap resamples dates jointly across assets. Dec 5, 8, 9 are descriptive only.</p><dl class="mvr-detail"><dt>B0</dt><dd>Lagged returns and realized volatility</dd><dt>B1</dt><dd>B0 plus aligned observable BTC, rates and liquidity controls</dd><dt>SE1</dt><dd>B1 plus separately gated point-in-time evidence features</dd></dl><p>On locked dates and same eligible rows, upper bound of 95% date-block bootstrap CI for SE1 minus B1 interval score below zero, empirical 80% interval coverage between 75% and 85%, and direction robust to preregistered missingness sensitivity.</p><p>Minimum proposal: 180 prospective UTC dates, with at least 80% common-row coverage per asset.</p></section><section class="mvr-section"><h2>Paper-only comparison</h2><ul><li>Full structural confirmation</li><li>Bounded partial evidence</li><li>Fixed-time fixed-allocation control</li></ul><p>Same starting capital, asset set, reference venue, fixed costs/slippage, horizons and portfolio loss budget. Log unmet conditions, assumed risks, scenario upside/downside, stress loss, waiting cost and invalidators before entry. No allocations generated yet.</p></section><section class="mvr-section"><h2>Prospective validation</h2>
-<p><strong>Model not calibrated. Scoring on hold.</strong> Thresholds are provisional. There are no registered crossings or locked prospective price outcomes.</p>
-<p>Price checkpoints are 24, 72 and 168 elapsed hours. Outcomes require matched same-venue observations, time coverage and verified rights.</p>
-<ul class="mvr-blocks"><li><strong>HYPE-T01</strong><p>Identical inclusion/exclusion rules and methodology, exact seven-day pair.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R5</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li><li><strong>HYPE-T02</strong><p>Completed adjacent seven-day windows, same retained revenue definition.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R2</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li><li><strong>SKY-T01</strong><p>Three consecutive UTC days, executed SKY purchases with positive reconciled USD/USDS spend; burns excluded.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R1</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li><li><strong>SKY-T02</strong><p>Same buffer scope, valuation and currency at exact seven-day endpoints.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R1</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li><li><strong>SYRUP-T01</strong><p>Identical material loan, mark basis and documented contractual terms. Candidate ratio is not a solvency threshold.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R1</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li><li><strong>SYRUP-T02</strong><p>Same immediate cash/executable liquidity definition and denominator, expected repayments excluded.</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · R1</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li></ul></section>
+<div class="atlas-landing"><p class="eyebrow">SE-MVR-001 · Prospective validation</p><h1>Structural event and manifestation</h1><p>Observation, crossing and outcome clocks remain separate.</p></div><section class="mvr-section" id="timeline-hype"><h2>HYPE structural timeline</h2><div class="atlas-timeline" data-timeline="HYPE">
+<svg class="atlas-timeline-chart" viewBox="0 0 550 172" role="img" aria-label="HYPE timeline with observation, event and outcome lanes">
+<g class="atlas-ticks"><g><path d="M44.0 27 V143"/><text x="44.0" y="164">05 Dec</text></g><g><path d="M390.3 27 V143"/><text x="390.3" y="164">08 Dec</text></g><g><path d="M505.7 27 V143"/><text x="505.7" y="164">09 Dec</text></g></g>
+<g class="atlas-rails"><path d="M30 40 H532 M30 83 H532 M30 126 H532"/><text x="12" y="44">A</text><text x="12" y="87">B</text><text x="12" y="130">C</text></g>
+<circle data-marker="observation" cx="520.0" cy="40" r="6"><title>Actual acquisition · 09 Dec 2026 · 02:58 UTC</title></circle></svg>
+<ol class="atlas-gap-dates" aria-label="Unverified historical cutoffs"><li>2026-12-05 UTC · unverified cutoff</li><li>2026-12-08 UTC · unverified cutoff</li><li>2026-12-09 UTC · unverified cutoff</li></ol>
+<div class="atlas-lane" data-lane="observations"><h3>A · Evidence observations</h3><ol><li class="atlas-observed" data-observation="acq-2026-12-09">● 09 Dec 2026 · 02:58 UTC</li></ol></div>
+<div class="atlas-lane" data-lane="events"><h3>B · Registered structural events</h3><ol><li>No registered crossing</li></ol></div>
+<div class="atlas-lane" data-lane="outcomes"><h3>C · Matured market outcomes</h3><ol><li>No verified matured outcomes</li></ol></div>
+</div>
+<p class="atlas-outcome-key"><strong>Pending</strong> · Registered event; checkpoint has not matured. <strong>Unknown</strong> · Required evidence absent. <strong>Verified</strong> · Verified endpoint.</p>
+<div class="atlas-thresholds"><details class="atlas-threshold"><summary>HYPE-T01 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>0.01 · change up</dd>
+<dt>Missing conditions or scope</dt><dd>Identical inclusion/exclusion rules and methodology, exact seven-day pair.</dd><dt>Residual risk</dt><dd>R5</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details><details class="atlas-threshold"><summary>HYPE-T02 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>0.20 · change up</dd>
+<dt>Missing conditions or scope</dt><dd>Completed adjacent seven-day windows, same retained revenue definition.</dd><dt>Residual risk</dt><dd>R2</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details></div></section><section class="mvr-section" id="timeline-sky"><h2>SKY structural timeline</h2><div class="atlas-timeline" data-timeline="SKY">
+<svg class="atlas-timeline-chart" viewBox="0 0 550 172" role="img" aria-label="SKY timeline with observation, event and outcome lanes">
+<g class="atlas-ticks"><g><path d="M44.0 27 V143"/><text x="44.0" y="164">05 Dec</text></g><g><path d="M390.3 27 V143"/><text x="390.3" y="164">08 Dec</text></g><g><path d="M505.7 27 V143"/><text x="505.7" y="164">09 Dec</text></g></g>
+<g class="atlas-rails"><path d="M30 40 H532 M30 83 H532 M30 126 H532"/><text x="12" y="44">A</text><text x="12" y="87">B</text><text x="12" y="130">C</text></g>
+<circle data-marker="observation" cx="520.0" cy="40" r="6"><title>Actual acquisition · 09 Dec 2026 · 02:58 UTC</title></circle></svg>
+<ol class="atlas-gap-dates" aria-label="Unverified historical cutoffs"><li>2026-12-05 UTC · unverified cutoff</li><li>2026-12-08 UTC · unverified cutoff</li><li>2026-12-09 UTC · unverified cutoff</li></ol>
+<div class="atlas-lane" data-lane="observations"><h3>A · Evidence observations</h3><ol><li class="atlas-observed" data-observation="acq-2026-12-09">● 09 Dec 2026 · 02:58 UTC</li></ol></div>
+<div class="atlas-lane" data-lane="events"><h3>B · Registered structural events</h3><ol><li>No registered crossing</li></ol></div>
+<div class="atlas-lane" data-lane="outcomes"><h3>C · Matured market outcomes</h3><ol><li>No verified matured outcomes</li></ol></div>
+</div>
+<p class="atlas-outcome-key"><strong>Pending</strong> · Registered event; checkpoint has not matured. <strong>Unknown</strong> · Required evidence absent. <strong>Verified</strong> · Verified endpoint.</p>
+<div class="atlas-thresholds"><details class="atlas-threshold"><summary>SKY-T01 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>2500000 · consecutive</dd>
+<dt>Missing conditions or scope</dt><dd>Three consecutive UTC days, executed SKY purchases with positive reconciled USD/USDS spend; burns excluded.</dd><dt>Residual risk</dt><dd>R1</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details><details class="atlas-threshold"><summary>SKY-T02 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>0.05 · change up</dd>
+<dt>Missing conditions or scope</dt><dd>Same buffer scope, valuation and currency at exact seven-day endpoints.</dd><dt>Residual risk</dt><dd>R1</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details></div></section><section class="mvr-section" id="timeline-syrup"><h2>SYRUP structural timeline</h2><div class="atlas-timeline" data-timeline="SYRUP">
+<svg class="atlas-timeline-chart" viewBox="0 0 550 172" role="img" aria-label="SYRUP timeline with observation, event and outcome lanes">
+<g class="atlas-ticks"><g><path d="M44.0 27 V143"/><text x="44.0" y="164">05 Dec</text></g><g><path d="M390.3 27 V143"/><text x="390.3" y="164">08 Dec</text></g><g><path d="M505.7 27 V143"/><text x="505.7" y="164">09 Dec</text></g></g>
+<g class="atlas-rails"><path d="M30 40 H532 M30 83 H532 M30 126 H532"/><text x="12" y="44">A</text><text x="12" y="87">B</text><text x="12" y="130">C</text></g>
+<circle data-marker="observation" cx="520.0" cy="40" r="6"><title>Actual acquisition · 09 Dec 2026 · 02:58 UTC</title></circle></svg>
+<ol class="atlas-gap-dates" aria-label="Unverified historical cutoffs"><li>2026-12-05 UTC · unverified cutoff</li><li>2026-12-08 UTC · unverified cutoff</li><li>2026-12-09 UTC · unverified cutoff</li></ol>
+<div class="atlas-lane" data-lane="observations"><h3>A · Evidence observations</h3><ol><li class="atlas-observed" data-observation="acq-2026-12-09">● 09 Dec 2026 · 02:58 UTC</li></ol></div>
+<div class="atlas-lane" data-lane="events"><h3>B · Registered structural events</h3><ol><li>No registered crossing</li></ol></div>
+<div class="atlas-lane" data-lane="outcomes"><h3>C · Matured market outcomes</h3><ol><li>No verified matured outcomes</li></ol></div>
+</div>
+<p class="atlas-outcome-key"><strong>Pending</strong> · Registered event; checkpoint has not matured. <strong>Unknown</strong> · Required evidence absent. <strong>Verified</strong> · Verified endpoint.</p>
+<div class="atlas-thresholds"><details class="atlas-threshold"><summary>SYRUP-T01 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>1.50 · cross up</dd>
+<dt>Missing conditions or scope</dt><dd>Identical material loan, mark basis and documented contractual terms. Candidate ratio is not a solvency threshold.</dd><dt>Residual risk</dt><dd>R1</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details><details class="atlas-threshold"><summary>SYRUP-T02 · Missing comparable evidence</summary>
+<dl class="mvr-detail"><dt>Pre-event snapshot</dt><dd>No event</dd><dt>Candidate threshold</dt><dd>0.15 · cross up</dd>
+<dt>Missing conditions or scope</dt><dd>Same immediate cash/executable liquidity definition and denominator, expected repayments excluded.</dd><dt>Residual risk</dt><dd>R1</dd>
+<dt>First observed crossing</dt><dd>Unknown</dd><dt>Reference price</dt><dd>Unknown</dd></dl>
+<ul class="atlas-checkpoints"><li data-outcome-status="UNKNOWN"><strong>T+24h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+72h · UNKNOWN</strong><span>Required evidence absent</span></li><li data-outcome-status="UNKNOWN"><strong>T+168h · UNKNOWN</strong><span>Required evidence absent</span></li></ul></details></div></section><section class="mvr-section"><h2>Primary endpoint</h2><p>One-sided improvement: lower mean 80% central interval score for SE1 versus B1 on common eligible prospective rows, next 24-hour log return.</p><p>Features require effective and first acquisition timestamps at or before cutoff. No retrofill; purge/embargo at least 168h between fitting and evaluation blocks. Block bootstrap resamples dates jointly across assets. Dec 5, 8, 9 are descriptive only.</p><dl class="mvr-detail"><dt>B0</dt><dd>Lagged returns and realized volatility</dd><dt>B1</dt><dd>B0 plus aligned observable BTC, rates and liquidity controls</dd><dt>SE1</dt><dd>B1 plus separately gated point-in-time evidence features</dd></dl><p>On locked dates and same eligible rows, upper bound of 95% date-block bootstrap CI for SE1 minus B1 interval score below zero, empirical 80% interval coverage between 75% and 85%, and direction robust to preregistered missingness sensitivity.</p><p>Minimum proposal: 180 prospective UTC dates, with at least 80% common-row coverage per asset.</p></section><section class="mvr-section"><h2>Paper-only comparison</h2><ul><li>Full structural confirmation</li><li>Bounded partial evidence</li><li>Fixed-time fixed-allocation control</li></ul><p>Same starting capital, asset set, reference venue, fixed costs/slippage, horizons and portfolio loss budget. Log unmet conditions, assumed risks, scenario upside/downside, stress loss, waiting cost and invalidators before entry. No allocations generated yet.</p></section>
 </main></body></html>

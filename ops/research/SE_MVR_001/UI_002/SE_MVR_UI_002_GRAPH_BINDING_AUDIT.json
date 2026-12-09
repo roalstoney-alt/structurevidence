@@ -1,0 +1,818 @@
+{
+  "schema": "se-mvr-ui-002-binding-audit-v1",
+  "source": "Frozen evidence graph, metrics, asset and event/outcome registries",
+  "scopes": {
+    "HYPE": {
+      "asset": "HYPE",
+      "claim": "HYPE-CLAIM",
+      "slots": [
+        "HYPE-M01",
+        "HYPE-M02",
+        "HYPE-M03",
+        "HYPE-M04",
+        "HYPE-M05",
+        "HYPE-M06"
+      ],
+      "captures": [
+        {
+          "id": "2026-12-05-00Z",
+          "label": "2026-12-05 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-05T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "HYPE-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-00Z",
+          "label": "2026-12-08 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-08T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "HYPE-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-00Z",
+          "label": "2026-12-09 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-09T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "HYPE-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "acq-2026-12-09",
+          "label": "2026-12-09 · actual acquisition",
+          "captured_at": "2026-12-09T02:58:19.942370+00:00",
+          "intended_cutoff": null,
+          "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE",
+          "groups": {
+            "HYPE-M01": {
+              "ids": [
+                "HYPE-M01-spot_turnover-1d9eba0bb682",
+                "HYPE-M01-perp_coin_turnover-1d178bb9c965"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M05": {
+              "ids": [
+                "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+                "HYPE-M05-reported_total_supply-1d9eba0bb682"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "HYPE-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        }
+      ],
+      "real_replay": [
+        "acq-2026-12-09"
+      ],
+      "default": "acq-2026-12-09"
+    },
+    "SKY": {
+      "asset": "SKY",
+      "claim": "SKY-CLAIM",
+      "slots": [
+        "SKY-M01",
+        "SKY-M02",
+        "SKY-M03",
+        "SKY-M04",
+        "SKY-M05",
+        "SKY-M06"
+      ],
+      "captures": [
+        {
+          "id": "2026-12-05-00Z",
+          "label": "2026-12-05 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-05T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SKY-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-00Z",
+          "label": "2026-12-08 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-08T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SKY-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-00Z",
+          "label": "2026-12-09 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-09T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SKY-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "acq-2026-12-09",
+          "label": "2026-12-09 · actual acquisition",
+          "captured_at": "2026-12-09T02:58:19.942370+00:00",
+          "intended_cutoff": null,
+          "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE",
+          "groups": {
+            "SKY-M01": {
+              "ids": [
+                "SKY-M01-dai_supply-9b6a4f180956",
+                "SKY-M01-usds_supply-9b6a4f180956",
+                "SKY-M01-combined_issuer_supply-9b6a4f180956"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M04": {
+              "ids": [
+                "SKY-M04-ethereum_total_supply-9b6a4f180956"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M05": {
+              "ids": [
+                "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe"
+              ],
+              "state": "STALE",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SKY-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        }
+      ],
+      "real_replay": [
+        "acq-2026-12-09"
+      ],
+      "default": "acq-2026-12-09"
+    },
+    "SYRUP": {
+      "asset": "SYRUP",
+      "claim": "SYRUP-CLAIM",
+      "slots": [
+        "SYRUP-M01",
+        "SYRUP-M02",
+        "SYRUP-M03",
+        "SYRUP-M04",
+        "SYRUP-M05",
+        "SYRUP-M06"
+      ],
+      "captures": [
+        {
+          "id": "2026-12-05-00Z",
+          "label": "2026-12-05 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-05T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SYRUP-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-08-00Z",
+          "label": "2026-12-08 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-08T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SYRUP-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "2026-12-09-00Z",
+          "label": "2026-12-09 · 00:00 UTC",
+          "captured_at": null,
+          "intended_cutoff": "2026-12-09T00:00:00+00:00",
+          "status": "HISTORICAL_SNAPSHOT_UNVERIFIED",
+          "groups": {
+            "SYRUP-M01": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M02": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M03": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M04": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        },
+        {
+          "id": "acq-2026-12-09",
+          "label": "2026-12-09 · actual acquisition",
+          "captured_at": "2026-12-09T02:58:19.942370+00:00",
+          "intended_cutoff": null,
+          "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE",
+          "groups": {
+            "SYRUP-M01": {
+              "ids": [
+                "SYRUP-M01-publisher_aum-beffd2b83aa8",
+                "SYRUP-M01-publisher_deposits-beffd2b83aa8"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M02": {
+              "ids": [
+                "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+                "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M03": {
+              "ids": [
+                "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M04": {
+              "ids": [
+                "SYRUP-M04-ethereum_total_supply-9b6a4f180956"
+              ],
+              "state": "PARTIALLY_VERIFIED",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M05": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            },
+            "SYRUP-M06": {
+              "ids": [],
+              "state": "UNKNOWN",
+              "relationships": [
+                "QUALIFIES"
+              ]
+            }
+          }
+        }
+      ],
+      "real_replay": [
+        "acq-2026-12-09"
+      ],
+      "default": "acq-2026-12-09"
+    }
+  },
+  "claim_and_risk_edges": {
+    "HYPE": [
+      {
+        "from": "HYPE-R1",
+        "to": "HYPE-CLAIM",
+        "type": "EXPOSES_RISK"
+      },
+      {
+        "from": "HYPE-M01",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "HYPE-M02",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "HYPE-M03",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "HYPE-M04",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "HYPE-M05",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "HYPE-M06",
+        "to": "HYPE-CLAIM",
+        "type": "QUALIFIES"
+      }
+    ],
+    "SKY": [
+      {
+        "from": "SKY-R1",
+        "to": "SKY-CLAIM",
+        "type": "EXPOSES_RISK"
+      },
+      {
+        "from": "SKY-M01",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SKY-M02",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SKY-M03",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SKY-M04",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SKY-M05",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SKY-M06",
+        "to": "SKY-CLAIM",
+        "type": "QUALIFIES"
+      }
+    ],
+    "SYRUP": [
+      {
+        "from": "SYRUP-R1",
+        "to": "SYRUP-CLAIM",
+        "type": "EXPOSES_RISK"
+      },
+      {
+        "from": "SYRUP-M01",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SYRUP-M02",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SYRUP-M03",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SYRUP-M04",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SYRUP-M05",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      },
+      {
+        "from": "SYRUP-M06",
+        "to": "SYRUP-CLAIM",
+        "type": "QUALIFIES"
+      }
+    ]
+  },
+  "group_rule": "Finalized scoped measurements do not qualify the whole metric group.",
+  "partial_coverage": {
+    "HYPE": 2,
+    "SKY": 2,
+    "SYRUP": 4
+  },
+  "historical_supply_records": 12,
+  "prospective_registered_events": 0,
+  "matured_verified_outcomes": 0
+}

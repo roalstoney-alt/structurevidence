@@ -5,8 +5,12 @@ from html import escape as h
 import json
 from pathlib import Path
 
-from se_mvr import ASSETS, loaded_graph, registry, verify_graph
+from se_mvr import ASSETS, clock, loaded_graph, registry, verify_graph
 from se_mvr_collect import ROOT, json_bytes
+from se_mvr_visual import (
+    STATES, display_time, graph_svg, overview_graph, projection, read_log,
+    retrospective, risk_markup, state_legend, timeline,
+)
 
 ROUTE="/research/market-value-reconstruction/"
 
@@ -20,8 +24,10 @@ def frame(label, route, main):
 <meta name="robots" content="noindex,nofollow">
 <title>{h(label)} | StructEvidence</title>
 <link rel="canonical" href="https://structurevidence.org{route}">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/assets/product.css">
 <link rel="stylesheet" href="/assets/se-mvr.css">
+<link rel="stylesheet" href="/assets/se-mvr-ui-002.css">
 <script src="/assets/se-mvr.js" defer></script>
 </head>
 <body class="product-site"><a class="skip-link" href="#main">Skip to content</a>
@@ -59,95 +65,82 @@ def observation(row):
 <dt>Original source</dt><dd>{link(target,"Open original source")}<br>{h(row["url"])}</dd><dt>SHA-256</dt><dd><code>{h(row["sha256"])}</code></dd></dl>
 <p>{h(row["limitations"])}</p></details>'''
 
-def validation_panel(asset,rules, observed):
-    cards=[]
-    for rule in rules:
-        if asset and not rule["id"].startswith(asset+"-"):
-            continue
-        cards.append(f'''<li><strong>{h(rule["id"])}</strong><p>{h(rule["eligibility"])}</p>
-<p><span class="mvr-badge">Missing comparable evidence</span> Distance unavailable · {h(rule["risk"])}</p>
-<p>Previous observation unavailable · no registered crossing · no reference price · no matured outcome.</p></li>''')
-    return f'''<h2>Prospective validation</h2>
-<p><strong>Model not calibrated. Scoring on hold.</strong> Thresholds are provisional. There are no registered crossings or locked prospective price outcomes.</p>
-<p>Price checkpoints are 24, 72 and 168 elapsed hours. Outcomes require matched same-venue observations, time coverage and verified rights.</p>
-<ul class="mvr-blocks">{''.join(cards)}</ul>'''
-
-def asset_page(asset,identity,records,metrics,graph,rules,risks):
-    metric_ids=[key for key in metrics if key.startswith(asset+"-")]
-    name=identity["mechanism"]
-    captured=graph["snapshots"][-1]
-    fresh_count=len({row["metric_id"] for row in records if row["status"]!="STALE_HISTORICAL_REFERENCE" and row["id"] in captured["evidence_ids"]})
-    cards=[]
-    for metric in metric_ids:
-        shown=[row for row in records if row["metric_id"]==metric and row["id"] in captured["evidence_ids"]]
-        tags=' '.join(sorted({row["status"] for row in shown})) or "MISSING_METRIC"
-        summary=next((row["measure"].replace("_"," ")+" · "+value(row) for row in shown),"Comparable observation unavailable")
-        cards.append(f'''<article class="mvr-node" data-metric="{metric}"><button type="button" data-inspect="{metric}" aria-controls="node-inspector">
-<strong>{h(metrics[metric]["label"])}</strong><small data-summary>{h(summary)}</small><span class="mvr-badge" data-node-state>{h(tags.replace("_"," "))}</span></button></article>''')
-    fallback=''.join(observation(row) for row in records)
-    dates=''.join(f'<li>{h(item["label"])} <span class="mvr-badge">{h(item["status"].replace("_"," "))}</span></li>' for item in graph["snapshots"])
-    risk_markup=''.join(f'<li><strong>{h(key)}</strong> {h(item["description"])}</li>' for key,item in risks[asset].items())
-    return f'''<div class="mvr-hero"><p class="eyebrow">SE-MVR-001 · Structural evidence</p>
-<h1>{asset}</h1><p class="mvr-lead">{h(name)}</p>
-<p>{h(identity["chain_scope"])} {link(identity["identity_source"],"Verify asset identity")}</p>
-<nav class="mvr-links" aria-label="Asset sections">{link("#chain","Evidence Chain")}{link("#evolution","Evidence Evolution")}{link("#history","Record History")}{link("#validation","Prospective Validation")}</nav></div>
-<section class="mvr-section" id="chain">
-<h2>Evidence Chain</h2><div class="mvr-highlight"><strong>Working claim</strong><p>{h(identity["claim"])}</p></div>
-<div class="mvr-chain"><article><h3>Supporting observations</h3><p>{fresh_count} of six metric groups have at least one captured measure. Provider attribution and finality differ by row.</p><p>{link("#source-register","Inspect observed evidence")}</p></article>
-<article><h3>Countercheck</h3><p>{h(identity["challenge"])}</p><p>Independent contradictory evidence remains unverified.</p></article>
-<article><h3>Material risk and gap</h3><p>{h(identity["risk"])}</p><p>{link("#risks","See open risks")}</p></article></div>
+def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,view):
+    source_sections=[]
+    for metric in view["slots"]:
+        rows=[row for row in records if row["metric_id"]==metric]
+        fallback=''.join(observation(row) for row in rows) or '<p>No observation is registered for this metric.</p>'
+        source_sections.append(f'<details class="atlas-record" id="record-{metric}"><summary>{h(metrics[metric]["label"])}</summary>{fallback}</details>')
+    risk_list=''.join(f'<li><strong>{k}</strong> {h(row["description"])}</li>' for k,row in risks[asset].items())
+    date_options=''.join(
+        f'<button type="button" data-date="{h(row["id"])}" data-gap="{str(not row["captured_at"]).lower()}" aria-pressed="{str(row["id"]==view["default"]).lower()}">'
+        +h("Actual · "+clock(row["captured_at"]).strftime("%d %b %H:%M UTC") if row["captured_at"]
+            else clock(row["intended_cutoff"]).strftime("%d %b")+" · cutoff")
+        +'</button>' for row in view["captures"])
+    real_count=len(view["real_replay"])
+    acquisition=next(row for row in view["captures"] if row["id"]==view["default"])
+    replay_boundary="One actual snapshot. Playback is unavailable." if real_count==1 else (
+        "The replay includes actual captures only. Select an unverified cutoff to see its gaps." if real_count else
+        "No actual observations are available for replay.")
+    payload=json.dumps({**view,"states":STATES},ensure_ascii=False).replace("<","\\u003c")
+    static_disabled=" disabled" if real_count<2 else ""
+    return f'''<header class="atlas-asset-head">
+<p class="eyebrow">SE-MVR-001 · Evidence evolution</p>
+<h1>{asset} <span>{h(identity["mechanism"])}</span></h1>
+<nav class="mvr-links" aria-label="Asset sections">{link("#evolution","Evidence Evolution")}{link("#chain","Evidence Chain")}{link("#history","Record History")}{link("#validation","Prospective Validation")}</nav></header>
+<section class="atlas-case" id="evolution" data-mvr-asset="{asset}" aria-labelledby="evolution-title">
+<div class="atlas-section-title"><h2 id="evolution-title">Structural evidence</h2><a href="evidence.json">Evidence graph JSON</a></div>
+<div class="atlas-replay"><div id="replay-date" role="group" aria-label="Observation date" aria-describedby="replay-note">{date_options}</div>
+<div class="atlas-transport" role="group" aria-label="Replay controls">
+<button type="button" id="replay-prev" aria-describedby="replay-note" disabled>Previous</button>
+<button type="button" id="replay-play" aria-describedby="replay-note" aria-pressed="false"{static_disabled}>Play</button>
+<button type="button" id="replay-next" aria-describedby="replay-note" disabled>Next</button>
+<button type="button" id="replay-reset" aria-describedby="replay-note" disabled>Reset</button></div>
+<p id="replay-note">{h(replay_boundary)}</p></div>
+<p id="replay-state" role="status">Actual acquisition · {h(display_time(acquisition["captured_at"]))}</p>
+<div class="atlas-case-grid"><div class="atlas-canvas">
+{graph_svg(asset,metrics,view,detailed=True)}
+<p class="atlas-edge-key">Lines show registered claim relationships. A dashed line marks missing or stale evidence for the selected date.</p>
+{state_legend()}
+{risk_markup(asset,identity,graph)}</div>
+<aside id="node-inspector" class="atlas-inspector" aria-label="Source inspection" aria-live="polite">
+<h3>Working claim</h3><p>{h(identity["claim"])}</p><p>Select a graph node to inspect its observations, lineage and original source.</p>
+<p>{link("#source-register","Browse source records")}</p></aside></div>
+<noscript><p>The initial graph and source records are readable without JavaScript. Date and playback controls require JavaScript.</p></noscript>
+<script type="application/json" id="atlas-data">{payload}</script>
 </section>
-<section class="mvr-section" id="evolution" data-mvr-asset="{asset}">
-<div class="mvr-section-head"><div><h2>Evidence Evolution</h2><p>Replay registered cutoffs and the first captured observation. Gaps retain their dates.</p></div><a href="evidence.json">Evidence graph JSON</a></div>
-<div class="mvr-controls">
-<label for="replay-date">Observation or cutoff</label>
-<select id="replay-date">{''.join(f'<option value="{h(item["id"])}"{" selected" if item==captured else ""}>{h(item["label"])}</option>' for item in graph["snapshots"])}</select>
-<div class="mvr-transport"><button id="replay-prev" type="button">Previous</button><button id="replay-play" type="button" aria-pressed="false">Play</button><button id="replay-next" type="button">Next</button></div>
-</div>
-<p id="replay-state" role="status">Actual acquisition completed {h(captured["captured_at"])}. This asynchronous capture was after the intended cutoff.</p>
-<div class="mvr-graph" aria-label="Evidence relationship graph">
-<div class="mvr-graph-claim"><span class="mvr-badge">Working claim</span><strong>{h(name)}</strong><span>Six linked metric groups</span></div>
-<svg class="mvr-edges" viewBox="0 0 900 60" preserveAspectRatio="none" aria-hidden="true"><path d="M450 0 V21 M150 21 H750 M150 21 V60 M450 21 V60 M750 21 V60"></path></svg>
-<div class="mvr-metrics">{''.join(cards)}</div></div>
-<div id="node-inspector" class="mvr-inspector" aria-live="polite"><h3>Source inspection</h3><p>Select a metric node to inspect its recorded value, provenance and connected evidence.</p></div>
-<noscript><p>Date controls require JavaScript. The initial capture and full source register are shown on this page.</p></noscript>
-</section>
-<section class="mvr-section" id="history"><h2>Record History</h2><ul class="mvr-history">{dates}</ul>
-<p>Append-only revisions retain the original evidence ID and response digest. There are no superseding entries in this baseline.</p>
-<h3 id="source-register">Recorded sources and observations</h3>{fallback}</section>
-<section class="mvr-section" id="risks"><h2>Open risks</h2><ul>{risk_markup}</ul><p>Risks remain distinct from the strength of an observation.</p></section>
-<section class="mvr-section" id="validation">{validation_panel(asset,rules,records)}</section>'''
+<section class="mvr-section" id="chain"><h2>Evidence Chain</h2><p>{h(identity["challenge"])} The graph marks contradictions only where a registered evidence relationship supports them.</p>
+<p>{h(identity["chain_scope"])} {link(identity["identity_source"],"Verify asset identity")}</p></section>
+<section class="mvr-section" id="history"><h2>Record History</h2>
+{retrospective(asset)}
+<h3 id="source-register">Source records by metric</h3>{''.join(source_sections)}</section>
+<section class="mvr-section" id="risks"><h2>Open risks</h2><ul>{risk_list}</ul></section>
+<section class="mvr-section atlas-validation" id="validation"><h2>Structural event and manifestation</h2>
+<p>Candidate thresholds and market checkpoints are displayed separately. Prospective scoring remains on hold.</p>
+{timeline(view,rules,events,outcomes)}</section>'''
 
 def site():
     a=registry("ASSET_REGISTRY"); metrics=registry("METRIC_REGISTRY"); rules=registry("THRESHOLD_REGISTER")
     graph=loaded_graph(); risks=registry("RISK_REGISTER")
     snapshots=graph["snapshots"]
-    cards=[]
     evidence=[node["record"] for node in graph["nodes"] if node["type"]=="EVIDENCE"]
-    snapshot_evidence=[row for row in evidence if row["id"] in set(snapshots[-1]["evidence_ids"])]
-    view_counts={asset:len({row["metric_id"] for row in snapshot_evidence if row["asset"]==asset
-                          and row["status"]!="STALE_HISTORICAL_REFERENCE"}) for asset in ASSETS}
-    for asset,data in a.items():
-        record=min((row for row in snapshot_evidence if row["asset"]==asset),key=lambda row: row["metric_id"],default=None)
-        label=(record["measure"].replace("_"," ")+" · "+value(record)) if record is not None else "No observation verified"
-        cards.append(f'''<article class="mvr-asset-card"><p class="eyebrow">{asset}</p><h2>{link(ROUTE+asset.lower()+"/",data["mechanism"])}</h2>
-<dl class="mvr-detail"><dt>Working claim</dt><dd>{h(data["claim"])}</dd>
-<dt>Key captured evidence</dt><dd>{h(label)}</dd><dt>Countercheck</dt><dd>{h(data["challenge"])}</dd>
-<dt>Unresolved risk</dt><dd>{h(data["risk"])}</dd><dt>Actual acquisition</dt><dd>{h(record["first_acquired_at"] if record else "UNKNOWN")}</dd>
-<dt>Freshness</dt><dd>{h(str(view_counts[asset])+" of 6 groups partially observed. Effective time varies by source.")}</dd></dl>
-{link(ROUTE+asset.lower()+"/#evolution","Open evidence evolution")}</article>''')
-    start=f'''<div class="mvr-hero"><p class="eyebrow">SE-MVR-001 · Research preview</p><h1>Market Value Reconstruction</h1>
-<p class="mvr-lead">Can changes in structural evidence reveal changes in value before market prices reflect them?</p>
-<p>Three asset cases track business activity, financial resilience, evidence quality and subsequent outcomes.</p>
-<div class="mvr-status"><span class="mvr-badge">Descriptive baseline</span><span class="mvr-badge">Historical cutoffs unverified</span><span class="mvr-badge">Prospective scoring on hold</span></div></div>
-<div class="mvr-cards">{''.join(cards)}</div>
-<section class="mvr-section"><h2>What the baseline covers</h2><p>The first capture completed {h(snapshots[-1]["captured_at"])}. Dates marked unverified remain visible in each evidence replay. Predictive advantage and commercial demand are unestablished.</p>
-<p>{link(ROUTE+"methodology/","Read the methodology")} · {link(ROUTE+"validation/","Inspect validation protocol")}</p></section>'''
+    events=read_log("EVENT")
+    outcomes=read_log("OUTCOME")
+    views={asset:projection(asset,metrics,graph) for asset in ASSETS}
+    maps=''.join(overview_graph(asset,a[asset],metrics,graph,views[asset],ROUTE+asset.lower()+"/",events) for asset in ASSETS)
+    start=f'''<header class="atlas-landing"><p class="eyebrow">SE-MVR-001 · Market structure research</p>
+<h1>Market Value Reconstruction</h1>
+<p>Trace what was observed across HYPE, SKY and SYRUP, and where evidence stops.</p></header>
+<section class="atlas-overview" aria-label="Three-asset structural overview">{maps}</section>
+{state_legend()}
+<section class="mvr-section"><h2>Read the research record</h2>
+<p>The actual capture was made after the cutoff. Historical reconstructions remain separate from synchronized observations.</p>
+<p>{link(ROUTE+"methodology/","Methodology")} · {link(ROUTE+"validation/","Structural event and manifestation")}</p></section>'''
     files={ROUTE.strip("/")+"/index.html":frame("Market Value Reconstruction",ROUTE,start).encode()}
     for asset in ASSETS:
         route=ROUTE+asset.lower()+"/"
         records=[row for row in evidence if row["asset"]==asset]
-        content=asset_page(asset,a[asset],records,metrics,graph,rules,risks)
+        content=asset_page(asset,a[asset],records,metrics,graph,rules,risks,events,outcomes,views[asset])
         files[route.strip("/")+"/index.html"]=frame(asset+" evidence",route,content).encode()
         nodes=[node for node in graph["nodes"] if node["asset"]==asset]
         ids={node["id"] for node in nodes}
@@ -171,9 +164,12 @@ def site():
     validation='<div class="mvr-hero"><p class="eyebrow">SE-MVR-001</p><h1>Validation</h1><p class="mvr-lead">The candidate endpoint and paper comparison must be frozen before prospective scoring.</p></div>'
     validation+='<section class="mvr-section"><h2>Primary endpoint</h2><p>'+h(p["primary_endpoint"])+'</p><p>'+h(p["leakage"])+'</p><dl class="mvr-detail">'+''.join(
         f'<dt>{h(k)}</dt><dd>{h(v)}</dd>' for k,v in p["families"].items())+'</dl><p>'+h(p["candidate_acceptance"])+'</p><p>Minimum proposal: 180 prospective UTC dates, with at least 80% common-row coverage per asset.</p></section>'
+    timelines=''.join(f'<section class="mvr-section" id="timeline-{asset.lower()}"><h2>{asset} structural timeline</h2>'
+                      +timeline(views[asset],rules,events,outcomes)+'</section>' for asset in ASSETS)
+    validation='<div class="atlas-landing"><p class="eyebrow">SE-MVR-001 · Prospective validation</p><h1>Structural event and manifestation</h1><p>Observation, crossing and outcome clocks remain separate.</p></div>'+timelines+validation[validation.index('<section'):]
     validation+='<section class="mvr-section"><h2>Paper-only comparison</h2><ul>'+''.join(
         f'<li>{h(p["paper"][key])}</li>' for key in ("A","B","C"))+'</ul><p>'+h(p["paper"]["matching"])+'</p></section>'
-    validation+='<section class="mvr-section">'+validation_panel(None,rules,evidence)+'</section>'
+
     for slug,label,body in (("methodology","Methodology",methodology),("validation","Validation",validation)):
         route=ROUTE+slug+"/"
         files[route.strip("/")+"/index.html"]=frame(label,route,body).encode()
