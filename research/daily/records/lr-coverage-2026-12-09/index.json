@@ -1,0 +1,66 @@
+{
+  "event_at": null,
+  "id": "lr-coverage-2026-12-09",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-09T15:06:19.464479+00:00",
+  "limitations": "Nasdaq market data product documentation does not provide matching execution records or a verified baseline series. The BESS findings remain within the scope of named operator, supplier and manufacturer records. The checked public projections supply neither formal Anthropic activation nor a verified SE-VMR-001 run.",
+  "observed_at": "2026-12-09T15:06:19.464479+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:04:00.581792+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "30ccf4345c05b6dfb419423aa2c362294482bceb4a74748c22f098fe3c04dde5",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=DN2026-8"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:04:01.095178+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "9bdc042c17d2d2bdc7e1bfc384a9bd98a33c8dc85ba8db8c9ee3d49852ae7c9f",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:03:59.449593+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "ea08aab3b97f20c94730103c2edf295a186b828fbd01e5283c826ffed95493a2",
+      "url": "https://www.catl.com/en/news/7046.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:04:00.242377+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "a31d1f2ed8efffe0a68e811a7542b5b76dcf42f0495b9bab87801f6bf9a0f7d0",
+      "url": "https://www.catl.com/en/uploads/1/file/public/202607/20260726183038_o3bw63s1aa.pdf"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:04:00.967874+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [
+        "https://structurevidence.org/cases/publication-status-v0.1.json"
+      ],
+      "retrieved_at": "2026-12-09T15:04:00.891338+00:00",
+      "role": "DEPENDENT",
+      "sha256": "0fcc110377b529376b448465f57c1bc291dc825334f9312af2162545fe067796",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/activation-projection-v0.2.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-09T15:04:01.389484+00:00",
+      "role": "PRIMARY",
+      "sha256": "f6a13fad38b77262a3b7d48b4415f7c394d6888feea435be3423ed63cc605dda",
+      "url": "https://structurevidence.org/research/value-migration/"
+    }
+  ],
+  "summary": "The Nasdaq data access notice clarifies where to look for an eligible first-session trade. Instrument-level T0 remains pending. The sodium-ion review separates named-site operation or subsystem commissioning from exact CATL TENER Sodium acceptance and sustained performance. Anthropic first-phase publication is documented, with formal activation pending. SE-VMR-001 remains proposed.",
+  "supersedes": null,
+  "title": "December 9 research coverage and evidence boundaries",
+  "visibility": "PUBLIC"
+}

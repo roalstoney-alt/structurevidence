@@ -1,0 +1,80 @@
+{
+  "alternative_explanations": [
+    "A source can confirm that a death was reported while the underlying cause and occupational link remain unresolved."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-IRK-LAB-001",
+  "case_slug": "irkutsk-lab-worker-death",
+  "completed_at": "2026-12-09T15:05:55.233164+00:00",
+  "conclusion": "Preserve the reported death and undetermined etiology in the established public source boundary. The follow-up coverage is incomplete.",
+  "counterevidence": [
+    "ECDC attributes the decisive classification to WHO and the same original reporting chain. The accessible statement does not independently qualify a new classification."
+  ],
+  "falsification_conditions": [
+    "A dated public correction or additional directly attributable statement from the responsible health authority could change the bounded conclusion."
+  ],
+  "findings": [
+    "WHO and the ECDC derivative remain readable and refer to the same reporting chain. The archive attempt returned HTTP 429. No independent updated official classification was verified in this incomplete check."
+  ],
+  "limitations": "Public authority documents only. The archive attempt returned HTTP 429. No private information or new medical conclusion is included.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-08/irkutsk-lab-worker-death/se-review-20261208-se-irk-lab-001-01.json"
+  ],
+  "queries": [
+    "Consolidated direct search for a WHO or national-authority follow-up or correction to DON620",
+    "Indirect ECDC surveillance and official December follow-up review, tracing shared source lineage"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261209-SE-IRK-LAB-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Consolidated direct and indirect public-source review of the reported Irkutsk incident and any public correction to the reported classification.",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "WHO attributes reported findings to the Russian national focal point and records undetermined etiology.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-IRKWHO",
+      "published_at": "2026-10-10",
+      "publisher": "World Health Organization",
+      "retrieved_at": "2026-12-09T15:04:00.915475+00:00",
+      "role": "PUBLIC_HEALTH_AUTHORITY",
+      "sha256": "70063716d5af2ad4a44877a570d2b9527f85b21a5099e06029211a110cd6faa3",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "ECDC cites WHO and the same reporting chain for the key classification.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-IRKECDC",
+      "published_at": "2026-10-12",
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-09T15:04:02.398585+00:00",
+      "role": "DERIVED_SURVEILLANCE",
+      "sha256": "5a021acf1c8d019255cce9bf43b8a1749450786f3324a957cd45726223ef7ba4",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00034/2026-10-12"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "The archive attempt returned HTTP 429. The directly related WHO and ECDC incident documents remain accessible.",
+      "direct_fetch_outcome": "SOURCE_UNAVAILABLE",
+      "http_status": 429,
+      "id": "SRC-IRKECDC-ARCHIVE",
+      "published_at": null,
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-09T15:04:02.129065+00:00",
+      "role": "SURVEILLANCE_ARCHIVE",
+      "sha256": null,
+      "url": "https://www.ecdc.europa.eu/en/publications-and-data/monitoring/all-communicable-disease-threats-reports"
+    }
+  ],
+  "started_at": "2026-12-09T15:02:27.963000+00:00",
+  "unknowns": [
+    "Etiology and occupational causal link remain outside verified public evidence. The checked archive did not resolve surveillance coverage."
+  ],
+  "visibility": "PUBLIC"
+}

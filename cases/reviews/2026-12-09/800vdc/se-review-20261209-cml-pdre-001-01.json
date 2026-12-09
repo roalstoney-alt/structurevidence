@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "Product and facility announcements can describe different scopes, such as prospective supply, a design, a commissioning milestone, or routine workload operation."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "completed_at": "2026-12-09T15:05:55.230184+00:00",
+  "conclusion": "Retain the accepted single-instance qualification. The existing Galaxy operator declaration and reference design do not independently establish validation or multi-entity replication at the required evidence standard.",
+  "counterevidence": [
+    "The design document does not provide an independent operating or acceptance record for either site. The capacity-agreement body was unavailable on this check."
+  ],
+  "falsification_conditions": [
+    "A dated operator acceptance package with third-party measurements or a distinct, independently attributable and comparable deployment record would reopen the applicable gap."
+  ],
+  "findings": [
+    "The Chindata and Envision disclosures and TI reference design were read again. Independent qualification and replication remain open. Access to the Vantage agreement still failed with HTTP 403."
+  ],
+  "limitations": "The operator disclosures are attributed. The Vantage page returned HTTP 403, and the attempted independent qualification check remains incomplete.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-08/800vdc/se-review-20261208-cml-pdre-001-01.json"
+  ],
+  "queries": [
+    "Named operator announcements versus independently measured acceptance of an in-service 800 VDC system; December 2026",
+    "Chindata, Envision Galaxy, TI reference design and Vantage–Heron agreement; seek operating periods and independent replication"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261209-CML-PDRE-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named in-service 800 VDC data-center deployments, independent measured validation, and repetition across independently accountable entities.",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Named operator describes its 800 VDC power architecture.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-800V-CHINDATA",
+      "published_at": "2026-09-20",
+      "publisher": "Chindata",
+      "retrieved_at": "2026-12-09T15:04:00.412638+00:00",
+      "role": "OPERATOR",
+      "sha256": "f6574668d2562e3f31e9d7b3b8805540a5305a3b99428d9b6293ce30561fd024",
+      "url": "https://www.chindatagroup.com/media/news/533.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Envision attributes live computing loads to its Galaxy campus deployment.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-800V-ENVISION",
+      "published_at": "2026-11-02",
+      "publisher": "Envision via PR Newswire",
+      "retrieved_at": "2026-12-09T15:03:59.921476+00:00",
+      "role": "OPERATOR_ISSUED",
+      "sha256": "c1e1916db8360277ef6b7b75ad4fc3464fa48028e11db1bc67bc8c5ae0fc247a",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Design documentation establishes a reference design scope and does not verify a named site.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-800V-TI",
+      "published_at": null,
+      "publisher": "Texas Instruments",
+      "retrieved_at": "2026-12-09T15:04:00.236709+00:00",
+      "role": "VENDOR_REFERENCE_DESIGN",
+      "sha256": "e8c931d3499a86b99aae125a73375f4d8dc97bfcef9f9376d2b60363a6152101",
+      "url": "https://www.ti.com/tool/TIDA-011012"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "The prospective capacity agreement was targeted as counterevidence to a completed-site inference. Direct retrieval returned HTTP 403.",
+      "direct_fetch_outcome": "SOURCE_UNAVAILABLE",
+      "http_status": 403,
+      "id": "SRC-800V-VANTAGE",
+      "published_at": "2026-10-21",
+      "publisher": "Vantage Data Centers",
+      "retrieved_at": "2026-12-09T15:04:00.263935+00:00",
+      "role": "FACILITY_PARTNER",
+      "sha256": null,
+      "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/"
+    }
+  ],
+  "started_at": "2026-12-09T15:02:27.963000+00:00",
+  "unknowns": [
+    "Independent measured performance, dated field operating interval and comparable second-entity acceptance remain unverified."
+  ],
+  "visibility": "PUBLIC"
+}

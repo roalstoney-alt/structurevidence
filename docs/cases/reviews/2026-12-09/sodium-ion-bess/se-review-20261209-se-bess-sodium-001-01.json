@@ -1,0 +1,106 @@
+{
+  "alternative_explanations": [
+    "Industry-scale operation, commissioning of one supplier’s subsystem, a validated product design, and contractual acceptance of an installed exact product are separate milestones."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-BESS-SODIUM-001",
+  "case_slug": "sodium-ion-bess",
+  "completed_at": "2026-12-09T15:05:55.232060+00:00",
+  "conclusion": "The checked records support named-site sodium-ion operation and subsystem commissioning at their respective attributed scopes. Independent customer acceptance and sustained operation of an exact CATL TENER Sodium installation remain unestablished in the checked record.",
+  "counterevidence": [
+    "The issuer’s field-proven claim was checked as counterevidence to a categorical absence of use. Its source scope does not satisfy the named-site acceptance or sustained performance requirements."
+  ],
+  "falsification_conditions": [
+    "A dated customer or operator document identifying the site, system and acceptance terms or a source-linked operating series would reopen the relevant exact-product gap."
+  ],
+  "findings": [
+    "Datang reports named-site operation and BENAN reports subsystem commissioning. The CATL issuer language and INTILION rollout plans leave exact-product customer acceptance and a sustained operating series open."
+  ],
+  "limitations": "This is a completed bounded documentary assessment, with no independent field measurements or formal evidence transition.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-08/sodium-ion-bess/se-review-20261208-se-bess-sodium-001-01.json"
+  ],
+  "queries": [
+    "Named-site sodium-ion operation at Qianjiang and grid commissioning at Heze Puyuan; operator versus subsystem source accountability",
+    "CATL TENER Sodium and INTILION customer acceptance or commissioning in December; countercheck issuer field-validation and launch documents"
+  ],
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "review_complete": true,
+  "review_id": "SE-REVIEW-20261209-SE-BESS-SODIUM-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Industry named-site operation or commissioning and exact CATL TENER Sodium delivery, acceptance and sustained operation.",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Operator describes Qianjiang’s June 2024 start and subsequent cycles at the stated reporting scope.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-QIANJIANG",
+      "published_at": "2025-11-24",
+      "publisher": "China Datang",
+      "retrieved_at": "2026-12-09T15:04:03.293716+00:00",
+      "role": "OPERATOR",
+      "sha256": "3b5a1018567df283cfadd96e9854f7c4b17b4f8f64f4742bf2094c2a249a476d",
+      "url": "https://www.china-cdt.com/dtwz/xwzx/ztzl/20j4zqh/djt/2025/11/I1441424361746595840.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Supplier describes grid-connection commissioning of its 2.5 MW / 5 MWh sodium subsystem at Heze Puyuan.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-HEZE",
+      "published_at": "2026-10-21",
+      "publisher": "BENAN ENERGY",
+      "retrieved_at": "2026-12-09T15:04:01.095178+00:00",
+      "role": "SUPPLIER",
+      "sha256": "9bdc042c17d2d2bdc7e1bfc384a9bd98a33c8dc85ba8db8c9ee3d49852ae7c9f",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Manufacturer launch and expected first deliveries.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL-LAUNCH",
+      "published_at": "2026-06-22",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-09T15:03:59.561688+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Manufacturer reports a prospective deployment partnership with INTILION.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL-INTILION",
+      "published_at": "2026-10-27",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-09T15:03:59.449593+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "ea08aab3b97f20c94730103c2edf295a186b828fbd01e5283c826ffed95493a2",
+      "url": "https://www.catl.com/en/news/7046.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Issuer report uses field-proven language for TENER Sodium. This scoped statement does not name a customer acceptance record or duration.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL-REPORT",
+      "published_at": "2026-07-26",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-09T15:04:00.242377+00:00",
+      "role": "ISSUER",
+      "sha256": "a31d1f2ed8efffe0a68e811a7542b5b76dcf42f0495b9bab87801f6bf9a0f7d0",
+      "url": "https://www.catl.com/en/uploads/1/file/public/202607/20260726183038_o3bw63s1aa.pdf"
+    }
+  ],
+  "started_at": "2026-12-09T15:02:27.963000+00:00",
+  "unknowns": [
+    "Exact product, customer, site, acceptance terms, duty cycle and sustained measurements remain unverified for TENER Sodium."
+  ],
+  "visibility": "PUBLIC"
+}
