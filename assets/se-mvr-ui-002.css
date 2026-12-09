@@ -97,3 +97,32 @@ body.product-site .atlas-lane h3 {margin:0;font-size:1rem}
   .atlas-replay {row-gap:4px}
   #replay-state {margin-top:2px}
 }
+
+.atlas-node-value { fill: #143d58; font-size: 10px; font-weight: 750; }
+.mvr-reading { margin-top: 1.2rem; border-top: 1px solid #ccdae1; }
+.mvr-reading-grid, .mvr-threshold-distance > div, .mvr-risk-grid {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem;
+}
+.mvr-reading article, .mvr-threshold-distance article, .mvr-risk-grid li {
+  padding: .65rem .85rem; border: 1px solid #ccdae1; border-radius: .55rem;
+  background: #f7fafb; color: #173b55; overflow-wrap: anywhere;
+}
+.mvr-reading h4, .mvr-reading p, .mvr-reading dl, .mvr-threshold-distance dl { margin: .2rem 0; }
+.mvr-reading dl > div, .mvr-threshold-distance dl > div {
+  display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: .4rem;
+}
+.mvr-reading dd, .mvr-threshold-distance dd { margin: 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.mvr-reading dl, .mvr-threshold-distance p { font-size: .82rem; }
+.mvr-risk-grid { padding: 0; list-style: none; }
+.mvr-risk-grid li span, .mvr-scenarios span { color: #75500b; font-weight: 700; }
+@media (max-width: 660px) {
+  .mvr-reading-grid, .mvr-threshold-distance > div { grid-template-columns: minmax(0,1fr); }
+}
+.mvr-reading-basis { font-size: .79rem; line-height: 1.4; }
+.atlas-observation-leader { stroke: #317659; stroke-width: 1; opacity: .65; }
+@media (max-width: 760px) {
+  #replay-date { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); width: 100%; }
+  #replay-date button { white-space: nowrap; font-size: .72rem; padding-inline: 3px; }
+  .atlas-canvas { padding-top: 7px; }
+  .atlas-asset-head { padding-bottom: 7px; }
+}

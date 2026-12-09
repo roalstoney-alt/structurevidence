@@ -1,0 +1,442 @@
+{
+  "eth-block": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.919170+00:00",
+    "http_status": 200,
+    "parser": "PARSED_FINALIZED_BLOCK_CLOCK",
+    "source": "https://ethereum-rpc.publicnode.com",
+    "source_publication_time": "UNKNOWN"
+  },
+  "eth-supplies": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:58.711659+00:00",
+    "http_status": 200,
+    "parser": "PARSED_FINALIZED_ETHEREUM_CONTRACT_CALLS",
+    "source": "https://ethereum-rpc.publicnode.com",
+    "source_publication_time": "UNKNOWN"
+  },
+  "fed": {
+    "access": "SOURCE_UNAVAILABLE",
+    "acquired_at": "2026-12-09T04:16:42.068982+00:00",
+    "http_status": 0,
+    "parser": "SOURCE_UNAVAILABLE",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.044548+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-hip3": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:40.846450+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-holders": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.657784+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://hypurrscan.io/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-perp": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:40.879528+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PER_CONTRACT_METRIC",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-secondary": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:40.975226+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.llama.fi/summary/fees/hyperliquid",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-spot": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:40.923319+00:00",
+    "http_status": 200,
+    "parser": "PARSED_NATIVE_IDENTITY_AND_METRICS",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "hyper-token": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:17:00.784789+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "maple-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.587460+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://docs.maple.finance/maple-for-token-holders/mpl-token/faqs",
+    "source_publication_time": "UNKNOWN"
+  },
+  "maple-financial": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.587700+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PUBLISHER_DISPLAY",
+    "source": "https://maple.finance/transparency/financials",
+    "source_publication_time": "UNKNOWN"
+  },
+  "maple-portfolio": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.077892+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PUBLISHER_DISPLAY",
+    "source": "https://maple.finance/transparency",
+    "source_publication_time": "UNKNOWN"
+  },
+  "maple-token": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.657449+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://maple.finance/syrup",
+    "source_publication_time": "UNKNOWN"
+  },
+  "nasdaq": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.889074+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://www.nasdaq.com/23-5-trading",
+    "source_publication_time": "UNKNOWN"
+  },
+  "price-btc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.455794+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PRIVATE_LAST_TRADE",
+    "source": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+    "source_publication_time": "UNKNOWN"
+  },
+  "price-hype": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.139995+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PRIVATE_LAST_TRADE",
+    "source": "https://api.exchange.coinbase.com/products/HYPE-USD/ticker",
+    "source_publication_time": "UNKNOWN"
+  },
+  "price-sky": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.468745+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PRIVATE_LAST_TRADE",
+    "source": "https://api.exchange.coinbase.com/products/SKY-USD/ticker",
+    "source_publication_time": "UNKNOWN"
+  },
+  "price-syrup": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.629347+00:00",
+    "http_status": 200,
+    "parser": "PARSED_PRIVATE_LAST_TRADE",
+    "source": "https://api.exchange.coinbase.com/products/SYRUP-USD/ticker",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-eth-market": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:59.248020+00:00",
+    "http_status": 200,
+    "parser": "PARSED_FINALIZED_CONTRACT_VALUES",
+    "source": "https://ethereum-rpc.publicnode.com",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-fills": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.666181+00:00",
+    "http_status": 200,
+    "parser": "BOUNDED_EXECUTED_NATIVE_SPOT_PURCHASES",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-fund": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.949436+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-hip3-xyz": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.361235+00:00",
+    "http_status": 200,
+    "parser": "PARSED_NAMED_TRADE_XYZ_MARKET",
+    "source": "https://api.hyperliquid.xyz/info",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-holder-schema": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.964741+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.hypurrscan.io/openapi.json",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-holder-top": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.707559+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.hypurrscan.io/holdersWithLimit/HYPE/10",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-holders": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:58.073947+00:00",
+    "http_status": 200,
+    "parser": "INDEXED_ADDRESSES_AND_AGGREGATE_CONCENTRATION",
+    "source": "https://api.hypurrscan.io/holders/HYPE",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-hyper-fees": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.105351+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-maple-architecture": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.312444+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://docs.maple.finance/technical-resources/protocol-overview/smart-contract-architecture",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-maple-memo": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.007452+00:00",
+    "http_status": 200,
+    "parser": "PARSED_ATTRIBUTED_HISTORICAL_EXECUTION",
+    "source": "https://maple.finance/insights/maple-memo-august-2026",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-maple-policy": {
+    "access": "SOURCE_UNAVAILABLE",
+    "acquired_at": "2026-12-09T04:16:45.055662+00:00",
+    "http_status": 403,
+    "parser": "SOURCE_UNAVAILABLE",
+    "source": "https://community.maple.finance/t/mip-021-a-rules-based-buyback-that-scales-with-revenue/1153",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-maple-pool-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.024243+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://raw.githubusercontent.com/maple-labs/maple-docs/master/integrate/ethereum-mainnet/frontend-integration.md",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-retained": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.987862+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://api.llama.fi/summary/fees/hyperliquid?dataType=dailyProtocolRevenue",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-buybacks": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.587719+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/buybacks",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-buybacks-api": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:46.072428+00:00",
+    "http_status": 200,
+    "parser": "PARSED_REPORTED_EXECUTED_SKY_AND_USDS",
+    "source": "https://sky.data.blockanalitica.com/internal/buyback/historic/?days_ago=7",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-capital": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.103545+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/financials/balance-sheet",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-credit-api": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:46.893111+00:00",
+    "http_status": 200,
+    "parser": "PARSED_NAMED_GROVE_AGGREGATE_EXPOSURE",
+    "source": "https://sky.data.blockanalitica.com/internal/rrc/historic/?days_ago=1",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-financial-api": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.645958+00:00",
+    "http_status": 200,
+    "parser": "PARSED_SIGNED_PROVIDER_ACCOUNTING",
+    "source": "https://sky.data.blockanalitica.com/internal/accounting/financials/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-instances": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.753375+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://raw.githubusercontent.com/sky-ecosystem/dss-lite-psm/main/README.md",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-license": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.510641+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://raw.githubusercontent.com/sky-ecosystem/dss-lite-psm/main/LICENSE",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-msc-api": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:46.132738+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://sky.data.blockanalitica.com/internal/msc/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-psm-code": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.622767+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://raw.githubusercontent.com/sky-ecosystem/dss-lite-psm/main/src/DssLitePsm.sol",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-psm-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.177704+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://developers.skyeco.com/guides/psm/litepsm/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-revenue": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:44.712250+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/financials/revenue",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-risk-api": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.884427+00:00",
+    "http_status": 200,
+    "parser": "PARSED_SIGNED_PROVIDER_ACCOUNTING",
+    "source": "https://sky.data.blockanalitica.com/internal/risk/info/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sky-settlement": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:45.313145+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/financials/settlement-cycle",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sp-license": {
+    "access": "SOURCE_UNAVAILABLE",
+    "acquired_at": "2026-12-09T04:16:43.635154+00:00",
+    "http_status": 403,
+    "parser": "SOURCE_UNAVAILABLE",
+    "source": "https://www.spglobal.com/spdji/en/documents/index-news-and-announcements/20260318-spdji-licenses-sp-500-tokenized-perpetual-contracts.pdf",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-sp-release": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:46.225522+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://press.spglobal.com/2026-03-18-S-P-Dow-Jones-Indices-Licenses-S-P-500-R-to-Trade-XYZ-for-Perpetual-Contracts-on-Hyperliquid",
+    "source_publication_time": "UNKNOWN"
+  },
+  "r03-xyz-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:43.455837+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://docs.trade.xyz/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-accounts": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.390498+00:00",
+    "http_status": 200,
+    "parser": "PARSED_HISTORICAL_REFERENCE_ONLY",
+    "source": "https://insights.skyeco.com/sky-documentation",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-buyback": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.391760+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/sky/buybacks",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-capital": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.407188+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/risk/capital",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-doc": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:40.974433+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/key-info/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-financial": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:42.146833+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://financial.skyeco.com/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "sky-routes": {
+    "access": "READ",
+    "acquired_at": "2026-12-09T04:16:41.000546+00:00",
+    "http_status": 200,
+    "parser": "REFERENCE_OR_UNQUALIFIED",
+    "source": "https://developers.skyeco.com/quick-start/protocol-token-routes/",
+    "source_publication_time": "UNKNOWN"
+  },
+  "treasury": {
+    "access": "SOURCE_UNAVAILABLE",
+    "acquired_at": "2026-12-09T04:16:42.981095+00:00",
+    "http_status": 404,
+    "parser": "SOURCE_UNAVAILABLE",
+    "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+    "source_publication_time": "UNKNOWN"
+  }
+}

@@ -145,6 +145,246 @@
       "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
       "to": "hyper-spot",
       "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-fe0c1f1330e2",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-fe0c1f1330e2",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+      "to": "hyper-perp",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+      "to": "HYPE-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+      "to": "r03-holders",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+      "to": "r03-holder-top",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+      "to": "HYPE-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+      "to": "r03-holders",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+      "to": "r03-holder-top",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+      "to": "HYPE-M03",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+      "to": "r03-fills",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+      "to": "r03-hyper-fees",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+      "to": "HYPE-M03",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+      "to": "r03-fills",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+      "to": "r03-hyper-fees",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+      "to": "HYPE-M06",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+      "to": "r03-hip3-xyz",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+      "to": "r03-xyz-doc",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-e518d234c64e",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-e518d234c64e",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-e518d234c64e",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-e518d234c64e",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-e518d234c64e",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-e518d234c64e",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+      "to": "hyper-perp",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+      "to": "HYPE-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+      "to": "r03-holders",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+      "to": "r03-holder-top",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+      "to": "HYPE-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+      "to": "r03-holders",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+      "to": "r03-holder-top",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-0adbc0741573",
+      "to": "HYPE-M06",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-0adbc0741573",
+      "to": "r03-hip3-xyz",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M06-xyz_sp500_turnover-0adbc0741573",
+      "to": "r03-xyz-doc",
+      "type": "DEPENDS_ON"
     }
   ],
   "metrics": {
@@ -164,12 +404,18 @@
     "HYPE-M03": {
       "asset": "HYPE",
       "label": "Token value capture",
-      "measures": {}
+      "measures": {
+        "fund_sample_hype": "HYPE",
+        "fund_sample_usdc": "USDC"
+      }
     },
     "HYPE-M04": {
       "asset": "HYPE",
       "label": "Holder structure",
-      "measures": {}
+      "measures": {
+        "indexed_positive_addresses": "addresses",
+        "indexed_top10_share": "fraction"
+      }
     },
     "HYPE-M05": {
       "asset": "HYPE",
@@ -182,7 +428,9 @@
     "HYPE-M06": {
       "asset": "HYPE",
       "label": "Cross-asset business",
-      "measures": {}
+      "measures": {
+        "xyz_sp500_turnover": "USD notional/24h"
+      }
     }
   },
   "nodes": [
@@ -470,6 +718,586 @@
         "url": "https://api.hyperliquid.xyz/info"
       },
       "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-spot_turnover-fe0c1f1330e2",
+      "label": "spot turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "HyperCore HYPE/USDC dayNtlVlm, rolling day, per market",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:05:00.970550+00:00",
+        "id": "HYPE-M01-spot_turnover-fe0c1f1330e2",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Single pair. Venue aggregate and fees are separate. Effective time was not supplied.",
+        "measure": "spot_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "31641078.9687200077",
+        "original_value": "31641078.9687200077",
+        "previous_comparable": "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-USDC",
+        "sha256": "fe0c1f1330e26905e6c140157b6716de078bfc1d9c00e11df36535e4f595ea42",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USDC/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+      "label": "reported circulating supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported circulatingSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:05:00.970550+00:00",
+        "id": "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_circulating_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "300672035.7501538992",
+        "original_value": "300672035.7501538992",
+        "previous_comparable": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "fe0c1f1330e26905e6c140157b6716de078bfc1d9c00e11df36535e4f595ea42",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+      "label": "reported total supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported totalSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:05:00.970550+00:00",
+        "id": "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_total_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "998583522.7580803633",
+        "original_value": "998583522.7580803633",
+        "previous_comparable": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "fe0c1f1330e26905e6c140157b6716de078bfc1d9c00e11df36535e4f595ea42",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+      "label": "perp coin turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Venue HYPE perpetual dayNtlVlm",
+        "dependencies": [
+          "hyper-spot"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:05:00.680022+00:00",
+        "id": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Single HYPE perpetual contract, not total Hyperliquid turnover.",
+        "measure": "perp_coin_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "291564715.1161100864",
+        "original_value": "291564715.1161100864",
+        "previous_comparable": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-PERP",
+        "sha256": "c3f4e9165ed0e8c6185cbeff608f8ee0c49d1deb1873fd074cc23274c61ed066",
+        "source_id": "hyper-perp",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-holders",
+      "label": "HypurrScan",
+      "type": "SOURCE",
+      "url": "https://api.hypurrscan.io/holders/HYPE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-holder-top",
+      "label": "HypurrScan",
+      "type": "SOURCE",
+      "url": "https://api.hypurrscan.io/holdersWithLimit/HYPE/10"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+      "label": "indexed positive addresses",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Positive balances in the HypurrScan indexed native HYPE holder set",
+        "dependencies": [
+          "r03-holder-top",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T04:01:32+00:00",
+        "first_acquired_at": "2026-12-09T04:05:20.395294+00:00",
+        "id": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Single secondary provider index; one snapshot. Includes system and custodial addresses. Address counts do not measure people or beneficiaries. Seven-day method parity is unverified.",
+        "measure": "indexed_positive_addresses",
+        "metric_id": "HYPE-M04",
+        "normalized_value": "273744",
+        "original_value": "273744",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPURR-NATIVE-HYPE-INDEX",
+        "sha256": "a9ec4d5e79bd52e1042db8093ba1d2347f72c5211766105720e71249126dd9be",
+        "source_id": "r03-holders",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "addresses",
+        "url": "https://api.hypurrscan.io/holders/HYPE"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+      "label": "indexed top10 share",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Sum of ten largest positive indexed balances divided by summed positive balances",
+        "dependencies": [
+          "r03-holder-top",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T04:01:32+00:00",
+        "first_acquired_at": "2026-12-09T04:05:20.395294+00:00",
+        "id": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Single secondary provider index; one snapshot. Includes system and custodial addresses. Address counts do not measure people or beneficiaries. Seven-day method parity is unverified.",
+        "measure": "indexed_top10_share",
+        "metric_id": "HYPE-M04",
+        "normalized_value": "0.8313837675009889861755554196",
+        "original_value": "0.8313837675009889861755554196",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPURR-NATIVE-HYPE-INDEX",
+        "sha256": "a9ec4d5e79bd52e1042db8093ba1d2347f72c5211766105720e71249126dd9be",
+        "source_id": "r03-holders",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "fraction",
+        "url": "https://api.hypurrscan.io/holders/HYPE"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-fills",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-hyper-fees",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+      "label": "fund sample hype",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Gross native spot purchases in the response-limited Assistance Fund sample",
+        "dependencies": [
+          "r03-hyper-fees",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T03:44:00.542000+00:00",
+        "first_acquired_at": "2026-12-09T04:05:04.090312+00:00",
+        "id": "HYPE-M03-fund_sample_hype-b26d1d624a60",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "1,999 purchases in 2,000 returned fills, 2026-12-06T17:17:24.731000+00:00 to 2026-12-09T03:44:00.542000+00:00. Endpoint-capped sample. Positive matched quantities and price × size before fees. Window completeness, lifetime flows and revenue attribution are unverified.",
+        "measure": "fund_sample_hype",
+        "metric_id": "HYPE-M03",
+        "normalized_value": "78259.84",
+        "original_value": "78259.84",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "AF-HYPE-USDC-BOUNDED-FILLS",
+        "sha256": "b26d1d624a60dc815cdd29dad06959169bf6b6ba3c615902c99eb4d63f684f81",
+        "source_id": "r03-fills",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+      "label": "fund sample usdc",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Gross native spot purchases in the response-limited Assistance Fund sample",
+        "dependencies": [
+          "r03-hyper-fees",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T03:44:00.542000+00:00",
+        "first_acquired_at": "2026-12-09T04:05:04.090312+00:00",
+        "id": "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "1,999 purchases in 2,000 returned fills, 2026-12-06T17:17:24.731000+00:00 to 2026-12-09T03:44:00.542000+00:00. Endpoint-capped sample. Positive matched quantities and price × size before fees. Window completeness, lifetime flows and revenue attribution are unverified.",
+        "measure": "fund_sample_usdc",
+        "metric_id": "HYPE-M03",
+        "normalized_value": "4690886.24216",
+        "original_value": "4690886.24216",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "AF-HYPE-USDC-BOUNDED-FILLS",
+        "sha256": "b26d1d624a60dc815cdd29dad06959169bf6b6ba3c615902c99eb4d63f684f81",
+        "source_id": "r03-fills",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USDC",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-hip3-xyz",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "r03-xyz-doc",
+      "label": "Trade XYZ",
+      "type": "SOURCE",
+      "url": "https://docs.trade.xyz/"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+      "label": "xyz sp500 turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Trade XYZ SP500 perpetual market dayNtlVlm",
+        "dependencies": [
+          "r03-xyz-doc"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:05:03.768545+00:00",
+        "id": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:05:22.231762+00:00",
+        "limitations": "Single named HIP-3 market. Effective time and aggregate HIP-3 totals remain unverified.",
+        "measure": "xyz_sp500_turnover",
+        "metric_id": "HYPE-M06",
+        "normalized_value": "210782278.2945999205",
+        "original_value": "210782278.2945999205",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "XYZ-SP500",
+        "sha256": "b4571da2edb1caaa538295f616093ba948301358313d6ea05212d80a5b806383",
+        "source_id": "r03-hip3-xyz",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD notional/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-spot_turnover-e518d234c64e",
+      "label": "spot turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "HyperCore HYPE/USDC dayNtlVlm, rolling day, per market",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:16:40.923319+00:00",
+        "id": "HYPE-M01-spot_turnover-e518d234c64e",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Single pair. Venue aggregate and fees are separate. Effective time was not supplied.",
+        "measure": "spot_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "31738203.3744899929",
+        "original_value": "31738203.3744899929",
+        "previous_comparable": "HYPE-M01-spot_turnover-fe0c1f1330e2",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-USDC",
+        "sha256": "e518d234c64ecdd9056d65721810e6d9833946a63d231c7dd1729b56eb453e4e",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USDC/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_circulating_supply-e518d234c64e",
+      "label": "reported circulating supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported circulatingSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:16:40.923319+00:00",
+        "id": "HYPE-M05-reported_circulating_supply-e518d234c64e",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_circulating_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "300672247.1761042476",
+        "original_value": "300672247.1761042476",
+        "previous_comparable": "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "e518d234c64ecdd9056d65721810e6d9833946a63d231c7dd1729b56eb453e4e",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_total_supply-e518d234c64e",
+      "label": "reported total supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported totalSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:16:40.923319+00:00",
+        "id": "HYPE-M05-reported_total_supply-e518d234c64e",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_total_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "998583510.9136624336",
+        "original_value": "998583510.9136624336",
+        "previous_comparable": "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "e518d234c64ecdd9056d65721810e6d9833946a63d231c7dd1729b56eb453e4e",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+      "label": "perp coin turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Venue HYPE perpetual dayNtlVlm",
+        "dependencies": [
+          "hyper-spot"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:16:40.879528+00:00",
+        "id": "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Single HYPE perpetual contract, not total Hyperliquid turnover.",
+        "measure": "perp_coin_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "292430069.4612998366",
+        "original_value": "292430069.4612998366",
+        "previous_comparable": "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-PERP",
+        "sha256": "2e74bf91ee357f848765d26b0962bcc272b98bb51739085a7214f3ed4e627a53",
+        "source_id": "hyper-perp",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+      "label": "indexed positive addresses",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Positive balances in the HypurrScan indexed native HYPE holder set",
+        "dependencies": [
+          "r03-holder-top",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T04:11:31+00:00",
+        "first_acquired_at": "2026-12-09T04:16:58.073947+00:00",
+        "id": "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Single secondary provider index; one snapshot. Includes system and custodial addresses. Address counts do not measure people or beneficiaries. Seven-day method parity is unverified.",
+        "measure": "indexed_positive_addresses",
+        "metric_id": "HYPE-M04",
+        "normalized_value": "273744",
+        "original_value": "273744",
+        "previous_comparable": "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPURR-NATIVE-HYPE-INDEX",
+        "sha256": "cca1deeb15bc93bb31f10bac2fe615cf419a3e0471991cbeef357f03cd31a33c",
+        "source_id": "r03-holders",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "addresses",
+        "url": "https://api.hypurrscan.io/holders/HYPE"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+      "label": "indexed top10 share",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Sum of ten largest positive indexed balances divided by summed positive balances",
+        "dependencies": [
+          "r03-holder-top",
+          "hyper-spot"
+        ],
+        "effective_at": "2026-12-09T04:11:31+00:00",
+        "first_acquired_at": "2026-12-09T04:16:58.073947+00:00",
+        "id": "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Single secondary provider index; one snapshot. Includes system and custodial addresses. Address counts do not measure people or beneficiaries. Seven-day method parity is unverified.",
+        "measure": "indexed_top10_share",
+        "metric_id": "HYPE-M04",
+        "normalized_value": "0.8313950397919374066466828143",
+        "original_value": "0.8313950397919374066466828143",
+        "previous_comparable": "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPURR-NATIVE-HYPE-INDEX",
+        "sha256": "cca1deeb15bc93bb31f10bac2fe615cf419a3e0471991cbeef357f03cd31a33c",
+        "source_id": "r03-holders",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "fraction",
+        "url": "https://api.hypurrscan.io/holders/HYPE"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M06-xyz_sp500_turnover-0adbc0741573",
+      "label": "xyz sp500 turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Trade XYZ SP500 perpetual market dayNtlVlm",
+        "dependencies": [
+          "r03-xyz-doc"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T04:16:43.361235+00:00",
+        "id": "HYPE-M06-xyz_sp500_turnover-0adbc0741573",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T04:17:00.814368+00:00",
+        "limitations": "Single named HIP-3 market. Effective time and aggregate HIP-3 totals remain unverified.",
+        "measure": "xyz_sp500_turnover",
+        "metric_id": "HYPE-M06",
+        "normalized_value": "211073476.725899905",
+        "original_value": "211073476.725899905",
+        "previous_comparable": "HYPE-M06-xyz_sp500_turnover-b4571da2edb1",
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "XYZ-SP500",
+        "sha256": "0adbc0741573f2a3e61a4f012caf3b5d480fafbb02b372b553fff6e0c713ebdc",
+        "source_id": "r03-hip3-xyz",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD notional/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
     }
   ],
   "schema": "se-mvr-graph-v1",
@@ -480,6 +1308,7 @@
       "id": "2026-12-05-00Z",
       "intended_cutoff": "2026-12-05T00:00:00+00:00",
       "label": "2026-12-05 · 00:00 UTC",
+      "reverified_ids": [],
       "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
     },
     {
@@ -488,6 +1317,7 @@
       "id": "2026-12-08-00Z",
       "intended_cutoff": "2026-12-08T00:00:00+00:00",
       "label": "2026-12-08 · 00:00 UTC",
+      "reverified_ids": [],
       "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
     },
     {
@@ -496,6 +1326,7 @@
       "id": "2026-12-09-00Z",
       "intended_cutoff": "2026-12-09T00:00:00+00:00",
       "label": "2026-12-09 · 00:00 UTC",
+      "reverified_ids": [],
       "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
     },
     {
@@ -509,6 +1340,46 @@
       "id": "acq-2026-12-09",
       "intended_cutoff": null,
       "label": "2026-12-09 · actual acquisition",
+      "reverified_ids": [],
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    },
+    {
+      "captured_at": "2026-12-09T04:05:22.231762+00:00",
+      "evidence_ids": [
+        "HYPE-M01-spot_turnover-fe0c1f1330e2",
+        "HYPE-M05-reported_circulating_supply-fe0c1f1330e2",
+        "HYPE-M05-reported_total_supply-fe0c1f1330e2",
+        "HYPE-M01-perp_coin_turnover-c3f4e9165ed0",
+        "HYPE-M04-indexed_positive_addresses-a9ec4d5e79bd",
+        "HYPE-M04-indexed_top10_share-a9ec4d5e79bd",
+        "HYPE-M03-fund_sample_hype-b26d1d624a60",
+        "HYPE-M03-fund_sample_usdc-b26d1d624a60",
+        "HYPE-M06-xyz_sp500_turnover-b4571da2edb1"
+      ],
+      "id": "capture-20261209T040522231762Z",
+      "intended_cutoff": null,
+      "label": "2026-12-09 04:05:22 UTC · actual acquisition",
+      "reverified_ids": [],
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    },
+    {
+      "captured_at": "2026-12-09T04:17:00.814368+00:00",
+      "evidence_ids": [
+        "HYPE-M01-spot_turnover-e518d234c64e",
+        "HYPE-M05-reported_circulating_supply-e518d234c64e",
+        "HYPE-M05-reported_total_supply-e518d234c64e",
+        "HYPE-M01-perp_coin_turnover-2e74bf91ee35",
+        "HYPE-M04-indexed_positive_addresses-cca1deeb15bc",
+        "HYPE-M04-indexed_top10_share-cca1deeb15bc",
+        "HYPE-M06-xyz_sp500_turnover-0adbc0741573"
+      ],
+      "id": "capture-20261209T041700814368Z",
+      "intended_cutoff": null,
+      "label": "2026-12-09 04:17:00 UTC · actual acquisition",
+      "reverified_ids": [
+        "HYPE-M03-fund_sample_hype-b26d1d624a60",
+        "HYPE-M03-fund_sample_usdc-b26d1d624a60"
+      ],
       "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
     }
   ],

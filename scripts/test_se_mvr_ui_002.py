@@ -8,12 +8,12 @@ import unittest
 
 sys.path.insert(0,str(Path(__file__).resolve().parent))
 from build_se_mvr import site
-from se_mvr import ASSETS, loaded_graph, registry
+from se_mvr import registry
 from se_mvr_visual import group_state, outcome_state, projection, retrospective, timeline
 
 class VisualBindingTests(unittest.TestCase):
     def setUp(self):
-        self.graph=loaded_graph()
+        self.graph=registry("EVIDENCE_GRAPH")
         self.metrics=registry("METRIC_REGISTRY")
         self.rules=registry("THRESHOLD_REGISTER")
 
@@ -68,7 +68,9 @@ class VisualBindingTests(unittest.TestCase):
         self.assertIn("Negative asset return -0.02",markup)
         self.assertIn("Contradicts the registered expectation",markup)
         self.assertIn('data-outcome-status="PENDING"',markup)
-        self.assertIn('data-outcome-status="UNKNOWN"',markup)
+        missing = observation | {"event_at":"2026-12-01T03:00:00+00:00"}
+        self.assertIn('data-outcome-status="UNKNOWN"',timeline(base,self.rules,[missing],[]))
+        self.assertIn('data-outcome-status="UNREGISTERED"',markup)
         self.assertIn('data-marker="outcome"',markup)
         self.assertNotIn('data-marker="event"',timeline(base,self.rules,[],[]))
 

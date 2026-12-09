@@ -4,7 +4,9 @@ from datetime import timedelta
 from textwrap import wrap
 import json
 
-from se_mvr import clock, registry, number
+from se_mvr import clock, display_mapping, registry, number
+from se_mvr_r03_visual import measurements
+from se_mvr_r03_prices import read_references
 from se_mvr_collect import REG
 
 STATES = {
@@ -58,17 +60,22 @@ def projection(asset, metrics, graph):
             links.setdefault(edge["from"],[]).append(edge["type"])
     if set(links)!=set(slots):
         raise ValueError("the graph projection requires registered claim edges")
+    mapping=display_mapping()
     captures=[]
     for shot in graph["snapshots"]:
-        visible={i for i in shot["evidence_ids"] if i in by_id and by_id[i]["asset"]==asset}
+        all_ids = [*shot["evidence_ids"],*shot.get("reverified_ids",())]
+        visible={i for i in all_ids if i in by_id and by_id[i]["asset"]==asset}
         replacements={edge["to"] for i in visible for edge in source_edges[i] if edge["type"]=="SUPERSEDES"}
         groups={}
         for k in slots:
-            ids=[i for i in shot["evidence_ids"] if i in visible and by_id[i]["metric_id"]==k]
+            ids=[i for i in all_ids if i in visible and by_id[i]["metric_id"]==k]
             related={edge["type"] for i in ids for edge in source_edges[i] if edge["to"] in scope}
             label=list(dict.fromkeys([*links[k],*sorted(related-{"QUALIFIES"})]))
+            reading = measurements(k,ids,by_id,mapping)
+            if reading.get("evidence_id") in shot.get("reverified_ids",()):
+                reading.update(verification=reading["verification"]+" · same response bytes rechecked", change="UNKNOWN")
             groups[k]={"ids":ids,"state":group_state([by_id[i] for i in ids],label,replacements),
-                       "relationships":label}
+                       "relationships":label,"reading":reading}
         captures.append({"id":shot["id"],"label":shot["label"],"captured_at":shot["captured_at"],
                          "intended_cutoff":shot["intended_cutoff"],"status":shot["status"],"groups":groups})
     actual=[shot for shot in captures if shot["captured_at"] and any(group["ids"] for group in shot["groups"].values())]
@@ -103,8 +110,8 @@ def graph_svg(asset, metrics, view, detailed=False):
             start=f'<g {classes}>'
             close='</g>'
         nodes.append(f'''{start}<title>{h(label)} · {h(state.replace("_"," "))}</title>
-<rect x="{x}" y="{y}" width="112" height="62" rx="8"/>
-<text class="atlas-node-name">{label_markup}</text><text class="atlas-node-status" data-node-status x="{x+9}" y="{y+52}">{icon} {tag}</text>{close}''')
+<rect x="{x}" y="{y}" width="112" height="74" rx="8"/>
+<text class="atlas-node-name">{label_markup}</text><text class="atlas-node-value" data-node-value x="{x+9}" y="{y+49}">{h(group["reading"]["compact"])}</text><text class="atlas-node-status" data-node-status x="{x+9}" y="{y+65}">{icon} {tag}</text>{close}''')
     return f'''<svg class="atlas-graph" id="{ident}" data-graph="{asset}" data-claim="{view["claim"]}" viewBox="0 0 360 280"
 role="{'group' if detailed else 'img'}" aria-labelledby="{ident}-label {ident}-desc">
 <title id="{ident}-label">{asset} structural evidence graph</title><desc id="{ident}-desc">Six registered metric groups around the working claim. Labels distinguish coverage and missing evidence.</desc>
@@ -119,7 +126,7 @@ def state_legend():
         f'<li data-state="{key}"><span aria-hidden="true">{STATES[key][0]}</span> {h(key.replace("_"," ").capitalize())}</li>' for key in keys)+'</ul>'
 
 def display_time(value):
-    if not value:
+    if not value or value=="UNKNOWN":
         return "Unknown"
     return clock(value).strftime("%d %b %Y · %H:%M UTC")
 
@@ -158,7 +165,7 @@ def retrospective(asset):
 
 def outcome_state(event, row, now, hours):
     if event is None:
-        return "UNKNOWN"
+        return "UNREGISTERED"
     if now is not None and now < clock(event["event_at"])+timedelta(hours=hours):
         return "PENDING"
     return "VERIFIED" if row and row["status"]=="VERIFIED_ENDPOINTS" else "UNKNOWN"
@@ -173,10 +180,17 @@ def timeline_chart(asset, shots, real, events, verified):
         return round(44+(stamp-first).total_seconds()*476/span,1)
     ticks=[]
     observed=[]
+    previous_x = None
+    cluster = 0
     for row in shots:
         if row["id"] in real:
             x=position(clock(row["captured_at"]))
-            observed.append(f'<circle data-marker="observation" cx="{x}" cy="40" r="6"><title>Actual acquisition · {h(display_time(row["captured_at"]))}</title></circle>')
+            offsets = (0,-13,13,-25,25)
+            cluster = (cluster + 1) % len(offsets) if previous_x is not None and x-previous_x<13 else 0
+            y = 40 + offsets[cluster]
+            previous_x = x
+            observed.append(f'<path class="atlas-observation-leader" d="M{x} 40 V{y}"/>'
+                            f'<circle data-marker="observation" cx="{x}" cy="{y}" r="5"><title>Actual acquisition · {h(display_time(row["captured_at"]))}</title></circle>')
         if row["intended_cutoff"] and not row["captured_at"]:
             date=clock(row["intended_cutoff"])
             x=position(date)
@@ -204,7 +218,7 @@ def timeline(view, rules, events, outcomes):
     observed=''.join(markers) or '<li>No captured observations</li>'
     event_markers=''.join(f'<li data-event="{h(e["event_id"])}">◆ {h(e["event_id"])} · {h(display_time(e["event_at"]))}</li>' for e in current_events) or '<li>No registered crossing</li>'
     current_outcomes={(row["event_id"],row["hours"]):row for row in outcomes}
-    labels={"UNKNOWN":"Required evidence absent","PENDING":"Registered event; checkpoint has not matured","VERIFIED":"Verified endpoint"}
+    labels={"UNREGISTERED":"No structural event registered","UNKNOWN":"Required evidence absent","PENDING":"Registered event; checkpoint has not matured","VERIFIED":"Verified endpoint"}
     entries=[]
     mature=[]
     mature_stamps=[]
@@ -239,6 +253,13 @@ def timeline(view, rules, events, outcomes):
 <dt>First observed crossing</dt><dd>{h(crossing)}</dd><dt>Reference price</dt><dd>{h(str(reference))}</dd></dl>
 <ul class="atlas-checkpoints">{''.join(spans)}</ul></details>''')
     slot_view=''.join(f'<li>{h(row["intended_cutoff"][:10])} UTC · unverified cutoff</li>' for row in shots if not row["captured_at"])
+    prices=[]
+    for ref in read_references():
+        if ref["asset"] not in {asset,"BTC"}:
+            continue
+        prices.append(f'<li data-price-reference="{h(ref["asset"])}">{h(ref["asset"])} / USD · {h(ref["venue"])} · '
+                      f'{h(display_time(ref["effective_at"]))} · {h(ref["status"].replace("_"," "))}</li>')
+    price_section = '<details class="atlas-price"><summary>Daily reference prices · receipts</summary><p>Observed trades collected independently from the business data. Quotes remain in the restricted local research store. Manual intraday captures leave the 00:00 UTC cutoffs unverified.</p><ul>'+"".join(prices)+'</ul></details>'
     mature_markup=''.join(mature) or '<li>No verified matured outcomes</li>'
     return f'''<div class="atlas-timeline" data-timeline="{asset}">
 {timeline_chart(asset,shots,real,current_events,mature_stamps)}
@@ -248,4 +269,5 @@ def timeline(view, rules, events, outcomes):
 <div class="atlas-lane" data-lane="outcomes"><h3>C · Matured market outcomes</h3><ol>{mature_markup}</ol></div>
 </div>
 <p class="atlas-outcome-key"><strong>Pending</strong> · {labels["PENDING"]}. <strong>Unknown</strong> · {labels["UNKNOWN"]}. <strong>Verified</strong> · {labels["VERIFIED"]}.</p>
+{price_section}
 <div class="atlas-thresholds">{''.join(entries)}</div>'''

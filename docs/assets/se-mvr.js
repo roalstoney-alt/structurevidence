@@ -100,6 +100,10 @@ if (evolution) {
       button.querySelector('title').textContent=graph.metrics[id].label+' · '+title(group.state);
       button.setAttribute('aria-label',graph.metrics[id].label+' · '+title(group.state));
       button.querySelector('[data-node-status]').textContent=symbol+' '+tag;
+      button.querySelector('[data-node-value]').textContent=group.reading.compact;
+      button.setAttribute('aria-label',graph.metrics[id].label+' · '+group.reading.value+' · '+title(group.state));
+      const reading=evolution.querySelector('[data-reading="'+id+'"]');
+      for (const item of reading.querySelectorAll('[data-field]')) item.textContent=group.reading[item.dataset.field];
       const edge=evolution.querySelector('[data-edge="'+id+'"]');
       edge.dataset.state=group.state;
       edge.dataset.relation=group.relationships.join(' / ');

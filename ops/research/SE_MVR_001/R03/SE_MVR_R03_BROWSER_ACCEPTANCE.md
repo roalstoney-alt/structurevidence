@@ -1,0 +1,8 @@
+# SE-MVR-001 R03 browser acceptance
+
+- Local preview [Market Value Reconstruction](http://127.0.0.1:8856/research/market-value-reconstruction/).
+- Chromium 1440 × 900 and 390 × 844, clean browser contexts with ordinary navigation and controls. The three asset graphs, original-source inspector, real capture replay, unobserved historical cutoffs, independent asset and BTC receipt disclosures, provisional threshold panels and three-lane outcomes were exercised. Numerical node labels fit the graph on each viewport with zero horizontal document overflow.
+- The suite starts at the existing 800V-focused homepage, confirms the 800V evidence chart and navigates through the published MVR entry. Root and docs builds match. Homepage, 800V case files and runtime, historical manifests and Ethereum retrospective witnesses are byte-identical to the base.
+- The same Chromium suite ran on a fresh extraction of the archived candidate. The HTTP readback independently checked 13 HTML, JSON, JavaScript and CSS resources for status 200, matching response bytes and the local noindex header. The final owner archive preserves the browser-tested site files byte-for-byte.
+- MVR tests passed 22 of 22, including the existing frozen UI behavior, signed threshold arithmetic, structural history and bounded change. The broader AEV and commerce suite reproduced five original chronology errors and one original historical-claim immutability failure on both the exact base and the candidate. No protection assertions were removed.
+- Screenshots, the browser assertions and per-resource SHA-256 readback are packaged under `qa/`. Owner visual acceptance is pending.

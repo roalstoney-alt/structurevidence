@@ -1,0 +1,80 @@
+{
+  "acquisitions": [
+    {
+      "capture": "capture-01",
+      "end": "2026-12-09T02:58:19.942370+00:00",
+      "probes": 26,
+      "raw_bodies": 24,
+      "start": "2026-12-09T02:58:06.196358+00:00",
+      "status": "MANUAL_INTRADAY_NOT_00_00_UTC"
+    },
+    {
+      "capture": "r03-manual-01",
+      "end": "2026-12-09T04:05:22.231762+00:00",
+      "probes": 49,
+      "raw_bodies": 48,
+      "start": "2026-12-09T04:05:00.269358+00:00",
+      "status": "MANUAL_INTRADAY_NOT_00_00_UTC"
+    },
+    {
+      "capture": "r03-manual-02",
+      "end": "2026-12-09T04:17:00.814368+00:00",
+      "probes": 55,
+      "raw_bodies": 54,
+      "start": "2026-12-09T04:16:40.175522+00:00",
+      "status": "MANUAL_INTRADAY_NOT_00_00_UTC"
+    }
+  ],
+  "additional_raw_body_count": 102,
+  "approved_baseline": "cfc05c77d418698e42fdfed71a65468988bf9769",
+  "artifact_idempotence": "Same exact capture ID returns same immutable snapshot. Time/scope-identical chain values deduplicate. Conflicting same-time measures fail closed.",
+  "failures": {
+    "fed": {
+      "access": "SOURCE_UNAVAILABLE",
+      "acquired_at": "2026-12-09T04:16:42.068982+00:00",
+      "http_status": 0,
+      "parser": "SOURCE_UNAVAILABLE",
+      "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+      "source_publication_time": "UNKNOWN"
+    },
+    "r03-maple-policy": {
+      "access": "SOURCE_UNAVAILABLE",
+      "acquired_at": "2026-12-09T04:16:45.055662+00:00",
+      "http_status": 403,
+      "parser": "SOURCE_UNAVAILABLE",
+      "source": "https://community.maple.finance/t/mip-021-a-rules-based-buyback-that-scales-with-revenue/1153",
+      "source_publication_time": "UNKNOWN"
+    },
+    "r03-sp-license": {
+      "access": "SOURCE_UNAVAILABLE",
+      "acquired_at": "2026-12-09T04:16:43.635154+00:00",
+      "http_status": 403,
+      "parser": "SOURCE_UNAVAILABLE",
+      "source": "https://www.spglobal.com/spdji/en/documents/index-news-and-announcements/20260318-spdji-licenses-sp-500-tokenized-perpetual-contracts.pdf",
+      "source_publication_time": "UNKNOWN"
+    },
+    "treasury": {
+      "access": "SOURCE_UNAVAILABLE",
+      "acquired_at": "2026-12-09T04:16:42.981095+00:00",
+      "http_status": 404,
+      "parser": "SOURCE_UNAVAILABLE",
+      "source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+      "source_publication_time": "UNKNOWN"
+    }
+  },
+  "frozen_correction": "49 actual response bodies; the earlier 50 included a non-body receipt",
+  "frozen_raw_body_count": 49,
+  "intended_cutoff": "00:00 UTC",
+  "preserved_unverified_cutoffs": [
+    "2026-12-05T00:00:00+00:00",
+    "2026-12-08T00:00:00+00:00",
+    "2026-12-09T00:00:00+00:00"
+  ],
+  "research_only": true,
+  "total_raw_body_count": 151,
+  "unattended_collection": "OWNER_APPROVAL_REQUIRED",
+  "verified_synchronized_cutoffs": 0,
+  "verified_utc_calendar_days": [
+    "2026-12-09"
+  ]
+}

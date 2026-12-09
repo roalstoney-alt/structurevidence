@@ -1,0 +1,157 @@
+{
+  "selection": "Use only rows in selected acquisition. Priority is scoped, fresh before historical when a rule has both. Never join different measures or carry forward a historical cutoff. Changes require identical scope and increasing known effective times.",
+  "source_unit_notes": {
+    "r03-eth-market": "raw ABI uint256; decimals verified in pinned calls",
+    "eth-supplies": "raw ABI uint256 or sum in decimal token units",
+    "r03-fills": "Gross sum of returned literal sizes or price \u00d7 size",
+    "r03-holders": "Indexed provider balances; computed positive count and concentration"
+  },
+  "slots": {
+    "HYPE-M01": {
+      "priority": [
+        "spot_turnover",
+        "perp_coin_turnover"
+      ],
+      "added_measures": {}
+    },
+    "HYPE-M02": {
+      "priority": [
+        "protocol_revenue_7d"
+      ],
+      "added_measures": {}
+    },
+    "HYPE-M03": {
+      "priority": [
+        "fund_sample_hype",
+        "fund_sample_usdc"
+      ],
+      "added_measures": {
+        "fund_sample_hype": "HYPE",
+        "fund_sample_usdc": "USDC"
+      }
+    },
+    "HYPE-M04": {
+      "priority": [
+        "indexed_positive_addresses",
+        "indexed_top10_share"
+      ],
+      "added_measures": {
+        "indexed_positive_addresses": "addresses",
+        "indexed_top10_share": "fraction"
+      }
+    },
+    "HYPE-M05": {
+      "priority": [
+        "reported_circulating_supply"
+      ],
+      "added_measures": {}
+    },
+    "HYPE-M06": {
+      "priority": [
+        "xyz_sp500_turnover"
+      ],
+      "added_measures": {
+        "xyz_sp500_turnover": "USD notional/24h"
+      }
+    },
+    "SKY-M01": {
+      "priority": [
+        "combined_issuer_supply"
+      ],
+      "added_measures": {}
+    },
+    "SKY-M02": {
+      "priority": [
+        "operating_net_income"
+      ],
+      "added_measures": {
+        "operating_net_income": "USD reported"
+      }
+    },
+    "SKY-M03": {
+      "priority": [
+        "daily_reported_sky_purchases",
+        "daily_reported_usds_spend"
+      ],
+      "added_measures": {
+        "daily_reported_sky_purchases": "SKY",
+        "daily_reported_usds_spend": "USDS"
+      }
+    },
+    "SKY-M04": {
+      "priority": [
+        "ethereum_total_supply"
+      ],
+      "added_measures": {}
+    },
+    "SKY-M05": {
+      "priority": [
+        "reported_surplus_buffer",
+        "grove_exposure",
+        "historical_protocol_held_sky"
+      ],
+      "added_measures": {
+        "reported_surplus_buffer": "USD reported",
+        "grove_exposure": "USD reported"
+      }
+    },
+    "SKY-M06": {
+      "priority": [
+        "litepsm_pocket_cash"
+      ],
+      "added_measures": {
+        "litepsm_pocket_cash": "USDC"
+      }
+    },
+    "SYRUP-M01": {
+      "priority": [
+        "syrupusdc_book_assets",
+        "publisher_aum"
+      ],
+      "added_measures": {
+        "syrupusdc_book_assets": "USDC"
+      }
+    },
+    "SYRUP-M02": {
+      "priority": [
+        "protocol_revenue_12m"
+      ],
+      "added_measures": {}
+    },
+    "SYRUP-M03": {
+      "priority": [
+        "memo_historical_purchase",
+        "publisher_treasury_balance"
+      ],
+      "added_measures": {
+        "memo_historical_purchase": "SYRUP"
+      }
+    },
+    "SYRUP-M04": {
+      "priority": [
+        "ethereum_total_supply"
+      ],
+      "added_measures": {}
+    },
+    "SYRUP-M05": {
+      "priority": [
+        "loan_collateral_ratio"
+      ],
+      "added_measures": {}
+    },
+    "SYRUP-M06": {
+      "priority": [
+        "syrupusdc_queued_shares",
+        "syrupusdc_direct_cash"
+      ],
+      "added_measures": {
+        "syrupusdc_direct_cash": "USDC",
+        "syrupusdc_queued_shares": "syrupUSDC shares"
+      }
+    }
+  },
+  "signed_measures": [
+    "operating_net_income",
+    "reported_surplus_buffer"
+  ]
+}

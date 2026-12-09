@@ -68,12 +68,14 @@ def append_file(path, raw):
 def rpc(method, params, ident):
     return {"jsonrpc":"2.0", "method":method, "params":params, "id":ident}
 
-def collect(directory):
+def collect(directory, *, extra_sources=None, extra_requests=None, extra_pinned=None):
+    sources = {**SOURCE, **(extra_sources or {})}
+    pinned = extra_pinned or {}
     directory.mkdir(mode=0o700, exist_ok=False, parents=True)
     literal_time = now().isoformat()
 
     def request(source_id, payload=None):
-        asset, publisher, purpose, url = SOURCE[source_id]
+        asset, publisher, purpose, url = sources[source_id]
         fname = f"{source_id}.body"
         bodypath = directory / fname
         headerpath = directory / f"{source_id}.headers"
@@ -100,13 +102,15 @@ def collect(directory):
             "rate_limit_header":header_value("x-ratelimit-limit"),"retry_after":header_value("retry-after"),
             "access":"READ" if status==200 and raw and got.returncode==0 else "SOURCE_UNAVAILABLE",
             "transport_status":got.returncode,
+            "source_publication_time":"UNKNOWN",
         }
         return source_id, receipt
 
     dynamic = {"hyper-spot":{"type":"spotMetaAndAssetCtxs"}, "hyper-perp":{"type":"metaAndAssetCtxs"},
         "hyper-hip3":{"type":"perpDexs"}, "eth-block":[rpc("eth_chainId", [], "chain"),rpc("eth_getBlockByNumber", ["finalized", False], "final")]}
+    dynamic.update(extra_requests or {})
     with ThreadPoolExecutor(max_workers=8) as pool:
-        receipts = dict(pool.map(lambda key:request(key,dynamic.get(key)), (key for key in SOURCE if key not in {"hyper-token","eth-supplies"})))
+        receipts = dict(pool.map(lambda key:request(key,dynamic.get(key)), (key for key in sources if key not in ({"hyper-token","eth-supplies"} | pinned.keys()))))
 
     def data(source_id):
         if receipts[source_id]["access"] != "READ":
@@ -132,10 +136,11 @@ def collect(directory):
                 for token,address in CONTRACTS.items()
                 for kind,selector in (("supply","0x18160ddd"),("decimals","0x313ce567"))
             ]
+            followups.update({key: build(number) for key, build in pinned.items()})
     with ThreadPoolExecutor(max_workers=2) as pool:
         receipts.update(pool.map(lambda key:request(key,followups[key]),followups))
 
-    for key, source in SOURCE.items():
+    for key, source in sources.items():
         if key not in receipts:
             receipts[key] = dict(source_id=key,asset=source[0],publisher=source[1],purpose=source[2],url=source[3],
                 acquired_at=None,http_status=None,content_type=None,raw_file=None,raw_response_sha256=None,
@@ -145,6 +150,7 @@ def collect(directory):
         f'{row["raw_response_sha256"]}  {row["raw_file"]}\n' for row in receipts.values() if row["raw_file"]).encode())
     for key,row in sorted(receipts.items()):
         print(key,row["http_status"],row["access"],row["byte_count"])
+    return receipts
 
 if __name__=="__main__":
     if len(sys.argv)!=2:

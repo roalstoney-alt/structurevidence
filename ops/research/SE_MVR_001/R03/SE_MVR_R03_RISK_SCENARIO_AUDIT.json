@@ -1,0 +1,335 @@
+{
+  "HYPE": {
+    "risks": {
+      "R1": {
+        "asset_scope": "Trading economics, unlocks and capture",
+        "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+        "status": "OPEN"
+      },
+      "R2": {
+        "asset_scope": "Trading economics, unlocks and capture",
+        "description": "Operating economics deterioration",
+        "status": "OPEN"
+      },
+      "R3": {
+        "asset_scope": "Trading economics, unlocks and capture",
+        "description": "Dilution and supply changes",
+        "status": "OPEN"
+      },
+      "R4": {
+        "asset_scope": "Trading economics, unlocks and capture",
+        "description": "Timing and incomplete repricing",
+        "status": "OPEN"
+      },
+      "R5": {
+        "asset_scope": "Trading economics, unlocks and capture",
+        "description": "Measurement, comparability and model uncertainty",
+        "status": "OPEN"
+      }
+    },
+    "scenarios": [
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Deterioration of capture and liquidity; materially higher losses.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Trading growth can create token value only where retained flows reach holders.",
+        "gain": "UNKNOWN",
+        "id": "HYPE-SEVERE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Sustained volume, surplus or credit contraction.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Trading growth can create token value only where retained flows reach holders.",
+        "gain": "UNKNOWN",
+        "id": "HYPE-CONTRACTION",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Operating drivers stable with current constraints.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Trading growth can create token value only where retained flows reach holders.",
+        "gain": "UNKNOWN",
+        "id": "HYPE-STABLE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Improvement with retained economics and evidenced capture.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Trading growth can create token value only where retained flows reach holders.",
+        "gain": "UNKNOWN",
+        "id": "HYPE-IMPROVEMENT",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Permanent loss stress assumption, asset value zero.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Trading growth can create token value only where retained flows reach holders.",
+        "gain": "UNKNOWN",
+        "id": "HYPE-TOTAL_LOSS",
+        "loss": "100% of a positive entry (conditional)",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "−100% at a positive entry, before costs",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": true,
+        "value": "0"
+      }
+    ]
+  },
+  "SKY": {
+    "risks": {
+      "R1": {
+        "asset_scope": "Stablecoin settlement, liquid reserves and capital",
+        "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+        "status": "OPEN"
+      },
+      "R2": {
+        "asset_scope": "Stablecoin settlement, liquid reserves and capital",
+        "description": "Operating economics deterioration",
+        "status": "OPEN"
+      },
+      "R3": {
+        "asset_scope": "Stablecoin settlement, liquid reserves and capital",
+        "description": "Dilution and supply changes",
+        "status": "OPEN"
+      },
+      "R4": {
+        "asset_scope": "Stablecoin settlement, liquid reserves and capital",
+        "description": "Timing and incomplete repricing",
+        "status": "OPEN"
+      },
+      "R5": {
+        "asset_scope": "Stablecoin settlement, liquid reserves and capital",
+        "description": "Measurement, comparability and model uncertainty",
+        "status": "OPEN"
+      }
+    },
+    "scenarios": [
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Deterioration of capture and liquidity; materially higher losses.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+        "gain": "UNKNOWN",
+        "id": "SKY-SEVERE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Sustained volume, surplus or credit contraction.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+        "gain": "UNKNOWN",
+        "id": "SKY-CONTRACTION",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Operating drivers stable with current constraints.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+        "gain": "UNKNOWN",
+        "id": "SKY-STABLE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Improvement with retained economics and evidenced capture.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+        "gain": "UNKNOWN",
+        "id": "SKY-IMPROVEMENT",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Permanent loss stress assumption, asset value zero.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+        "gain": "UNKNOWN",
+        "id": "SKY-TOTAL_LOSS",
+        "loss": "100% of a positive entry (conditional)",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "−100% at a positive entry, before costs",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": true,
+        "value": "0"
+      }
+    ]
+  },
+  "SYRUP": {
+    "risks": {
+      "R1": {
+        "asset_scope": "Loan identity, credit losses and redeemable cash",
+        "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+        "status": "OPEN"
+      },
+      "R2": {
+        "asset_scope": "Loan identity, credit losses and redeemable cash",
+        "description": "Operating economics deterioration",
+        "status": "OPEN"
+      },
+      "R3": {
+        "asset_scope": "Loan identity, credit losses and redeemable cash",
+        "description": "Dilution and supply changes",
+        "status": "OPEN"
+      },
+      "R4": {
+        "asset_scope": "Loan identity, credit losses and redeemable cash",
+        "description": "Timing and incomplete repricing",
+        "status": "OPEN"
+      },
+      "R5": {
+        "asset_scope": "Loan identity, credit losses and redeemable cash",
+        "description": "Measurement, comparability and model uncertainty",
+        "status": "OPEN"
+      }
+    },
+    "scenarios": [
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Deterioration of capture and liquidity; materially higher losses.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+        "gain": "UNKNOWN",
+        "id": "SYRUP-SEVERE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Sustained volume, surplus or credit contraction.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+        "gain": "UNKNOWN",
+        "id": "SYRUP-CONTRACTION",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Operating drivers stable with current constraints.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+        "gain": "UNKNOWN",
+        "id": "SYRUP-STABLE",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Improvement with retained economics and evidenced capture.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+        "gain": "UNKNOWN",
+        "id": "SYRUP-IMPROVEMENT",
+        "loss": "UNKNOWN",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "UNKNOWN",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": false,
+        "value": null
+      },
+      {
+        "allocation": "PAPER_ONLY",
+        "assumptions": "Permanent loss stress assumption, asset value zero.",
+        "break_even": "NOT_COMPUTABLE",
+        "capture_assumption": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+        "gain": "UNKNOWN",
+        "id": "SYRUP-TOTAL_LOSS",
+        "loss": "100% of a positive entry (conditional)",
+        "method": "Reconcile token-holder cash flow or executed repurchases with diluted units; valuation inputs remain uncalibrated.",
+        "probability": "PROBABILITY_NOT_ESTIMATED",
+        "scenario_return": "−100% at a positive entry, before costs",
+        "scenario_return_formula": "V / P_entry - 1",
+        "token_supply_basis": "RECONCILIATION_REQUIRED",
+        "total_loss": true,
+        "value": "0"
+      }
+    ]
+  }
+}

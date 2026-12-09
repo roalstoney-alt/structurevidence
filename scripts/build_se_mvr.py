@@ -5,12 +5,14 @@ from html import escape as h
 import json
 from pathlib import Path
 
-from se_mvr import ASSETS, clock, loaded_graph, registry, verify_graph
+from se_mvr import ASSETS, clock, loaded_graph, registered_metrics, registry, verify_graph
 from se_mvr_collect import ROOT, json_bytes
 from se_mvr_visual import (
     STATES, display_time, graph_svg, overview_graph, projection, read_log,
     retrospective, risk_markup, state_legend, timeline,
 )
+
+from se_mvr_r03_visual import measure_table, risk_panel, thresholds
 
 ROUTE="/research/market-value-reconstruction/"
 
@@ -71,10 +73,9 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
         rows=[row for row in records if row["metric_id"]==metric]
         fallback=''.join(observation(row) for row in rows) or '<p>No observation is registered for this metric.</p>'
         source_sections.append(f'<details class="atlas-record" id="record-{metric}"><summary>{h(metrics[metric]["label"])}</summary>{fallback}</details>')
-    risk_list=''.join(f'<li><strong>{k}</strong> {h(row["description"])}</li>' for k,row in risks[asset].items())
     date_options=''.join(
-        f'<button type="button" data-date="{h(row["id"])}" data-gap="{str(not row["captured_at"]).lower()}" aria-pressed="{str(row["id"]==view["default"]).lower()}">'
-        +h("Actual · "+clock(row["captured_at"]).strftime("%d %b %H:%M UTC") if row["captured_at"]
+        f'<button type="button" data-date="{h(row["id"])}" data-gap="{str(not row["captured_at"]).lower()}" aria-label="{h(row["label"])}" aria-pressed="{str(row["id"]==view["default"]).lower()}">'
+        +h(clock(row["captured_at"]).strftime("%d %b %H:%M") if row["captured_at"]
             else clock(row["intended_cutoff"]).strftime("%d %b")+" · cutoff")
         +'</button>' for row in view["captures"])
     real_count=len(view["real_replay"])
@@ -90,7 +91,7 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
 <nav class="mvr-links" aria-label="Asset sections">{link("#evolution","Evidence Evolution")}{link("#chain","Evidence Chain")}{link("#history","Record History")}{link("#validation","Prospective Validation")}</nav></header>
 <section class="atlas-case" id="evolution" data-mvr-asset="{asset}" aria-labelledby="evolution-title">
 <div class="atlas-section-title"><h2 id="evolution-title">Structural evidence</h2><a href="evidence.json">Evidence graph JSON</a></div>
-<div class="atlas-replay"><div id="replay-date" role="group" aria-label="Observation date" aria-describedby="replay-note">{date_options}</div>
+<div class="atlas-replay"><div id="replay-date" role="group" aria-label="Observation date and time in UTC" aria-describedby="replay-note">{date_options}</div>
 <div class="atlas-transport" role="group" aria-label="Replay controls">
 <button type="button" id="replay-prev" aria-describedby="replay-note" disabled>Previous</button>
 <button type="button" id="replay-play" aria-describedby="replay-note" aria-pressed="false"{static_disabled}>Play</button>
@@ -106,6 +107,7 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
 <aside id="node-inspector" class="atlas-inspector" aria-label="Source inspection" aria-live="polite">
 <h3>Working claim</h3><p>{h(identity["claim"])}</p><p>Select a graph node to inspect its observations, lineage and original source.</p>
 <p>{link("#source-register","Browse source records")}</p></aside></div>
+{measure_table(view,metrics,rules)}
 <noscript><p>The initial graph and source records are readable without JavaScript. Date and playback controls require JavaScript.</p></noscript>
 <script type="application/json" id="atlas-data">{payload}</script>
 </section>
@@ -114,13 +116,14 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
 <section class="mvr-section" id="history"><h2>Record History</h2>
 {retrospective(asset)}
 <h3 id="source-register">Source records by metric</h3>{''.join(source_sections)}</section>
-<section class="mvr-section" id="risks"><h2>Open risks</h2><ul>{risk_list}</ul></section>
+{thresholds([rule for rule in rules if rule["metric_id"].startswith(asset+"-")],records)}
+{risk_panel(asset,risks)}
 <section class="mvr-section atlas-validation" id="validation"><h2>Structural event and manifestation</h2>
 <p>Candidate thresholds and market checkpoints are displayed separately. Prospective scoring remains on hold.</p>
 {timeline(view,rules,events,outcomes)}</section>'''
 
 def site():
-    a=registry("ASSET_REGISTRY"); metrics=registry("METRIC_REGISTRY"); rules=registry("THRESHOLD_REGISTER")
+    a=registry("ASSET_REGISTRY"); metrics=registered_metrics(); rules=registry("THRESHOLD_REGISTER")
     graph=loaded_graph(); risks=registry("RISK_REGISTER")
     snapshots=graph["snapshots"]
     evidence=[node["record"] for node in graph["nodes"] if node["type"]=="EVIDENCE"]
@@ -134,7 +137,8 @@ def site():
 <section class="atlas-overview" aria-label="Three-asset structural overview">{maps}</section>
 {state_legend()}
 <section class="mvr-section"><h2>Read the research record</h2>
-<p>The actual capture was made after the cutoff. Historical reconstructions remain separate from synchronized observations.</p>
+<p>Manual captures on 9 December followed the 00:00 UTC cutoff. They cover one UTC observation date. Historical reconstructions remain separate from synchronized observations.</p>
+<p>HYPE tests how trading activity reaches token holders. SKY tests issuer surplus and capital resilience. SYRUP tests credit and redemption liquidity. The methodology links each hypothesis to its null and the graph links evidence to original sources.</p>
 <p>{link(ROUTE+"methodology/","Methodology")} · {link(ROUTE+"validation/","Structural event and manifestation")}</p></section>'''
     files={ROUTE.strip("/")+"/index.html":frame("Market Value Reconstruction",ROUTE,start).encode()}
     for asset in ASSETS:
@@ -150,7 +154,8 @@ def site():
         asset_graph={"schema":graph["schema"],"asset":asset,"nodes":nodes,"edges":linked,"metrics":
                       {key:val for key,val in metrics.items() if val["asset"]==asset},
                       "thresholds":[rule for rule in rules if rule["id"].startswith(asset+"-")],"snapshots":
-                      [{**shot,"evidence_ids":[ident for ident in shot["evidence_ids"] if ident in ids]} for shot in snapshots]}
+                      [{**shot,"evidence_ids":[ident for ident in shot["evidence_ids"] if ident in ids],
+                        "reverified_ids":[ident for ident in shot.get("reverified_ids",()) if ident in ids]} for shot in snapshots]}
         verify_graph(asset_graph)
         files[route.strip("/")+"/evidence.json"]=json_bytes(asset_graph)
     hypotheses=registry("HYPOTHESIS_REGISTER"); p=registry("VALIDATION_PROTOCOL")

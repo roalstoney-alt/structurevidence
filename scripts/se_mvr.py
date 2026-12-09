@@ -9,6 +9,8 @@ from pathlib import Path
 import re
 
 from se_mvr_collect import REG, append_file, json_bytes, sha, CONTRACTS
+from se_mvr_r03_data import enrich
+from se_mvr_r03_prices import references, store_references
 
 ASSETS = ("HYPE","SKY","SYRUP")
 HISTORICAL = ("2026-12-05", "2026-12-08", "2026-12-09")
@@ -26,6 +28,19 @@ def read(path):
 
 def registry(name):
     return read(REG / f"SE_MVR_{name}.json")
+
+def display_mapping():
+    return read(REG / "R03" / "SE_MVR_R03_METRIC_DISPLAY_MAPPING.json")
+
+def registered_metrics():
+    metrics = registry("METRIC_REGISTRY")
+    mapping = display_mapping()
+    for slot, row in mapping["slots"].items():
+        metrics[slot]["measures"].update(row["added_measures"])
+        signed = sorted(set(row["added_measures"]) & set(mapping["signed_measures"]))
+        if signed:
+            metrics[slot]["signed_measures"] = signed
+    return metrics
 
 def clock(value):
     if value == "UNKNOWN":
@@ -71,7 +86,9 @@ def validate_evidence(row, metrics, sources):
     if row["asset"] not in ASSETS or metric["asset"]!=row["asset"] or row["claim_id"]!=f'{row["asset"]}-CLAIM':
         raise ValueError("asset/metric/claim identity mismatch")
     measure=metric["measures"].get(row["measure"])
-    if measure!=row["unit"] or measure is None or not row["original_value"] or number(row["normalized_value"])<0:
+    value = number(row["normalized_value"])
+    if (measure!=row["unit"] or measure is None or not row["original_value"] or
+            value<0 and row["measure"] not in metric.get("signed_measures",())):
         raise ValueError("metric/unit/value mismatch")
     if source["url"]!=row["url"] or source["raw_response_sha256"]!=row["sha256"] or not re.fullmatch("[a-f0-9]{64}",row["sha256"]):
         raise ValueError("invalid source provenance")
@@ -256,7 +273,7 @@ def match_money(label, value):
 def project(capture):
     manifest=verify_manifest(capture)
     sources=manifest["sources"]
-    metrics=registry("METRIC_REGISTRY")
+    metrics=registered_metrics()
     assets=registry("ASSET_REGISTRY")
     rows=[]
     parses={}
@@ -376,14 +393,18 @@ def project(capture):
             add(metric,measure,literal,value,source_id,definition,measure.upper(),
                 "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",mark="ATTRIBUTED_PUBLISHER")
             parses[source_id]="PARSED_PUBLISHER_DISPLAY"
+    enrich(sources, load, body, add, identities, parses, number, token_units)
     prices=[]
     for asset in (*ASSETS,"BTC"):
         key="price-"+asset.lower()
         result=load(key)
-        if not isinstance(result,dict) or not result.get("time") or number(result.get("price",0))<=0:
-            continue
         src=sources[key]
-        if not clock(result["time"])<=clock(src["acquired_at"]):
+        try:
+            if not isinstance(result,dict) or number(result["price"])<=0 or clock(result["time"])>clock(src["acquired_at"]):
+                continue
+            if not isinstance(result["trade_id"], int):
+                continue
+        except (KeyError, ValueError, TypeError):
             continue
         prices.append({"asset":asset,"venue":"Coinbase Exchange","quote":"USD","kind":"DESCRIPTIVE_ACQUISITION",
             "price":result["price"],"trade_id":result["trade_id"],"effective_at":result["time"],
@@ -411,7 +432,7 @@ def verify_graph(graph):
     return graph
 
 def create_graph(rows, manifest, capture_end):
-    metrics=registry("METRIC_REGISTRY")
+    metrics=registered_metrics()
     assets=registry("ASSET_REGISTRY")
     rules=registry("THRESHOLD_REGISTER")
     risks=registry("RISK_REGISTER")
@@ -469,7 +490,7 @@ def initialize(capture):
     manifest, identities, rows, prices, parses=project(capture)
     end=manifest["completed_at"]
     graph=create_graph(rows,manifest,end)
-    metrics=registry("METRIC_REGISTRY")
+    metrics=registered_metrics()
     baseline={"schema":"se-mvr-baseline-v1","cuts":graph["snapshots"],"capture_started_at":manifest["started_at"],
         "capture_completed_at":end,"verified_asset_identities":identities,"prices":{"private_source_records":len(prices),
         "status":"LOCAL_PRIVATE_ONLY"},"prospective_records":0,
@@ -491,12 +512,20 @@ def with_capture_rows(earlier, incoming):
     latest={}
     for row in earlier:
         latest[(row["metric_id"],row["measure"],row["scope_id"],row["definition"])]=row
+    timed = {(row["metric_id"], row["measure"], row["scope_id"], row["definition"], row["effective_at"]): row
+             for row in earlier if row["effective_at"] != "UNKNOWN" and row["status"] == "VERIFIED_CHAIN_READ"}
     additions=[]
     for existing in incoming:
         row=dict(existing)
         if row["id"] in seen:
             continue
         key=(row["metric_id"],row["measure"],row["scope_id"],row["definition"])
+        timed_key = (*key, row["effective_at"])
+        prior = timed.get(timed_key)
+        if prior and row["status"] == "VERIFIED_CHAIN_READ":
+            if number(prior["normalized_value"]) != number(row["normalized_value"]):
+                raise ValueError("conflicting immutable observation at an existing effective time")
+            continue
         row["previous_comparable"]=latest.get(key,{}).get("id")
         latest[key]=row
         additions.append(row)
@@ -515,12 +544,19 @@ def captures():
             raise ValueError("capture journal identity or order mismatch")
         manifest["sources"].update(receipt["sources"])
         for row in receipt["evidence"]:
-            validate_evidence(row,registry("METRIC_REGISTRY"),receipt["sources"])
+            validate_evidence(row,registered_metrics(),receipt["sources"])
         rows.extend(receipt["evidence"])
         comparable_chain(rows)
         if receipt["snapshot"]["evidence_ids"]!=[row["id"] for row in receipt["evidence"]]:
             raise ValueError("capture references undeclared evidence")
-        shots.append(receipt["snapshot"])
+        # Replayed source bytes can cite an earlier immutable observation. The
+        # earlier effective and acquisition times remain attached to that row.
+        repeats = [
+            row["id"] for row in rows if row["id"] not in receipt["snapshot"]["evidence_ids"]
+            and (source := receipt["sources"].get(row["source_id"]))
+            and source["access"] == "READ" and source["raw_response_sha256"] == row["sha256"]
+        ]
+        shots.append({**receipt["snapshot"], "reverified_ids":repeats})
     return base,manifest,rows,shots
 
 def loaded_graph():
@@ -545,10 +581,16 @@ def append_capture(capture):
     directory=REG/"captures"
     directory.mkdir(exist_ok=True)
     path=directory/(snapshot_id+".json")
+    def store_prices():
+        append_file(capture/"price-observations.jsonl",b"".join(
+            (json.dumps(price,sort_keys=True,separators=(",",":"))+"\n").encode() for price in prices))
+        if "r03-holders" in manifest["sources"]:
+            store_references(snapshot_id,references(prices,manifest["sources"],snapshot_id,end,clock))
     if path.exists():
         receipt=read(path)
         if receipt["sources"]!=manifest["sources"]:
             raise ValueError("capture identity collision")
+        store_prices()
         return receipt["snapshot"]
     if clock(manifest["started_at"])<=clock(shots[-1]["captured_at"]):
         raise ValueError("capture overlaps an earlier collection window")
@@ -556,8 +598,7 @@ def append_capture(capture):
     snapshot={"id":snapshot_id,"label":end[:19].replace("T"," ")+" UTC · actual acquisition",
               "intended_cutoff":None,"captured_at":end,"status":"DESCRIPTIVE_ASYNCHRONOUS_CAPTURE",
               "evidence_ids":[row["id"] for row in additions]}
-    append_file(capture/"price-observations.jsonl",b"".join(
-        (json.dumps(price,sort_keys=True,separators=(",",":"))+"\n").encode() for price in prices))
+    store_prices()
     append_file(path,json_bytes({"schema":"se-mvr-capture-append-v1","snapshot":snapshot,
                                  "evidence":additions,"sources":manifest["sources"],"parses":parses}))
     return snapshot
@@ -580,7 +621,7 @@ def main():
         assert (REG/"SE_MVR_RAW_RESPONSE_HASHES.sha256").read_bytes()==(args.capture/"raw.sha256").read_bytes()
         for node in graph["nodes"]:
             if node["type"]=="EVIDENCE":
-                validate_evidence(node["record"],registry("METRIC_REGISTRY"),manifest["sources"])
+                validate_evidence(node["record"],registered_metrics(),manifest["sources"])
         print("PASS: raw hashes, published-term boundaries, typed graph and evidence provenance")
 
 if __name__=="__main__":
