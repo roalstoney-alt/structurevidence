@@ -1,0 +1,150 @@
+{
+  "baseline_sha": "1bc3e72c6f1693e9f550de86e975b51dff26eaf3",
+  "mvr_unit_tests": {
+    "status": "PASS",
+    "count": 13
+  },
+  "protected_regression": {
+    "pass": 43,
+    "preexisting_failures": 1,
+    "description": "Existing commerce legacy-baseline claims immutability assertion detected the same 24 paths on clean authoritative base and candidate. Current-base protected path diff is empty."
+  },
+  "aev_regression": {
+    "pass": 7,
+    "preexisting_errors": 5,
+    "description": "Fixed test clock not passed into existing collection, producing knowledge cutoff chronology errors on both authoritative base and candidate."
+  },
+  "new_test_failures": 0,
+  "root_docs_mirrors": "PASS",
+  "public_change_feed": "PASS",
+  "case_projection": "PASS",
+  "historical_preservation": "PASS",
+  "raw_response_hashes": {
+    "baseline": 25,
+    "historical_witness": 25,
+    "verified": 50
+  },
+  "browser": {
+    "summary": "PASS",
+    "chrome": "Chrome/158.0.8127.109",
+    "screens": {
+      "desktop": [
+        1440,
+        900
+      ],
+      "mobile": [
+        390,
+        844
+      ]
+    },
+    "desk800": 805.1875,
+    "mobile800": 806.546875,
+    "assets": [
+      {
+        "asset": "hype",
+        "allSections": true,
+        "missingReplay": true,
+        "playPause": true,
+        "sourceInspection": true,
+        "sourceUrl": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/info-endpoint"
+      },
+      {
+        "asset": "sky",
+        "allSections": true,
+        "missingReplay": true,
+        "playPause": true,
+        "sourceInspection": true,
+        "sourceUrl": "https://ethereum.org/en/developers/docs/apis/json-rpc/#eth_call"
+      },
+      {
+        "asset": "syrup",
+        "allSections": true,
+        "missingReplay": true,
+        "playPause": true,
+        "sourceInspection": true,
+        "sourceUrl": "https://maple.finance/transparency/financials"
+      }
+    ],
+    "screenshots": [
+      "homepage-desktop.png",
+      "overview-desktop.png",
+      "hype-desktop.png",
+      "hype-replay-desktop.png",
+      "sky-desktop.png",
+      "syrup-desktop.png",
+      "methodology-desktop.png",
+      "validation-desktop.png",
+      "homepage-mobile.png",
+      "overview-mobile.png",
+      "sky-mobile.png"
+    ],
+    "recordingFrames": 139,
+    "externalSource": "https://maple.finance/transparency/financials",
+    "checkedInternalLinks": [
+      {
+        "path": "/research/market-value-reconstruction/",
+        "status": 200
+      },
+      {
+        "path": "/",
+        "status": 200
+      },
+      {
+        "path": "/research/",
+        "status": 200
+      },
+      {
+        "path": "/cases/800vdc/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/hype/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/sky/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/syrup/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/methodology/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/validation/",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/hype/evidence.json",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/sky/evidence.json",
+        "status": 200
+      },
+      {
+        "path": "/research/market-value-reconstruction/syrup/evidence.json",
+        "status": 200
+      }
+    ],
+    "consoleErrors": [],
+    "failedLocalResources": [],
+    "keyboard": "Real Tab moved focus from source link in browser; all graph and transport controls are native buttons."
+  },
+  "exact_homepage_sha256": "a533b3c4688c0f590b4cc94890ebf6d29a51112418f603b479d0f6a4f9023d28",
+  "verified_site_asset_hashes": {
+    "docs/research/market-value-reconstruction/hype/evidence.json": "055ba5f0596509bcf295f08a563f68f04b3c379d53e4b2ca9ac180c6cd204c93",
+    "docs/research/market-value-reconstruction/hype/index.html": "d5b527517d84eedb5947a5a343c9ba8eb05b3c8629e94b1db61b957daed84332",
+    "docs/research/market-value-reconstruction/index.html": "6a775e64130ae6cc6a2ff8cd86ab27c3b65cc96e7a47c98f3d0ac793d3d9bf79",
+    "docs/research/market-value-reconstruction/methodology/index.html": "7fa41f57b1bda1c7fa7156bfc3653818a2e06c75738947413ef230e6950a1b60",
+    "docs/research/market-value-reconstruction/sky/evidence.json": "f45e9e7107be8a52a177746ac79785f6d96c8a89768af33cded6a4750f2df124",
+    "docs/research/market-value-reconstruction/sky/index.html": "70b851829e3ac41e1e775fbbe915dae865c5ae7d84f1ea1f3f440a5e1f844299",
+    "docs/research/market-value-reconstruction/syrup/evidence.json": "2db6a164ceab538f40591b4b056db8c59214d61151889db3361ffa2ce325afcc",
+    "docs/research/market-value-reconstruction/syrup/index.html": "053785b33027793aed4f1d231b92dcf9427a85a22d60ef9f209863ff800a7480",
+    "docs/research/market-value-reconstruction/validation/index.html": "7fabfa92e7d8562f6e0c46669ceba68b5171b54044a3e0fe53568240f55b461d"
+  },
+  "owner_approval_pending": true
+}

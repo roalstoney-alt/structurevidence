@@ -1,0 +1,32 @@
+{
+  "HYPE": {
+    "issuer": "Hyperliquid",
+    "mechanism": "Growth and token value capture",
+    "claim": "Trading growth can create token value only where retained flows reach holders.",
+    "challenge": "Trading volume includes activity whose fees or economics may accrue elsewhere.",
+    "risk": "Supply unlocks and retained revenue are unreconciled.",
+    "chain_scope": "HyperCore native HYPE; HyperEVM native gas asset, chain ID 999. Native gas has no ERC-20 contract. The 0x222…222 system address is a transfer route.",
+    "identity_source": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm",
+    "contract": null
+  },
+  "SKY": {
+    "issuer": "Sky",
+    "mechanism": "Cash flow and capital resilience",
+    "claim": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+    "challenge": "An authorization, a treasury balance and executed buybacks describe different facts.",
+    "risk": "Immediately available liquidity and capital quality are unresolved.",
+    "chain_scope": "Ethereum ERC-20 chain ID 1. Research uses canonical Ethereum issuance; bridged and savings derivatives are not added.",
+    "identity_source": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/key-info/",
+    "contract": "0x56072C95FAA701256059aa122697B133aDEd9279"
+  },
+  "SYRUP": {
+    "issuer": "Maple",
+    "mechanism": "Credit risk and value reconstruction",
+    "claim": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+    "challenge": "Aggregate balances and allocations do not verify matched loan terms, recoverability or execution.",
+    "risk": "Portfolio liquidity and credit concentration remain material.",
+    "chain_scope": "Ethereum governance ERC-20 chain ID 1. stSYRUP and syrupUSDC, syrupUSDT and syrupUSDG are distinct. Other chain representations are excluded pending identity and bridge reconciliation.",
+    "identity_source": "https://docs.maple.finance/maple-for-token-holders/mpl-token/faqs",
+    "contract": "0x643C4E15d7d62Ad0aBeC4a9BD4b001aA3Ef52d66"
+  }
+}

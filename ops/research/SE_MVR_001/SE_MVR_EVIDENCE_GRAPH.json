@@ -1,0 +1,1552 @@
+{
+  "edges": [
+    {
+      "from": "HYPE-GAP",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-R1",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R2",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R3",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R4",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R5",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-SEVERE",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-CONTRACTION",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-STABLE",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-IMPROVEMENT",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-TOTAL_LOSS",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-OUTCOMES",
+      "to": "HYPE-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "SKY-GAP",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-R1",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R2",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R3",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R4",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R5",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-SEVERE",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-CONTRACTION",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-STABLE",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-IMPROVEMENT",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-TOTAL_LOSS",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-OUTCOMES",
+      "to": "SKY-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "SYRUP-GAP",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-R1",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R2",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R3",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R4",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R5",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-SEVERE",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-CONTRACTION",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-STABLE",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-IMPROVEMENT",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-TOTAL_LOSS",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-OUTCOMES",
+      "to": "SYRUP-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "HYPE-M01",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M02",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M03",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M06",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M02",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M03",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M04",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M05",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M06",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M01",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M03",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M04",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M05",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M06",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-T01",
+      "to": "HYPE-M04",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-T02",
+      "to": "HYPE-M02",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-T01",
+      "to": "SKY-M03",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-T02",
+      "to": "SKY-M05",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-T01",
+      "to": "SYRUP-M05",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-T02",
+      "to": "SYRUP-M06",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "hyper-perp",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "SKY-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "sky-doc",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "SYRUP-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "maple-doc",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "to": "SKY-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "to": "sky-accounts",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "to": "SYRUP-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "to": "maple-portfolio",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "to": "SYRUP-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "to": "maple-portfolio",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "to": "SYRUP-M02",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "to": "SYRUP-M02",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "to": "SYRUP-M03",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    }
+  ],
+  "nodes": [
+    {
+      "asset": "HYPE",
+      "description": "Trading growth can create token value only where retained flows reach holders.",
+      "id": "HYPE-CLAIM",
+      "label": "Growth and token value capture",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "HYPE",
+      "description": "Trading volume includes activity whose fees or economics may accrue elsewhere.",
+      "id": "HYPE-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "SKY",
+      "description": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+      "id": "SKY-CLAIM",
+      "label": "Cash flow and capital resilience",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "SKY",
+      "description": "An authorization, a treasury balance and executed buybacks describe different facts.",
+      "id": "SKY-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "SYRUP",
+      "description": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+      "id": "SYRUP-CLAIM",
+      "label": "Credit risk and value reconstruction",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "SYRUP",
+      "description": "Aggregate balances and allocations do not verify matched loan terms, recoverability or execution.",
+      "id": "SYRUP-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01",
+      "label": "Trading activity",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M02",
+      "label": "Protocol economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M03",
+      "label": "Token value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04",
+      "label": "Holder structure",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05",
+      "label": "Supply risk",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M06",
+      "label": "Cross-asset business",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01",
+      "label": "DAI and USDS supply",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M02",
+      "label": "Operating economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M03",
+      "label": "Executed value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M04",
+      "label": "Supply structure",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M05",
+      "label": "Capital resilience",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M06",
+      "label": "Redemption and liquidity risk",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01",
+      "label": "Credit business scale",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02",
+      "label": "Operating economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M03",
+      "label": "Executed value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M04",
+      "label": "Holder and supply",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M05",
+      "label": "Credit quality",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M06",
+      "label": "Immediate liquidity",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "HYPE",
+      "id": "hyper-spot",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "label": "spot turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "HyperCore HYPE/USDC dayNtlVlm, rolling day, per market",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Single pair. Venue aggregate and fees are separate. Effective time was not supplied.",
+        "measure": "spot_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "31014569.1865999773",
+        "original_value": "31014569.1865999773",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-USDC",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USDC/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "label": "reported circulating supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported circulatingSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_circulating_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "300671707.5972489715",
+        "original_value": "300671707.5972489715",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "label": "reported total supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported totalSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_total_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "998583643.0621999502",
+        "original_value": "998583643.0621999502",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "hyper-perp",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "label": "perp coin turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Venue HYPE perpetual dayNtlVlm",
+        "dependencies": [
+          "hyper-spot"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.004834+00:00",
+        "id": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Single HYPE perpetual contract, not total Hyperliquid turnover.",
+        "measure": "perp_coin_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "284981945.059880197",
+        "original_value": "284981945.059880197",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-PERP",
+        "sha256": "1d178bb9c96538cc699ec92f685feeda2d449270cd94a8c97c45ba91209fec7b",
+        "source_id": "hyper-perp",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-supplies",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-block",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-doc",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/key-info/"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "label": "ethereum total supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; metric basis ERC20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-doc"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Ethereum issued contract total. Circulation, custody and bridges are separate.",
+        "measure": "ethereum_total_supply",
+        "metric_id": "SKY-M04",
+        "normalized_value": "23444661704.605966560979671451",
+        "original_value": "0x00000000000000000000000000000000000000004bc0f839aa83e2f0a715599b",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SKY-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "SKY",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-doc",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://docs.maple.finance/maple-for-token-holders/mpl-token/faqs"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "label": "ethereum total supply",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; metric basis ERC20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "maple-doc"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Ethereum issued contract total. Circulation, custody and bridges are separate.",
+        "measure": "ethereum_total_supply",
+        "metric_id": "SYRUP-M04",
+        "normalized_value": "1267875000.000000001042240000",
+        "original_value": "0x00000000000000000000000000000000000000000418c2f978d52f63fdff5200",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SYRUP-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "SYRUP",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-routes",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://developers.skyeco.com/quick-start/protocol-token-routes/"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-dai_supply-9b6a4f180956",
+      "label": "dai supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-dai_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Base ERC20 supply at the same block. No savings token balances or bridged replicas are added.",
+        "measure": "dai_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "4202568443.860856049911712149",
+        "original_value": "0x00000000000000000000000000000000000000000d94487bd7b7cc6178c7c995",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "DAI-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "DAI",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-usds_supply-9b6a4f180956",
+      "label": "usds supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-usds_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Base ERC20 supply at the same block. No savings token balances or bridged replicas are added.",
+        "measure": "usds_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "4188819684.158312114333028251",
+        "original_value": "0x00000000000000000000000000000000000000000d88e91215f20787cf860f9b",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "USDS-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "USDS",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "label": "combined issuer supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; DAI plus USDS token units",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Gross Ethereum issued token units, unadjusted for reserve/escrow offsets, not economic circulating supply or USD mark.",
+        "measure": "combined_issuer_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "8391388128.019168164244740400",
+        "original_value": "8391388128.019168164244740400",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "DAI-USDS-ISSUER-SUM",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "stablecoin-units",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-accounts",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://insights.skyeco.com/sky-documentation"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "label": "historical protocol held sky",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Publisher Q1 2026 USD valuation of protocol-held SKY",
+        "dependencies": [],
+        "effective_at": "2026-03-31T23:59:59+00:00",
+        "first_acquired_at": "2026-12-09T02:58:09.272612+00:00",
+        "id": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Historical publisher reference with period end only. It is neither liquid cash nor a comparable current buffer.",
+        "measure": "historical_protocol_held_sky",
+        "metric_id": "SKY-M05",
+        "normalized_value": "146000000",
+        "original_value": "$146M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SKY-PROTOCOL-HELD-Q1",
+        "sha256": "3a15ba2e2bbe2da9fc5df7252a3e75b1fdaf56587f3303497d8aace97cad4993",
+        "source_id": "sky-accounts",
+        "status": "STALE_HISTORICAL_REFERENCE",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://insights.skyeco.com/sky-documentation"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-portfolio",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://maple.finance/transparency"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "label": "publisher aum",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher total AUM",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.837907+00:00",
+        "id": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_aum",
+        "metric_id": "SYRUP-M01",
+        "normalized_value": "2690000000.00",
+        "original_value": "$2.69B",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_AUM",
+        "sha256": "beffd2b83aa89cf94131586ce4dae1aefbf6e7a58928e7652ad34c0511c47990",
+        "source_id": "maple-portfolio",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "label": "publisher deposits",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher total deposits",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.837907+00:00",
+        "id": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_deposits",
+        "metric_id": "SYRUP-M01",
+        "normalized_value": "1320000000.00",
+        "original_value": "$1.32B",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_DEPOSITS",
+        "sha256": "beffd2b83aa89cf94131586ce4dae1aefbf6e7a58928e7652ad34c0511c47990",
+        "source_id": "maple-portfolio",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-financial",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://maple.finance/transparency/financials"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "label": "gross revenue 12m",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher gross revenue, trailing 12 months",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "gross_revenue_12m",
+        "metric_id": "SYRUP-M02",
+        "normalized_value": "118880000.00",
+        "original_value": "$118.88M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "GROSS_REVENUE_12M",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "label": "protocol revenue 12m",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher protocol revenue, trailing 12 months",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "protocol_revenue_12m",
+        "metric_id": "SYRUP-M02",
+        "normalized_value": "20590000.00",
+        "original_value": "$20.59M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PROTOCOL_REVENUE_12M",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "label": "publisher treasury balance",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher DAO + SSF SYRUP balance",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_treasury_balance",
+        "metric_id": "SYRUP-M03",
+        "normalized_value": "123530000.00",
+        "original_value": "123.53M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_TREASURY_BALANCE",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "SYRUP",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    }
+  ],
+  "schema": "se-mvr-graph-v1",
+  "snapshots": [
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-05-00Z",
+      "intended_cutoff": "2026-12-05T00:00:00+00:00",
+      "label": "2026-12-05 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-08-00Z",
+      "intended_cutoff": "2026-12-08T00:00:00+00:00",
+      "label": "2026-12-08 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-09-00Z",
+      "intended_cutoff": "2026-12-09T00:00:00+00:00",
+      "label": "2026-12-09 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": "2026-12-09T02:58:19.942370+00:00",
+      "evidence_ids": [
+        "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+        "SKY-M04-ethereum_total_supply-9b6a4f180956",
+        "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+        "SKY-M01-dai_supply-9b6a4f180956",
+        "SKY-M01-usds_supply-9b6a4f180956",
+        "SKY-M01-combined_issuer_supply-9b6a4f180956",
+        "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+        "SYRUP-M01-publisher_aum-beffd2b83aa8",
+        "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+        "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+        "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+        "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe"
+      ],
+      "id": "acq-2026-12-09",
+      "intended_cutoff": null,
+      "label": "2026-12-09 · actual acquisition",
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    }
+  ]
+}

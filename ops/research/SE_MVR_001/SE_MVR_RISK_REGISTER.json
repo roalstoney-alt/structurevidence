@@ -1,0 +1,83 @@
+{
+  "HYPE": {
+    "R1": {
+      "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "asset_scope": "Trading economics, unlocks and capture"
+    },
+    "R2": {
+      "description": "Operating economics deterioration",
+      "status": "OPEN",
+      "asset_scope": "Trading economics, unlocks and capture"
+    },
+    "R3": {
+      "description": "Dilution and supply changes",
+      "status": "OPEN",
+      "asset_scope": "Trading economics, unlocks and capture"
+    },
+    "R4": {
+      "description": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "asset_scope": "Trading economics, unlocks and capture"
+    },
+    "R5": {
+      "description": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "asset_scope": "Trading economics, unlocks and capture"
+    }
+  },
+  "SKY": {
+    "R1": {
+      "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "asset_scope": "Stablecoin settlement, liquid reserves and capital"
+    },
+    "R2": {
+      "description": "Operating economics deterioration",
+      "status": "OPEN",
+      "asset_scope": "Stablecoin settlement, liquid reserves and capital"
+    },
+    "R3": {
+      "description": "Dilution and supply changes",
+      "status": "OPEN",
+      "asset_scope": "Stablecoin settlement, liquid reserves and capital"
+    },
+    "R4": {
+      "description": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "asset_scope": "Stablecoin settlement, liquid reserves and capital"
+    },
+    "R5": {
+      "description": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "asset_scope": "Stablecoin settlement, liquid reserves and capital"
+    }
+  },
+  "SYRUP": {
+    "R1": {
+      "description": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "asset_scope": "Loan identity, credit losses and redeemable cash"
+    },
+    "R2": {
+      "description": "Operating economics deterioration",
+      "status": "OPEN",
+      "asset_scope": "Loan identity, credit losses and redeemable cash"
+    },
+    "R3": {
+      "description": "Dilution and supply changes",
+      "status": "OPEN",
+      "asset_scope": "Loan identity, credit losses and redeemable cash"
+    },
+    "R4": {
+      "description": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "asset_scope": "Loan identity, credit losses and redeemable cash"
+    },
+    "R5": {
+      "description": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "asset_scope": "Loan identity, credit losses and redeemable cash"
+    }
+  }
+}

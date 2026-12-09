@@ -213,7 +213,9 @@ def website_files(root, records):
         for slug, (title, description, _) in PILLARS.items()
     ) + "</ul>"
     put("/research/", "Live Research", "Live Research",
-        '<p class="lr-lead">Follow public research questions, study protocols and new observations as records become available.</p>' + navigation,
+        '<p class="lr-lead">Follow public research questions, study protocols and new observations as records become available.</p>'
+        + navigation + ('<p><a href="/research/market-value-reconstruction/">Market Value Reconstruction</a> · Research preview</p>'
+                        if (root / "research/market-value-reconstruction/index.html").is_file() else ""),
         boundary("Read the dated public projections in Daily records.", "Each proposed question has a separate research status.",
                  "Formal conclusions are maintained in the evidence cases.", "Studies list the data and review still needed.",
                  "The market-structure protocol is registered before T0. Three programs are proposed.",

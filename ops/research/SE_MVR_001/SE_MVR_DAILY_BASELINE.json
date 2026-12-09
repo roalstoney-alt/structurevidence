@@ -1,0 +1,113 @@
+{
+  "capture_completed_at": "2026-12-09T02:58:19.942370+00:00",
+  "capture_started_at": "2026-12-09T02:58:06.196358+00:00",
+  "coverage": {
+    "HYPE": {
+      "group_total": 6,
+      "observed_groups": [
+        "HYPE-M01",
+        "HYPE-M05"
+      ],
+      "stale_reference_groups": []
+    },
+    "SKY": {
+      "group_total": 6,
+      "observed_groups": [
+        "SKY-M01",
+        "SKY-M04"
+      ],
+      "stale_reference_groups": [
+        "SKY-M05"
+      ]
+    },
+    "SYRUP": {
+      "group_total": 6,
+      "observed_groups": [
+        "SYRUP-M01",
+        "SYRUP-M02",
+        "SYRUP-M03",
+        "SYRUP-M04"
+      ],
+      "stale_reference_groups": []
+    }
+  },
+  "cuts": [
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-05-00Z",
+      "intended_cutoff": "2026-12-05T00:00:00+00:00",
+      "label": "2026-12-05 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-08-00Z",
+      "intended_cutoff": "2026-12-08T00:00:00+00:00",
+      "label": "2026-12-08 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-09-00Z",
+      "intended_cutoff": "2026-12-09T00:00:00+00:00",
+      "label": "2026-12-09 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": "2026-12-09T02:58:19.942370+00:00",
+      "evidence_ids": [
+        "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+        "SKY-M04-ethereum_total_supply-9b6a4f180956",
+        "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+        "SKY-M01-dai_supply-9b6a4f180956",
+        "SKY-M01-usds_supply-9b6a4f180956",
+        "SKY-M01-combined_issuer_supply-9b6a4f180956",
+        "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+        "SYRUP-M01-publisher_aum-beffd2b83aa8",
+        "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+        "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+        "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+        "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe"
+      ],
+      "id": "acq-2026-12-09",
+      "intended_cutoff": null,
+      "label": "2026-12-09 · actual acquisition",
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    }
+  ],
+  "prices": {
+    "private_source_records": 4,
+    "status": "LOCAL_PRIVATE_ONLY"
+  },
+  "prospective_records": 0,
+  "schema": "se-mvr-baseline-v1",
+  "verified_asset_identities": {
+    "HYPE": {
+      "chain": "HyperCore / HyperEVM 999",
+      "erc20_contract": null,
+      "native_gas": true,
+      "native_id": "0x0d01dc56dcaaca66ad901c959b4011ec",
+      "spot_market": "@107"
+    },
+    "SKY": {
+      "address": "0x56072C95FAA701256059aa122697B133aDEd9279",
+      "block": 26589722,
+      "block_hash": "0xfbc8f6446da1f357326f1bc9c8dcadbe8012dd6ee06a7fd5fb99a45f20394f47",
+      "block_time": "2026-12-09T02:43:35+00:00",
+      "chain": "Ethereum 1"
+    },
+    "SYRUP": {
+      "address": "0x643C4E15d7d62Ad0aBeC4a9BD4b001aA3Ef52d66",
+      "block": 26589722,
+      "block_hash": "0xfbc8f6446da1f357326f1bc9c8dcadbe8012dd6ee06a7fd5fb99a45f20394f47",
+      "block_time": "2026-12-09T02:43:35+00:00",
+      "chain": "Ethereum 1"
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "primary_endpoint": "One-sided improvement: lower mean 80% central interval score for SE1 versus B1 on common eligible prospective rows, next 24-hour log return.",
+  "secondary": [
+    "72h and 168h log returns",
+    "quantile loss",
+    "coverage",
+    "width",
+    "B0 comparison",
+    "missingness and transaction cost sensitivity"
+  ],
+  "families": {
+    "B0": "Lagged returns and realized volatility",
+    "B1": "B0 plus aligned observable BTC, rates and liquidity controls",
+    "SE1": "B1 plus separately gated point-in-time evidence features"
+  },
+  "prospective_freeze": "Candidate protocol v1-local. Thresholds, input rights and endpoint must be reviewed, timestamped and frozen before any training calibration or scoring.",
+  "proposed_minimum": {
+    "prospective_distinct_utc_dates": 180,
+    "common_row_coverage_per_asset": 0.8,
+    "min_calibration_days_before_evaluation": 90,
+    "unseen_confirmatory_blocks": 12
+  },
+  "candidate_acceptance": "On locked dates and same eligible rows, upper bound of 95% date-block bootstrap CI for SE1 minus B1 interval score below zero, empirical 80% interval coverage between 75% and 85%, and direction robust to preregistered missingness sensitivity.",
+  "leakage": "Features require effective and first acquisition timestamps at or before cutoff. No retrofill; purge/embargo at least 168h between fitting and evaluation blocks. Block bootstrap resamples dates jointly across assets. Dec 5, 8, 9 are descriptive only.",
+  "interval": "P0 * exp(q0.1), P0 * exp(q0.9) from frozen eligible training only",
+  "outcomes": {
+    "hours": [
+      24,
+      72,
+      168
+    ],
+    "endpoint_rule": "First prior observable trade within 5 minutes of exact endpoint; otherwise UNKNOWN. Use price from one venue/quote convention, and match BTC on the same windows. Excursions require all preregistered intraperiod observations; endpoints alone do not qualify."
+  },
+  "paper": {
+    "A": "Full structural confirmation",
+    "B": "Bounded partial evidence",
+    "C": "Fixed-time fixed-allocation control",
+    "matching": "Same starting capital, asset set, reference venue, fixed costs/slippage, horizons and portfolio loss budget. Log unmet conditions, assumed risks, scenario upside/downside, stress loss, waiting cost and invalidators before entry. No allocations generated yet.",
+    "returns": "V/P_entry-1; simplified break-even (L+C)/(G+L) with unit checks; no calibrated probability"
+  },
+  "commercial": "Evaluate time saved, evidence use and voluntary demand separately. No collection or tracking switched on.",
+  "model_status": "NOT_CALIBRATED",
+  "prospective_model_scoring": "HOLD",
+  "predictive_advantage": "NOT_ESTABLISHED"
+}

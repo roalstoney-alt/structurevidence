@@ -1,0 +1,18 @@
+# Source feasibility
+
+The first manual capture started 2026-12-09T02:58:06.196358+00:00 and completed 2026-12-09T02:58:19.942370+00:00. It is asynchronous and later than the intended daily cutoff. 24 exact response bodies are retained locally with request scope, HTTP status, media type, server or cache clock when exposed, retrieval time and SHA-256. Responses were decoded without interpreting HTTP 200 as metric availability.
+
+| Source | Result and permitted interpretation |
+| --- | --- |
+| Hyperliquid official docs and info endpoint | Native HYPE and exact HyperCore market identification. Parsed per-market turnover and API-reported supply. HIP-3 deployer list parsed as reference; no stock/index/commodity breakdown certified. Holder page and DefiLlama are secondary leads only. API documentation gives 1200 weighted REST units/IP/min. |
+| Sky official docs, dashboard, and accounting notes | Official contract checked. Dashboard, capital and buyback URLs returned HTML shells rather than verified metric rows. Sky's accounting notes provide a stale Q1 2026 reference, not current liquid capital. |
+| Maple official token, portfolio and financial pages | Exact SYRUP contract identity verified. Read publisher display for AUM, deposits, trailing gross/protocol revenue and token inventory. Effective/publication timing is unknown. These aggregates do not establish actual loan principal or executed repurchases. |
+| Ethereum PublicNode | HTTP 200, chain ID 1, finalized block 26589722 and same-block totalSupply/decimals for DAI, USDS, SKY and SYRUP. Chain state measures issued contract units. It does not classify economic circulation, bridged replicas or liquid reserves. |
+| Historical Ethereum witnesses | Last finalized pre-cutoff block and next-block brackets were verified for all three dates. PublicNode required a token for archive state. dRPC free batches of at most three resolved 12 historical supply calls and independently matched three block hashes. Numeric historical contract state has one accessible archive provider. The historical witness register stores these late reconstructions separately. |
+| Market price and controls | Coinbase Exchange returned venue-specific timestamped USD trades for HYPE, SKY, SYRUP and BTC. No price values enter the website or ZIP while rights remain under review. Nasdaq public hub is a session reference. FRED was unavailable on direct transport and the Treasury route returned an error. No control series is calibrated. |
+
+The request envelope uses HTTPS, no credentials, fixed read-only POST payloads only, hard time/byte limits and at most one transient retry. Unknown quotas and historical availability remain unknown. The free relay's published rejection identified its maximum batch of three, which was honored. No credential or paid route was used.
+
+Source redistribution is unapproved. Exact provider bytes and headers are retained outside the site and owner archive. Quote policy and downstream normalized-excerpt rights remain subject to approval before release. [Coinbase Market Data Terms](https://www.coinbase.com/legal/market_data) · [Hyperliquid API limits](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits) · [Sky accounting](https://insights.skyeco.com/sky-documentation) · [Maple financial transparency](https://maple.finance/transparency/financials)
+
+All three intended snapshots are HISTORICAL_SNAPSHOT_UNVERIFIED. Twelve Ethereum witnesses describe historic ledger state acquired retrospectively. They neither prove availability at each cutoff nor recover the other source dimensions.

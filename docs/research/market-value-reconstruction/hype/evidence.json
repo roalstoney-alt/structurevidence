@@ -1,0 +1,539 @@
+{
+  "asset": "HYPE",
+  "edges": [
+    {
+      "from": "HYPE-GAP",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-R1",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R2",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R3",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R4",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-R5",
+      "to": "HYPE-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "HYPE-SEVERE",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-CONTRACTION",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-STABLE",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-IMPROVEMENT",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-TOTAL_LOSS",
+      "to": "HYPE-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-OUTCOMES",
+      "to": "HYPE-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "HYPE-M01",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M02",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M03",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M04",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M06",
+      "to": "HYPE-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-T01",
+      "to": "HYPE-M04",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-T02",
+      "to": "HYPE-M02",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "to": "HYPE-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "to": "hyper-spot",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "HYPE-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "hyper-perp",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "to": "hyper-spot",
+      "type": "DEPENDS_ON"
+    }
+  ],
+  "metrics": {
+    "HYPE-M01": {
+      "asset": "HYPE",
+      "label": "Trading activity",
+      "measures": {
+        "perp_coin_turnover": "USD/24h",
+        "spot_turnover": "USDC/24h"
+      }
+    },
+    "HYPE-M02": {
+      "asset": "HYPE",
+      "label": "Protocol economics",
+      "measures": {}
+    },
+    "HYPE-M03": {
+      "asset": "HYPE",
+      "label": "Token value capture",
+      "measures": {}
+    },
+    "HYPE-M04": {
+      "asset": "HYPE",
+      "label": "Holder structure",
+      "measures": {}
+    },
+    "HYPE-M05": {
+      "asset": "HYPE",
+      "label": "Supply risk",
+      "measures": {
+        "reported_circulating_supply": "HYPE",
+        "reported_total_supply": "HYPE"
+      }
+    },
+    "HYPE-M06": {
+      "asset": "HYPE",
+      "label": "Cross-asset business",
+      "measures": {}
+    }
+  },
+  "nodes": [
+    {
+      "asset": "HYPE",
+      "description": "Trading growth can create token value only where retained flows reach holders.",
+      "id": "HYPE-CLAIM",
+      "label": "Growth and token value capture",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "HYPE",
+      "description": "Trading volume includes activity whose fees or economics may accrue elsewhere.",
+      "id": "HYPE-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01",
+      "label": "Trading activity",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M02",
+      "label": "Protocol economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M03",
+      "label": "Token value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M04",
+      "label": "Holder structure",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05",
+      "label": "Supply risk",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M06",
+      "label": "Cross-asset business",
+      "type": "METRIC"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "HYPE",
+      "id": "hyper-spot",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-spot_turnover-1d9eba0bb682",
+      "label": "spot turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "HyperCore HYPE/USDC dayNtlVlm, rolling day, per market",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Single pair. Venue aggregate and fees are separate. Effective time was not supplied.",
+        "measure": "spot_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "31014569.1865999773",
+        "original_value": "31014569.1865999773",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-USDC",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USDC/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+      "label": "reported circulating supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported circulatingSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_circulating_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "300671707.5972489715",
+        "original_value": "300671707.5972489715",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+      "label": "reported total supply",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "API-reported totalSupply",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.096913+00:00",
+        "id": "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Attributable read without cap, bridge, unlock or burn reconciliation.",
+        "measure": "reported_total_supply",
+        "metric_id": "HYPE-M05",
+        "normalized_value": "998583643.0621999502",
+        "original_value": "998583643.0621999502",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-HYPERCORE",
+        "sha256": "1d9eba0bb682a0880458745823a7e0b29d431de9edaea1725ead2f2dd2c7ae04",
+        "source_id": "hyper-spot",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "HYPE",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "HYPE",
+      "id": "hyper-perp",
+      "label": "Hyperliquid",
+      "type": "SOURCE",
+      "url": "https://api.hyperliquid.xyz/info"
+    },
+    {
+      "asset": "HYPE",
+      "id": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+      "label": "perp coin turnover",
+      "record": {
+        "asset": "HYPE",
+        "claim_id": "HYPE-CLAIM",
+        "definition": "Venue HYPE perpetual dayNtlVlm",
+        "dependencies": [
+          "hyper-spot"
+        ],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:08.004834+00:00",
+        "id": "HYPE-M01-perp_coin_turnover-1d178bb9c965",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Single HYPE perpetual contract, not total Hyperliquid turnover.",
+        "measure": "perp_coin_turnover",
+        "metric_id": "HYPE-M01",
+        "normalized_value": "284981945.059880197",
+        "original_value": "284981945.059880197",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "HYPE-PERP",
+        "sha256": "1d178bb9c96538cc699ec92f685feeda2d449270cd94a8c97c45ba91209fec7b",
+        "source_id": "hyper-perp",
+        "status": "ATTRIBUTED_PROVIDER",
+        "supersedes": null,
+        "unit": "USD/24h",
+        "url": "https://api.hyperliquid.xyz/info"
+      },
+      "type": "EVIDENCE"
+    }
+  ],
+  "schema": "se-mvr-graph-v1",
+  "snapshots": [
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-05-00Z",
+      "intended_cutoff": "2026-12-05T00:00:00+00:00",
+      "label": "2026-12-05 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-08-00Z",
+      "intended_cutoff": "2026-12-08T00:00:00+00:00",
+      "label": "2026-12-08 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-09-00Z",
+      "intended_cutoff": "2026-12-09T00:00:00+00:00",
+      "label": "2026-12-09 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": "2026-12-09T02:58:19.942370+00:00",
+      "evidence_ids": [
+        "HYPE-M01-spot_turnover-1d9eba0bb682",
+        "HYPE-M05-reported_circulating_supply-1d9eba0bb682",
+        "HYPE-M05-reported_total_supply-1d9eba0bb682",
+        "HYPE-M01-perp_coin_turnover-1d178bb9c965"
+      ],
+      "id": "acq-2026-12-09",
+      "intended_cutoff": null,
+      "label": "2026-12-09 · actual acquisition",
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    }
+  ],
+  "thresholds": [
+    {
+      "eligibility": "Identical inclusion/exclusion rules and methodology, exact seven-day pair.",
+      "id": "HYPE-T01",
+      "measure": "holder_count",
+      "metric_id": "HYPE-M04",
+      "operator": "change_up",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R5",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "0.01"
+    },
+    {
+      "eligibility": "Completed adjacent seven-day windows, same retained revenue definition.",
+      "id": "HYPE-T02",
+      "measure": "protocol_revenue_7d",
+      "metric_id": "HYPE-M02",
+      "operator": "change_up",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R2",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "0.20"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "HYPE-T01",
+    "metric_id": "HYPE-M04",
+    "measure": "holder_count",
+    "operator": "change_up",
+    "threshold": "0.01",
+    "eligibility": "Identical inclusion/exclusion rules and methodology, exact seven-day pair.",
+    "risk": "R5",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  },
+  {
+    "id": "HYPE-T02",
+    "metric_id": "HYPE-M02",
+    "measure": "protocol_revenue_7d",
+    "operator": "change_up",
+    "threshold": "0.20",
+    "eligibility": "Completed adjacent seven-day windows, same retained revenue definition.",
+    "risk": "R2",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  },
+  {
+    "id": "SKY-T01",
+    "metric_id": "SKY-M03",
+    "measure": "executed_buyback",
+    "operator": "consecutive",
+    "threshold": "2500000",
+    "eligibility": "Three consecutive UTC days, executed SKY purchases with positive reconciled USD/USDS spend; burns excluded.",
+    "risk": "R1",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  },
+  {
+    "id": "SKY-T02",
+    "metric_id": "SKY-M05",
+    "measure": "capital_buffer",
+    "operator": "change_up",
+    "threshold": "0.05",
+    "eligibility": "Same buffer scope, valuation and currency at exact seven-day endpoints.",
+    "risk": "R1",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  },
+  {
+    "id": "SYRUP-T01",
+    "metric_id": "SYRUP-M05",
+    "measure": "loan_collateral_ratio",
+    "operator": "cross_up",
+    "threshold": "1.50",
+    "eligibility": "Identical material loan, mark basis and documented contractual terms. Candidate ratio is not a solvency threshold.",
+    "risk": "R1",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  },
+  {
+    "id": "SYRUP-T02",
+    "metric_id": "SYRUP-M06",
+    "measure": "immediate_liquidity_ratio",
+    "operator": "cross_up",
+    "threshold": "0.15",
+    "eligibility": "Same immediate cash/executable liquidity definition and denominator, expected repayments excluded.",
+    "risk": "R1",
+    "status": "PROVISIONAL_NOT_FROZEN",
+    "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING"
+  }
+]

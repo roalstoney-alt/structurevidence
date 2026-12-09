@@ -1,0 +1,650 @@
+{
+  "asset": "SKY",
+  "edges": [
+    {
+      "from": "SKY-GAP",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-R1",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R2",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R3",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R4",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-R5",
+      "to": "SKY-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SKY-SEVERE",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-CONTRACTION",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-STABLE",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-IMPROVEMENT",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-TOTAL_LOSS",
+      "to": "SKY-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-OUTCOMES",
+      "to": "SKY-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "SKY-M01",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M02",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M03",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M04",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M05",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M06",
+      "to": "SKY-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-T01",
+      "to": "SKY-M03",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-T02",
+      "to": "SKY-M05",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "SKY-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "sky-doc",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-dai_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-usds_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "SKY-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "to": "sky-routes",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "to": "SKY-M05",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "to": "sky-accounts",
+      "type": "DERIVED_FROM"
+    }
+  ],
+  "metrics": {
+    "SKY-M01": {
+      "asset": "SKY",
+      "label": "DAI and USDS supply",
+      "measures": {
+        "combined_issuer_supply": "stablecoin-units",
+        "dai_supply": "DAI",
+        "usds_supply": "USDS"
+      }
+    },
+    "SKY-M02": {
+      "asset": "SKY",
+      "label": "Operating economics",
+      "measures": {}
+    },
+    "SKY-M03": {
+      "asset": "SKY",
+      "label": "Executed value capture",
+      "measures": {}
+    },
+    "SKY-M04": {
+      "asset": "SKY",
+      "label": "Supply structure",
+      "measures": {
+        "ethereum_total_supply": "SKY"
+      }
+    },
+    "SKY-M05": {
+      "asset": "SKY",
+      "label": "Capital resilience",
+      "measures": {
+        "historical_protocol_held_sky": "USD"
+      }
+    },
+    "SKY-M06": {
+      "asset": "SKY",
+      "label": "Redemption and liquidity risk",
+      "measures": {}
+    }
+  },
+  "nodes": [
+    {
+      "asset": "SKY",
+      "description": "Recurring operating surplus may fund value capture while preserving capital resilience.",
+      "id": "SKY-CLAIM",
+      "label": "Cash flow and capital resilience",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "SKY",
+      "description": "An authorization, a treasury balance and executed buybacks describe different facts.",
+      "id": "SKY-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01",
+      "label": "DAI and USDS supply",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M02",
+      "label": "Operating economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M03",
+      "label": "Executed value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M04",
+      "label": "Supply structure",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M05",
+      "label": "Capital resilience",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M06",
+      "label": "Redemption and liquidity risk",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-doc",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/key-info/"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+      "label": "ethereum total supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; metric basis ERC20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-doc"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M04-ethereum_total_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Ethereum issued contract total. Circulation, custody and bridges are separate.",
+        "measure": "ethereum_total_supply",
+        "metric_id": "SKY-M04",
+        "normalized_value": "23444661704.605966560979671451",
+        "original_value": "0x00000000000000000000000000000000000000004bc0f839aa83e2f0a715599b",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SKY-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "SKY",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-routes",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://developers.skyeco.com/quick-start/protocol-token-routes/"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-dai_supply-9b6a4f180956",
+      "label": "dai supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-dai_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Base ERC20 supply at the same block. No savings token balances or bridged replicas are added.",
+        "measure": "dai_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "4202568443.860856049911712149",
+        "original_value": "0x00000000000000000000000000000000000000000d94487bd7b7cc6178c7c995",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "DAI-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "DAI",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-usds_supply-9b6a4f180956",
+      "label": "usds supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-usds_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Base ERC20 supply at the same block. No savings token balances or bridged replicas are added.",
+        "measure": "usds_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "4188819684.158312114333028251",
+        "original_value": "0x00000000000000000000000000000000000000000d88e91215f20787cf860f9b",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "USDS-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "USDS",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+      "label": "combined issuer supply",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; DAI plus USDS token units",
+        "dependencies": [
+          "eth-block",
+          "sky-routes"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SKY-M01-combined_issuer_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Gross Ethereum issued token units, unadjusted for reserve/escrow offsets, not economic circulating supply or USD mark.",
+        "measure": "combined_issuer_supply",
+        "metric_id": "SKY-M01",
+        "normalized_value": "8391388128.019168164244740400",
+        "original_value": "8391388128.019168164244740400",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "DAI-USDS-ISSUER-SUM",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "stablecoin-units",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SKY",
+      "id": "sky-accounts",
+      "label": "Sky",
+      "type": "SOURCE",
+      "url": "https://insights.skyeco.com/sky-documentation"
+    },
+    {
+      "asset": "SKY",
+      "id": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+      "label": "historical protocol held sky",
+      "record": {
+        "asset": "SKY",
+        "claim_id": "SKY-CLAIM",
+        "definition": "Publisher Q1 2026 USD valuation of protocol-held SKY",
+        "dependencies": [],
+        "effective_at": "2026-03-31T23:59:59+00:00",
+        "first_acquired_at": "2026-12-09T02:58:09.272612+00:00",
+        "id": "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Historical publisher reference with period end only. It is neither liquid cash nor a comparable current buffer.",
+        "measure": "historical_protocol_held_sky",
+        "metric_id": "SKY-M05",
+        "normalized_value": "146000000",
+        "original_value": "$146M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SKY-PROTOCOL-HELD-Q1",
+        "sha256": "3a15ba2e2bbe2da9fc5df7252a3e75b1fdaf56587f3303497d8aace97cad4993",
+        "source_id": "sky-accounts",
+        "status": "STALE_HISTORICAL_REFERENCE",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://insights.skyeco.com/sky-documentation"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-supplies",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-block",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    }
+  ],
+  "schema": "se-mvr-graph-v1",
+  "snapshots": [
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-05-00Z",
+      "intended_cutoff": "2026-12-05T00:00:00+00:00",
+      "label": "2026-12-05 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-08-00Z",
+      "intended_cutoff": "2026-12-08T00:00:00+00:00",
+      "label": "2026-12-08 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-09-00Z",
+      "intended_cutoff": "2026-12-09T00:00:00+00:00",
+      "label": "2026-12-09 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": "2026-12-09T02:58:19.942370+00:00",
+      "evidence_ids": [
+        "SKY-M04-ethereum_total_supply-9b6a4f180956",
+        "SKY-M01-dai_supply-9b6a4f180956",
+        "SKY-M01-usds_supply-9b6a4f180956",
+        "SKY-M01-combined_issuer_supply-9b6a4f180956",
+        "SKY-M05-historical_protocol_held_sky-3a15ba2e2bbe"
+      ],
+      "id": "acq-2026-12-09",
+      "intended_cutoff": null,
+      "label": "2026-12-09 · actual acquisition",
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    }
+  ],
+  "thresholds": [
+    {
+      "eligibility": "Three consecutive UTC days, executed SKY purchases with positive reconciled USD/USDS spend; burns excluded.",
+      "id": "SKY-T01",
+      "measure": "executed_buyback",
+      "metric_id": "SKY-M03",
+      "operator": "consecutive",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R1",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "2500000"
+    },
+    {
+      "eligibility": "Same buffer scope, valuation and currency at exact seven-day endpoints.",
+      "id": "SKY-T02",
+      "measure": "capital_buffer",
+      "metric_id": "SKY-M05",
+      "operator": "change_up",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R1",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "0.05"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "id": "SE-MVR-001",
+  "version": "1.0-local",
+  "universe": [
+    "HYPE",
+    "SKY",
+    "SYRUP"
+  ],
+  "controls": [
+    "BTC",
+    "Nasdaq-100",
+    "ETF flows",
+    "global liquidity"
+  ],
+  "cutoff_utc": "00:00",
+  "cutoff_wib": "07:00",
+  "production_deployment": "HOLD",
+  "continuous_collection_activation": "HOLD",
+  "prospective_model_scoring": "HOLD",
+  "predictive_advantage": "NOT_ESTABLISHED",
+  "live_trading": "DISABLED",
+  "subscription_billing": "DISABLED",
+  "commercial_homepage_modified": false,
+  "new_automation_created": false,
+  "research_scope_expansion": "DISABLED"
+}

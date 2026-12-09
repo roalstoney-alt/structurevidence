@@ -1,0 +1,656 @@
+{
+  "asset": "SYRUP",
+  "edges": [
+    {
+      "from": "SYRUP-GAP",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-R1",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R2",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R3",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R4",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-R5",
+      "to": "SYRUP-CLAIM",
+      "type": "EXPOSES_RISK"
+    },
+    {
+      "from": "SYRUP-SEVERE",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-CONTRACTION",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-STABLE",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-IMPROVEMENT",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-TOTAL_LOSS",
+      "to": "SYRUP-CLAIM",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-OUTCOMES",
+      "to": "SYRUP-CLAIM",
+      "type": "OUTCOME_OF"
+    },
+    {
+      "from": "SYRUP-M01",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M03",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M04",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M05",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M06",
+      "to": "SYRUP-CLAIM",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-T01",
+      "to": "SYRUP-M05",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-T02",
+      "to": "SYRUP-M06",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "SYRUP-M04",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-supplies",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "eth-block",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "to": "maple-doc",
+      "type": "DEPENDS_ON"
+    },
+    {
+      "from": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "to": "SYRUP-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "to": "maple-portfolio",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "to": "SYRUP-M01",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "to": "maple-portfolio",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "to": "SYRUP-M02",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "to": "SYRUP-M02",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    },
+    {
+      "from": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "to": "SYRUP-M03",
+      "type": "QUALIFIES"
+    },
+    {
+      "from": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "to": "maple-financial",
+      "type": "DERIVED_FROM"
+    }
+  ],
+  "metrics": {
+    "SYRUP-M01": {
+      "asset": "SYRUP",
+      "label": "Credit business scale",
+      "measures": {
+        "publisher_aum": "USD",
+        "publisher_deposits": "USD"
+      }
+    },
+    "SYRUP-M02": {
+      "asset": "SYRUP",
+      "label": "Operating economics",
+      "measures": {
+        "gross_revenue_12m": "USD",
+        "protocol_revenue_12m": "USD"
+      }
+    },
+    "SYRUP-M03": {
+      "asset": "SYRUP",
+      "label": "Executed value capture",
+      "measures": {
+        "publisher_treasury_balance": "SYRUP"
+      }
+    },
+    "SYRUP-M04": {
+      "asset": "SYRUP",
+      "label": "Holder and supply",
+      "measures": {
+        "ethereum_total_supply": "SYRUP"
+      }
+    },
+    "SYRUP-M05": {
+      "asset": "SYRUP",
+      "label": "Credit quality",
+      "measures": {}
+    },
+    "SYRUP-M06": {
+      "asset": "SYRUP",
+      "label": "Immediate liquidity",
+      "measures": {}
+    }
+  },
+  "nodes": [
+    {
+      "asset": "SYRUP",
+      "description": "Credit performance and executed token value capture may explain valuation under bounded risk.",
+      "id": "SYRUP-CLAIM",
+      "label": "Credit risk and value reconstruction",
+      "type": "CLAIM"
+    },
+    {
+      "asset": "SYRUP",
+      "description": "Aggregate balances and allocations do not verify matched loan terms, recoverability or execution.",
+      "id": "SYRUP-GAP",
+      "label": "Independent qualification gap",
+      "type": "GAP"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R1",
+      "label": "Permanent loss, insolvency, credit, collateral or liquidity failure",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R2",
+      "label": "Operating economics deterioration",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R3",
+      "label": "Dilution and supply changes",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R4",
+      "label": "Timing and incomplete repricing",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-R5",
+      "label": "Measurement, comparability and model uncertainty",
+      "status": "OPEN",
+      "type": "RISK"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-SEVERE",
+      "label": "Deterioration of capture and liquidity; materially higher losses.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-CONTRACTION",
+      "label": "Sustained volume, surplus or credit contraction.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-STABLE",
+      "label": "Operating drivers stable with current constraints.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-IMPROVEMENT",
+      "label": "Improvement with retained economics and evidenced capture.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-TOTAL_LOSS",
+      "label": "Permanent loss stress assumption, asset value zero.",
+      "status": "PROBABILITY_NOT_ESTIMATED",
+      "type": "VALUATION_SCENARIO"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-OUTCOMES",
+      "label": "No registered prospective outcomes",
+      "status": "NOT_STARTED",
+      "type": "OUTCOME"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01",
+      "label": "Credit business scale",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02",
+      "label": "Operating economics",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M03",
+      "label": "Executed value capture",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M04",
+      "label": "Holder and supply",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M05",
+      "label": "Credit quality",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M06",
+      "label": "Immediate liquidity",
+      "type": "METRIC"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-T01",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-T02",
+      "label": "Candidate threshold",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "type": "STRUCTURAL_EVENT"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-doc",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://docs.maple.finance/maple-for-token-holders/mpl-token/faqs"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+      "label": "ethereum total supply",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Ethereum ERC-20 totalSupply; metric basis ERC20 totalSupply",
+        "dependencies": [
+          "eth-block",
+          "maple-doc"
+        ],
+        "effective_at": "2026-12-09T02:43:35+00:00",
+        "first_acquired_at": "2026-12-09T02:58:19.940121+00:00",
+        "id": "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Finalized Ethereum block 26589722. Ethereum issued contract total. Circulation, custody and bridges are separate.",
+        "measure": "ethereum_total_supply",
+        "metric_id": "SYRUP-M04",
+        "normalized_value": "1267875000.000000001042240000",
+        "original_value": "0x00000000000000000000000000000000000000000418c2f978d52f63fdff5200",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "SYRUP-ETH",
+        "sha256": "9b6a4f180956d0293fc127ae3d29a4bc1040152019d50ba81d6118f43e3445c9",
+        "source_id": "eth-supplies",
+        "status": "VERIFIED_CHAIN_READ",
+        "supersedes": null,
+        "unit": "SYRUP",
+        "url": "https://ethereum-rpc.publicnode.com"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-portfolio",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://maple.finance/transparency"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+      "label": "publisher aum",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher total AUM",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.837907+00:00",
+        "id": "SYRUP-M01-publisher_aum-beffd2b83aa8",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_aum",
+        "metric_id": "SYRUP-M01",
+        "normalized_value": "2690000000.00",
+        "original_value": "$2.69B",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_AUM",
+        "sha256": "beffd2b83aa89cf94131586ce4dae1aefbf6e7a58928e7652ad34c0511c47990",
+        "source_id": "maple-portfolio",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+      "label": "publisher deposits",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher total deposits",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.837907+00:00",
+        "id": "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_deposits",
+        "metric_id": "SYRUP-M01",
+        "normalized_value": "1320000000.00",
+        "original_value": "$1.32B",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_DEPOSITS",
+        "sha256": "beffd2b83aa89cf94131586ce4dae1aefbf6e7a58928e7652ad34c0511c47990",
+        "source_id": "maple-portfolio",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "maple-financial",
+      "label": "Maple",
+      "type": "SOURCE",
+      "url": "https://maple.finance/transparency/financials"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+      "label": "gross revenue 12m",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher gross revenue, trailing 12 months",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "gross_revenue_12m",
+        "metric_id": "SYRUP-M02",
+        "normalized_value": "118880000.00",
+        "original_value": "$118.88M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "GROSS_REVENUE_12M",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+      "label": "protocol revenue 12m",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher protocol revenue, trailing 12 months",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "protocol_revenue_12m",
+        "metric_id": "SYRUP-M02",
+        "normalized_value": "20590000.00",
+        "original_value": "$20.59M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PROTOCOL_REVENUE_12M",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "USD",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SYRUP",
+      "id": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+      "label": "publisher treasury balance",
+      "record": {
+        "asset": "SYRUP",
+        "claim_id": "SYRUP-CLAIM",
+        "definition": "Publisher DAO + SSF SYRUP balance",
+        "dependencies": [],
+        "effective_at": "UNKNOWN",
+        "first_acquired_at": "2026-12-09T02:58:09.607298+00:00",
+        "id": "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe",
+        "kind": "DESCRIPTIVE_ACQUISITION",
+        "last_verified_at": "2026-12-09T02:58:19.942370+00:00",
+        "limitations": "Publisher display captured. Effective and publication times are unknown; may be rounded or revised.",
+        "measure": "publisher_treasury_balance",
+        "metric_id": "SYRUP-M03",
+        "normalized_value": "123530000.00",
+        "original_value": "123.53M",
+        "previous_comparable": null,
+        "published_at": "UNKNOWN",
+        "revision_history": [],
+        "scope_id": "PUBLISHER_TREASURY_BALANCE",
+        "sha256": "c98efd16dcbe5d3620034b75e5d555295aeff5e5cb4a5f7401f88038966ac672",
+        "source_id": "maple-financial",
+        "status": "ATTRIBUTED_PUBLISHER",
+        "supersedes": null,
+        "unit": "SYRUP",
+        "url": "https://maple.finance/transparency/financials"
+      },
+      "type": "EVIDENCE"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-supplies",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    },
+    {
+      "asset": "SHARED",
+      "id": "eth-block",
+      "label": "Ethereum via PublicNode",
+      "type": "SOURCE",
+      "url": "https://ethereum-rpc.publicnode.com"
+    }
+  ],
+  "schema": "se-mvr-graph-v1",
+  "snapshots": [
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-05-00Z",
+      "intended_cutoff": "2026-12-05T00:00:00+00:00",
+      "label": "2026-12-05 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-08-00Z",
+      "intended_cutoff": "2026-12-08T00:00:00+00:00",
+      "label": "2026-12-08 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": null,
+      "evidence_ids": [],
+      "id": "2026-12-09-00Z",
+      "intended_cutoff": "2026-12-09T00:00:00+00:00",
+      "label": "2026-12-09 · 00:00 UTC",
+      "status": "HISTORICAL_SNAPSHOT_UNVERIFIED"
+    },
+    {
+      "captured_at": "2026-12-09T02:58:19.942370+00:00",
+      "evidence_ids": [
+        "SYRUP-M04-ethereum_total_supply-9b6a4f180956",
+        "SYRUP-M01-publisher_aum-beffd2b83aa8",
+        "SYRUP-M01-publisher_deposits-beffd2b83aa8",
+        "SYRUP-M02-gross_revenue_12m-c98efd16dcbe",
+        "SYRUP-M02-protocol_revenue_12m-c98efd16dcbe",
+        "SYRUP-M03-publisher_treasury_balance-c98efd16dcbe"
+      ],
+      "id": "acq-2026-12-09",
+      "intended_cutoff": null,
+      "label": "2026-12-09 · actual acquisition",
+      "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    }
+  ],
+  "thresholds": [
+    {
+      "eligibility": "Identical material loan, mark basis and documented contractual terms. Candidate ratio is not a solvency threshold.",
+      "id": "SYRUP-T01",
+      "measure": "loan_collateral_ratio",
+      "metric_id": "SYRUP-M05",
+      "operator": "cross_up",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R1",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "1.50"
+    },
+    {
+      "eligibility": "Same immediate cash/executable liquidity definition and denominator, expected repayments excluded.",
+      "id": "SYRUP-T02",
+      "measure": "immediate_liquidity_ratio",
+      "metric_id": "SYRUP-M06",
+      "operator": "cross_up",
+      "owner_review": "REQUIRED_BEFORE_PROSPECTIVE_SCORING",
+      "risk": "R1",
+      "status": "PROVISIONAL_NOT_FROZEN",
+      "threshold": "0.15"
+    }
+  ]
+}

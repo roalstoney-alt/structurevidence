@@ -1,0 +1,236 @@
+{
+  "hyper-doc": {
+    "asset": "HYPE",
+    "publisher": "Hyperliquid",
+    "purpose": "Identity and native chain",
+    "url": "https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/hyperevm",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "hyper-spot": {
+    "asset": "HYPE",
+    "publisher": "Hyperliquid",
+    "purpose": "Native asset registry and spot context",
+    "url": "https://api.hyperliquid.xyz/info",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Hyperliquid: 1,200 aggregate weight/IP/min"
+  },
+  "hyper-perp": {
+    "asset": "HYPE",
+    "publisher": "Hyperliquid",
+    "purpose": "Native perpetual market contexts",
+    "url": "https://api.hyperliquid.xyz/info",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Hyperliquid: 1,200 aggregate weight/IP/min"
+  },
+  "hyper-hip3": {
+    "asset": "HYPE",
+    "publisher": "Hyperliquid",
+    "purpose": "HIP-3 venue list",
+    "url": "https://api.hyperliquid.xyz/info",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Hyperliquid: 1,200 aggregate weight/IP/min"
+  },
+  "hyper-token": {
+    "asset": "HYPE",
+    "publisher": "Hyperliquid",
+    "purpose": "Native token attributes and API-reported supply",
+    "url": "https://api.hyperliquid.xyz/info",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Hyperliquid: 1,200 aggregate weight/IP/min"
+  },
+  "hyper-holders": {
+    "asset": "HYPE",
+    "publisher": "Hypurrscan",
+    "purpose": "Secondary holder methodology; landing page alone does not verify counts",
+    "url": "https://hypurrscan.io/",
+    "source_role": "SECONDARY",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "hyper-secondary": {
+    "asset": "HYPE",
+    "publisher": "DefiLlama",
+    "purpose": "Secondary coverage; fees and revenue definitions not interchangeable",
+    "url": "https://api.llama.fi/summary/fees/hyperliquid",
+    "source_role": "SECONDARY",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-doc": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Official SKY identity",
+    "url": "https://developers.skyeco.com/guides/sky/token-governance-upgrade/key-info/",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-routes": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Canonical issuance and DAI/USDS conversion",
+    "url": "https://developers.skyeco.com/quick-start/protocol-token-routes/",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-financial": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Financial dashboard; requires qualified reporting period",
+    "url": "https://financial.skyeco.com/",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-accounts": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Accounting, settlements and token economics",
+    "url": "https://insights.skyeco.com/sky-documentation",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-capital": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Capital buffer accounting and dashboard coverage",
+    "url": "https://financial.skyeco.com/risk/capital",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "sky-buyback": {
+    "asset": "SKY",
+    "publisher": "Sky",
+    "purpose": "Buyback flow and completed-execution research lead",
+    "url": "https://financial.skyeco.com/sky/buybacks",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "maple-doc": {
+    "asset": "SYRUP",
+    "publisher": "Maple",
+    "purpose": "Official Ethereum token identity",
+    "url": "https://docs.maple.finance/maple-for-token-holders/mpl-token/faqs",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "maple-financial": {
+    "asset": "SYRUP",
+    "publisher": "Maple",
+    "purpose": "Publisher financial and treasury observations",
+    "url": "https://maple.finance/transparency/financials",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "maple-portfolio": {
+    "asset": "SYRUP",
+    "publisher": "Maple",
+    "purpose": "Publisher portfolio and deposit observations",
+    "url": "https://maple.finance/transparency",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "maple-token": {
+    "asset": "SYRUP",
+    "publisher": "Maple",
+    "purpose": "Governance and buyback allocation policy",
+    "url": "https://maple.finance/syrup",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "eth-block": {
+    "asset": "SHARED",
+    "publisher": "Ethereum via PublicNode",
+    "purpose": "Chain ID and finalized block identity",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "source_role": "PUBLIC_CHAIN_RELAY",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "eth-supplies": {
+    "asset": "SHARED",
+    "publisher": "Ethereum via PublicNode",
+    "purpose": "Read-only supply calls at the same finalized block",
+    "url": "https://ethereum-rpc.publicnode.com",
+    "source_role": "PUBLIC_CHAIN_RELAY",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "fed": {
+    "asset": "CONTROL",
+    "publisher": "Federal Reserve Bank of St. Louis",
+    "purpose": "Control feasibility: federal funds rate",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DFF",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "treasury": {
+    "asset": "CONTROL",
+    "publisher": "U.S. Treasury",
+    "purpose": "Control feasibility: daily Treasury rates",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "nasdaq": {
+    "asset": "CONTROL",
+    "publisher": "Nasdaq",
+    "purpose": "Exchange session semantics only",
+    "url": "https://www.nasdaq.com/23-5-trading",
+    "source_role": "PRIMARY_PUBLISHER",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "price-hype": {
+    "asset": "HYPE",
+    "publisher": "Coinbase Exchange",
+    "purpose": "Last observed USD spot trade; local research only pending data terms clearance",
+    "url": "https://api.exchange.coinbase.com/products/HYPE-USD/ticker",
+    "source_role": "VENUE_REPORTED",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "price-sky": {
+    "asset": "SKY",
+    "publisher": "Coinbase Exchange",
+    "purpose": "Last observed USD spot trade; local research only pending data terms clearance",
+    "url": "https://api.exchange.coinbase.com/products/SKY-USD/ticker",
+    "source_role": "VENUE_REPORTED",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "price-syrup": {
+    "asset": "SYRUP",
+    "publisher": "Coinbase Exchange",
+    "purpose": "Last observed USD spot trade; local research only pending data terms clearance",
+    "url": "https://api.exchange.coinbase.com/products/SYRUP-USD/ticker",
+    "source_role": "VENUE_REPORTED",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  },
+  "price-btc": {
+    "asset": "CONTROL",
+    "publisher": "Coinbase Exchange",
+    "purpose": "Last observed USD spot trade; local research only pending data terms clearance",
+    "url": "https://api.exchange.coinbase.com/products/BTC-USD/ticker",
+    "source_role": "VENUE_REPORTED",
+    "licensing": "LOCAL_RESEARCH_ONLY; no raw redistribution assumed",
+    "rate_limit": "Provider quota unknown; at most one transport retry; no access bypass"
+  }
+}

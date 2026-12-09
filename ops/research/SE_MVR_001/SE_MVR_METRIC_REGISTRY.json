@@ -1,0 +1,116 @@
+{
+  "HYPE-M01": {
+    "asset": "HYPE",
+    "label": "Trading activity",
+    "measures": {
+      "spot_turnover": "USDC/24h",
+      "perp_coin_turnover": "USD/24h"
+    }
+  },
+  "HYPE-M02": {
+    "asset": "HYPE",
+    "label": "Protocol economics",
+    "measures": {}
+  },
+  "HYPE-M03": {
+    "asset": "HYPE",
+    "label": "Token value capture",
+    "measures": {}
+  },
+  "HYPE-M04": {
+    "asset": "HYPE",
+    "label": "Holder structure",
+    "measures": {}
+  },
+  "HYPE-M05": {
+    "asset": "HYPE",
+    "label": "Supply risk",
+    "measures": {
+      "reported_circulating_supply": "HYPE",
+      "reported_total_supply": "HYPE"
+    }
+  },
+  "HYPE-M06": {
+    "asset": "HYPE",
+    "label": "Cross-asset business",
+    "measures": {}
+  },
+  "SKY-M01": {
+    "asset": "SKY",
+    "label": "DAI and USDS supply",
+    "measures": {
+      "dai_supply": "DAI",
+      "usds_supply": "USDS",
+      "combined_issuer_supply": "stablecoin-units"
+    }
+  },
+  "SKY-M02": {
+    "asset": "SKY",
+    "label": "Operating economics",
+    "measures": {}
+  },
+  "SKY-M03": {
+    "asset": "SKY",
+    "label": "Executed value capture",
+    "measures": {}
+  },
+  "SKY-M04": {
+    "asset": "SKY",
+    "label": "Supply structure",
+    "measures": {
+      "ethereum_total_supply": "SKY"
+    }
+  },
+  "SKY-M05": {
+    "asset": "SKY",
+    "label": "Capital resilience",
+    "measures": {
+      "historical_protocol_held_sky": "USD"
+    }
+  },
+  "SKY-M06": {
+    "asset": "SKY",
+    "label": "Redemption and liquidity risk",
+    "measures": {}
+  },
+  "SYRUP-M01": {
+    "asset": "SYRUP",
+    "label": "Credit business scale",
+    "measures": {
+      "publisher_aum": "USD",
+      "publisher_deposits": "USD"
+    }
+  },
+  "SYRUP-M02": {
+    "asset": "SYRUP",
+    "label": "Operating economics",
+    "measures": {
+      "gross_revenue_12m": "USD",
+      "protocol_revenue_12m": "USD"
+    }
+  },
+  "SYRUP-M03": {
+    "asset": "SYRUP",
+    "label": "Executed value capture",
+    "measures": {
+      "publisher_treasury_balance": "SYRUP"
+    }
+  },
+  "SYRUP-M04": {
+    "asset": "SYRUP",
+    "label": "Holder and supply",
+    "measures": {
+      "ethereum_total_supply": "SYRUP"
+    }
+  },
+  "SYRUP-M05": {
+    "asset": "SYRUP",
+    "label": "Credit quality",
+    "measures": {}
+  },
+  "SYRUP-M06": {
+    "asset": "SYRUP",
+    "label": "Immediate liquidity",
+    "measures": {}
+  }
+}

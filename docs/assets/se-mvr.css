@@ -1,0 +1,76 @@
+:root {
+  --mvr-ink:#17292d;
+  --mvr-muted:#4c6168;
+  --mvr-line:#cbd9da;
+  --mvr-bg:#f2f6f5;
+  --mvr-teal:#205860;
+  --mvr-flag:#805226;
+}
+.mvr-wrap {max-width:1160px;margin:auto;padding:20px 28px 64px;color:var(--mvr-ink)}
+.mvr-wrap * {box-sizing:border-box}
+.mvr-site-nav,.mvr-links,.mvr-status,.mvr-transport {display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.mvr-site-nav {max-width:1160px;margin:auto;padding:16px 28px;gap:24px}
+.mvr-site-nav a:first-child {font-weight:800}
+.mvr-links a,.mvr-controls button,.mvr-controls select {
+  border:1px solid var(--mvr-line);border-radius:8px;padding:7px 11px;background:#fff;color:var(--mvr-ink)
+}
+.mvr-links a {font-size:.875rem;text-decoration:none;font-weight:650}
+.mvr-hero {padding:33px 0 20px}
+body.product-site .mvr-hero h1 {margin:8px 0 12px;font-size:clamp(2.3rem,5vw,4.15rem);line-height:1.04;letter-spacing:-.035em}
+.mvr-lead {max-width:42rem;font-size:clamp(1.06rem,2vw,1.37rem);line-height:1.45}
+.mvr-status,.mvr-hero .mvr-links {margin-top:15px}
+.mvr-badge {display:inline-block;padding:3px 8px;border-radius:5px;background:#e6efef;color:#24565d;font-size:.76rem;font-weight:700}
+.mvr-cards,.mvr-chain,.mvr-metrics {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.mvr-asset-card,.mvr-chain article,.mvr-inspector,.mvr-graph,.mvr-source,.mvr-blocks li {
+  border:1px solid var(--mvr-line);border-radius:12px;background:#fff;padding:15px
+}
+.mvr-asset-card h2,.mvr-chain h3 {margin:.22em 0 .55em}
+body.product-site .mvr-asset-card h2 {font-size:clamp(1.1rem,1.8vw,1.42rem);line-height:1.22}
+.mvr-section {border-top:1px solid var(--mvr-line);padding:20px 0;margin:12px 0}
+.mvr-section h2 {margin:.2em 0 .45em;letter-spacing:-.02em}
+.mvr-section-head {display:flex;justify-content:space-between;gap:12px;align-items:start;flex-wrap:wrap;margin-bottom:8px}
+.mvr-section-head p {margin:0}
+.mvr-highlight {margin:0 0 12px;padding:14px 16px;border-radius:9px;background:var(--mvr-bg);border-left:4px solid var(--mvr-teal)}
+.mvr-highlight p {margin:6px 0 0}
+.mvr-controls {display:flex;gap:8px 12px;align-items:center;flex-wrap:wrap}
+.mvr-controls button,.mvr-controls select {font:inherit;max-width:100%;color:inherit}
+.mvr-controls button:disabled {opacity:.58}
+.mvr-graph {background:var(--mvr-bg);padding:12px}
+.mvr-graph-claim {display:grid;justify-items:center;gap:2px;padding:8px;text-align:center}
+.mvr-graph-claim > span:last-child {color:var(--mvr-muted);font-size:.87rem}
+.mvr-edges {display:block;width:100%;height:30px}
+.mvr-edges path {fill:none;stroke:#648488;stroke-width:1.4;vector-effect:non-scaling-stroke}
+.mvr-node {min-width:0}
+.mvr-node button {width:100%;height:100%;padding:11px;text-align:left;background:#fff;color:var(--mvr-ink);border:1px solid var(--mvr-line);border-radius:8px;overflow-wrap:anywhere}
+.mvr-node button > * {display:block}
+.mvr-node small {margin:5px 0;color:var(--mvr-muted)}
+.mvr-node button[aria-pressed="true"] {border:2px solid var(--mvr-teal);padding:10px}
+.mvr-node[data-state="missing"] button {border-style:dashed}
+.mvr-node[data-state="stale"] button .mvr-badge {background:#f4e9d9;color:var(--mvr-flag)}
+.mvr-inspector {margin-top:10px}
+.mvr-source {margin-top:8px}
+.mvr-source summary {cursor:pointer;overflow-wrap:anywhere;font-weight:650}
+.mvr-detail {display:grid;grid-template-columns:minmax(9em,.8fr) minmax(0,2fr);gap:5px 9px;margin:10px 0 14px}
+.mvr-asset-card .mvr-detail {grid-template-columns:1fr}
+.mvr-detail dt {color:var(--mvr-muted);font-size:.86rem;font-weight:650}
+.mvr-detail dd {margin:0 0 5px;overflow-wrap:anywhere}
+.mvr-blocks {list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mvr-history {padding-left:22px}
+.mvr-history li {margin:6px 0}
+.mvr-feature-strip {max-width:1180px;margin:0 auto;padding:12px 0 0;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:var(--mvr-ink)}
+.mvr-feature-strip a {font-size:.9rem;font-weight:700;text-underline-offset:3px}
+.mvr-feature-card {max-width:1180px;margin:18px auto;padding:20px;background:var(--mvr-bg);border:1px solid var(--mvr-line);border-radius:10px}
+.mvr-feature-card h2 {margin:0}
+.mvr-wrap :focus-visible,.mvr-feature-strip :focus-visible,.mvr-feature-card :focus-visible {outline:3px solid var(--mvr-teal);outline-offset:3px}
+@media(max-width:1240px) {.mvr-feature-strip,.mvr-feature-card {margin-left:30px;margin-right:30px}}
+@media(max-width:700px) {
+  .mvr-wrap,.mvr-site-nav {padding-left:14px;padding-right:14px}
+  .mvr-feature-strip,.mvr-feature-card {margin-left:14px;margin-right:14px}
+  .mvr-cards,.mvr-chain,.mvr-blocks {grid-template-columns:1fr}
+  .mvr-metrics {grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .mvr-edges {height:16px}
+  .mvr-detail {grid-template-columns:minmax(6em,.75fr) minmax(0,1.4fr)}
+}
+html.mvr-document {scroll-behavior:auto}
+.mvr-section[id],.mvr-source[id] {scroll-margin-top:76px}
+body.product-site .mvr-section h2 {font-size:clamp(1.65rem,3vw,2.6rem)}

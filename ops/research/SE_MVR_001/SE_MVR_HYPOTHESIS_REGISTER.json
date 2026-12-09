@@ -1,0 +1,26 @@
+[
+  {
+    "id": "MVR-H1",
+    "type": "PRIMARY",
+    "hypothesis": "Do eligible point-in-time structured evidence features improve a common-row next-24h prediction compared with B1?",
+    "null": "SE1 does not improve the 80% interval score over B1 on the locked prospective common rows."
+  },
+  {
+    "id": "MVR-H2",
+    "type": "SUPPORTING",
+    "hypothesis": "Some structural evidence is observable before corresponding repricing.",
+    "null": "No reproducible temporal lead after controls and timestamp lags."
+  },
+  {
+    "id": "MVR-H3",
+    "type": "SUPPORTING",
+    "hypothesis": "Bounded partial-evidence participation can improve risk-adjusted paper outcomes.",
+    "null": "Partial-evidence paper performance does not improve over matched controls after costs and equal risk budgets."
+  },
+  {
+    "id": "MVR-H4",
+    "type": "SUPPORTING",
+    "hypothesis": "Evidence monitoring can reduce research time or improve risk discovery even without forecast advantage.",
+    "null": "No measurable user utility on consented, privacy-minimizing measures."
+  }
+]
