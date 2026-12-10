@@ -1349,6 +1349,58 @@
         "SYRUP-M03-memo_historical_purchase-a39c69ad0c04"
       ],
       "status": "DESCRIPTIVE_ASYNCHRONOUS_CAPTURE"
+    },
+    {
+      "captured_at": "2026-12-10T00:01:05.635066+00:00",
+      "daily_path": "../daily/2026-12-10.json",
+      "daily_status": {
+        "numeric_status": "PUBLIC_LEDGER_FACTS",
+        "numerical": [
+          {
+            "absolute_change": "0.000000000000000000",
+            "effective_at": "2026-12-09T23:44:23+00:00",
+            "eth_block": 26595991,
+            "eth_block_hash": "0x012d04fcb4ae31d0f0be9d2d54db92a17f266bf8aaf1624e6539b2bb222e519e",
+            "first_acquired_at": "2026-12-10T00:01:05.021563+00:00",
+            "measure": "ethereum_total_supply",
+            "metric_id": "SYRUP-M04",
+            "previous_value": "1267875000.000000001042240000",
+            "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+            "scope_id": "SYRUP-ETH",
+            "unit": "SYRUP",
+            "value": "1267875000.000000001042240000"
+          }
+        ],
+        "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+        "receipt_counts": {
+          "changed": 2,
+          "disagreements": 0,
+          "new_scoped": 0,
+          "repeated": 0,
+          "stale": 1,
+          "unchanged": 2,
+          "unknown": 5
+        },
+        "risk": "NO_CHANGE_QUALIFIED",
+        "slots": {
+          "SYRUP-M01": "OBSERVED",
+          "SYRUP-M02": "OBSERVED",
+          "SYRUP-M03": "OBSERVED",
+          "SYRUP-M04": "OBSERVED",
+          "SYRUP-M05": "UNKNOWN",
+          "SYRUP-M06": "OBSERVED"
+        },
+        "thresholds": {
+          "SYRUP-T01": "NOT_COMPUTABLE",
+          "SYRUP-T02": "NOT_COMPUTABLE"
+        }
+      },
+      "evidence_ids": [],
+      "id": "daily-2026-12-10",
+      "intended_cutoff": "2026-12-10T00:00:00+00:00",
+      "label": "2026-12-10 UTC · verified capture receipt",
+      "reverified_ids": [],
+      "status": "DAILY_PUBLIC_SAFE"
     }
   ],
   "thresholds": [
