@@ -1,0 +1,131 @@
+{
+  "date": "2026-11-30",
+  "timezone": "Asia/Singapore",
+  "task_id": "6aba2674e6448191867d0890ad2cc1ed",
+  "run_id": "164af878-d53c-832b-97ef-9283749cec2c",
+  "recorded_at": "2026-11-30T14:12:57.763Z",
+  "runtime_phases": {
+    "scheduled": {
+      "status": "VERIFIED_CONFIGURATION",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Singapore:20261014T220000\nRRULE:FREQ=DAILY;BYHOUR=22;BYMINUTE=0\nEND:VEVENT"
+    },
+    "enabled": {
+      "status": "VERIFIED_TRUE",
+      "unique_enabled_task_inventory": "NOT_VERIFIED_FULL_INVENTORY",
+      "created_or_changed_tasks": 0
+    },
+    "started": {
+      "status": "VERIFIED_SCHEDULER_RECEIPT",
+      "at": "2026-11-30T14:02:47.878323Z"
+    },
+    "search_completed": {
+      "status": "BOUNDED_CHECKS_COMPLETED_FULL_REVIEWS_INCOMPLETE",
+      "case_count": 6,
+      "complete_case_reviews": 0,
+      "review_ids_created": 0,
+      "source_cutoff": "2026-11-30T14:09:56.365Z"
+    },
+    "artifact_created": {
+      "status": "FOUR_FILES_COMMITTED_AND_EXACT_READBACK",
+      "commit_sha": "2b157ec4421079513959aefdc3889c59034a7264",
+      "files": [
+        {
+          "path": "ops/daily/2026-11-30/case-observations.json",
+          "matches": true,
+          "blob_sha": "34adf570c75bf145ca67ae957f01fc9480feef2f",
+          "read_access": "READ"
+        },
+        {
+          "path": "ops/daily/2026-11-30/external-feedback-ledger.json",
+          "matches": true,
+          "blob_sha": "209392d33e01e72bd7114858b3994ab6b46d6359",
+          "read_access": "READ"
+        },
+        {
+          "path": "ops/daily/2026-11-30/source-receipts.json",
+          "matches": true,
+          "blob_sha": "b6c9dd0e21f4a0abe3b8f33a0d39805eb15595df",
+          "read_access": "READ"
+        },
+        {
+          "path": "ops/daily/2026-11-30/report.md",
+          "matches": true,
+          "blob_sha": "bcbc132be72e881138f31ce973614ae4bf4cdb73",
+          "read_access": "READ"
+        }
+      ],
+      "draft_pr": "https://github.com/roalstoney-alt/structurevidence/pull/105"
+    },
+    "delivered": {
+      "status": "UNKNOWN_PLATFORM_DELIVERY_RECEIPT",
+      "boundary": "Report saved; chat delivery emitted after this receipt, not inferred from persistence."
+    },
+    "verified": {
+      "status": "PARTIAL_PRODUCTION_HASH_AND_ARTIFACT_READBACK",
+      "boundary": "No evidence PASS, independent full review, state upgrade, production deployment or social publication claimed."
+    }
+  },
+  "safety": {
+    "append_only": true,
+    "main_modified": false,
+    "old_prs_changed": false,
+    "merged": false,
+    "deployed": false,
+    "source_scope": "PUBLIC_ALLOWLIST_ONLY",
+    "private_admin_intake": "SOURCE_NOT_ACCESSIBLE",
+    "production_POST_idempotency": "NOT_OBSERVED",
+    "X_POST_SENT": 0,
+    "LINKEDIN_POST_SENT": 0,
+    "outreach_sent": 0,
+    "social_endpoints_called": false,
+    "credentials_read": false,
+    "canonical_rdl": "NOT_RUN"
+  },
+  "weekly": {
+    "weekday": "MONDAY",
+    "SOCSM": "BOUNDED_FEASIBILITY_CHECK_PARTIAL",
+    "cost": "COST_NOT_ESTABLISHED",
+    "private_details": "NOT_IN_PUBLIC_REPOSITORY",
+    "sunday_subprocess": "NOT_DUE"
+  },
+  "cross_project": {
+    "CML": {
+      "artifact": "CML-TACI-2026-11-30.json",
+      "read": "FULL",
+      "result": "PARTIAL_INCONCLUSIVE",
+      "outreach_sent_reported": 0
+    },
+    "LoveTimeline_Pinterest": {
+      "artifact": "LoveTimeline_Pin_Edit_Log_2026-11-30.md",
+      "read": "FULL",
+      "existing_pin_edits_reported": 3,
+      "new_pins_reported": 0,
+      "independent_browser_retest": "NOT_RUN",
+      "measured_uplift": "NOT_ESTABLISHED"
+    },
+    "FDE": {
+      "internal_receipt": "NOT_READ_UNKNOWN",
+      "outreach": "HOLD"
+    }
+  },
+  "cost_and_value": {
+    "all_in_cost": "COST_NOT_ESTABLISHED",
+    "verification_cost_reduction": "NOT_ESTABLISHED",
+    "labor_baseline": "UNKNOWN",
+    "material_reuse_rate": "UNKNOWN",
+    "correction_latency": "UNKNOWN",
+    "actual_decision_use": "UNKNOWN"
+  },
+  "post_candidates": {
+    "X": {
+      "status": "WEBSITE_PUBLICATION_BLOCKED_NO_VERIFIABLE_POST_CANDIDATE",
+      "utf8_sha256": null,
+      "unicode_characters": null
+    },
+    "LinkedIn": {
+      "status": "WEBSITE_PUBLICATION_BLOCKED_NO_VERIFIABLE_POST_CANDIDATE",
+      "utf8_sha256": null,
+      "unicode_characters": null
+    }
+  }
+}
