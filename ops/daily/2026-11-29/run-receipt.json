@@ -1,0 +1,135 @@
+{
+  "date": "2026-11-29",
+  "recorded_at": "2026-11-29T14:05:03Z",
+  "knowledge_cutoff": "2026-11-29T14:02:21Z",
+  "stages": {
+    "scheduled": "CONFIGURATION_READ",
+    "enabled": "VERIFIED_TRUE",
+    "started": "START_RECEIPT_READ",
+    "search_completed": "BOUNDED_SEARCH_FINISHED_FULL_EVIDENCE_REVIEW_INCOMPLETE",
+    "artifact_created": "GITHUB_COMMIT_AND_EXACT_READBACK_VERIFIED",
+    "delivered": "UNKNOWN_PLATFORM_DELIVERY_RECEIPT",
+    "verified": "LISTED_SOURCE_ACCESS_PRODUCTION_BODIES_AND_ARTIFACT_BYTES_ONLY_NOT_EVIDENCE_PASS"
+  },
+  "artifacts": {
+    "commit": "c09a65edc0b268c7ed5ed6d2492f26864f9e11bd",
+    "pr": "https://github.com/roalstoney-alt/structurevidence/pull/104",
+    "files": [
+      {
+        "path": "ops/daily/2026-11-29/case-observations.json",
+        "matches": true,
+        "blob_sha": "fe1d5d16f294520607fb45af2112bf506a209821"
+      },
+      {
+        "path": "ops/daily/2026-11-29/external-feedback-ledger.json",
+        "matches": true,
+        "blob_sha": "d03687438c325d28d03fc7b0664d601664d8383f"
+      },
+      {
+        "path": "ops/daily/2026-11-29/source-receipts.json",
+        "matches": true,
+        "blob_sha": "86d6a3369961b0fc8328aa5ea20884d98556bf75"
+      },
+      {
+        "path": "ops/daily/2026-11-29/sunday-weekly-synthesis.json",
+        "matches": true,
+        "blob_sha": "c7c0347a997ad040ba2017d64a664fb6ab06ad9c"
+      },
+      {
+        "path": "ops/daily/2026-11-29/nsclc-folded-review.json",
+        "matches": true,
+        "blob_sha": "4b559decedaa421b381ae50bc3cd1f7cf1e26425"
+      },
+      {
+        "path": "ops/daily/2026-11-29/report.md",
+        "matches": true,
+        "blob_sha": "e3dcf93de4c5249efa1d100be5e5708e5c85ad87"
+      }
+    ]
+  },
+  "sunday": {
+    "original_three_case_synthesis": "PARTIAL",
+    "NSCLC_deeper_folded_review": "PARTIAL",
+    "public_research_question": "SAVED_DRAFT_HUMAN_GATE_REQUIRED",
+    "monday_SOCSM": "NOT_DUE"
+  },
+  "cross_project": [
+    {
+      "project": "CML 每日时间感知商业情报与技术雷达",
+      "configuration_metadata_read": true,
+      "independent_execution_artifact_read": false,
+      "outcome": "UNKNOWN"
+    },
+    {
+      "project": "LoveTimeline 统一增长工作流",
+      "configuration_metadata_read": true,
+      "independent_execution_artifact_read": false,
+      "outcome": "UNKNOWN"
+    },
+    {
+      "project": "MyKidsNest Pinterest 数据复盘",
+      "configuration_metadata_read": true,
+      "independent_execution_artifact_read": false,
+      "outcome": "UNKNOWN"
+    },
+    {
+      "project": "LoveTimeline Pinterest 30天实验",
+      "configuration_metadata_read": true,
+      "independent_execution_artifact_read": false,
+      "outcome": "UNKNOWN"
+    },
+    {
+      "project": "CML FDE Precision Lead Search",
+      "configuration_metadata_read": true,
+      "independent_execution_artifact_read": false,
+      "outcome": "UNKNOWN"
+    }
+  ],
+  "safety": {
+    "append_only": true,
+    "old_pr_reset": false,
+    "accepted_state_mutation": false,
+    "merge": false,
+    "deploy": false,
+    "live_feed_mutation": false,
+    "synthetic_intake_POST": 0,
+    "external_outreach": 0,
+    "social_write_endpoint_calls": 0,
+    "posting_credential_reads": 0,
+    "X_POST_SENT": 0,
+    "LINKEDIN_POST_SENT": 0,
+    "canonical_rdl": "NOT_RUN",
+    "IREN_underlying_fact_acceptance": "HOLD_PENDING_REVIEW",
+    "research_freeze": "RETAINED",
+    "clinical_gate": "HUMAN_GATE_REQUIRED",
+    "private_intake_admin": "SOURCE_NOT_ACCESSIBLE",
+    "privacy": "PRIVACY_SAFE",
+    "internal_synthetic": "EXCLUDED"
+  },
+  "social": {
+    "X": "NO_VERIFIABLE_POST_CANDIDATE_WEBSITE_PUBLICATION_BLOCKED",
+    "LinkedIn": "NO_VERIFIABLE_POST_CANDIDATE_WEBSITE_PUBLICATION_BLOCKED",
+    "utf8_sha256": "NOT_APPLICABLE_NO_CANDIDATE",
+    "unicode_count": "NOT_APPLICABLE_NO_CANDIDATE"
+  },
+  "metrics": {
+    "hypothesis_targets": {
+      "artifact_opens": 20,
+      "qualified_dialogues": 8,
+      "written_scopes": 2,
+      "paid_verifications": 1
+    },
+    "actuals_since_2026_10_08": {
+      "artifact_opens": "UNKNOWN",
+      "qualified_dialogues": "UNKNOWN",
+      "written_scopes": "UNKNOWN",
+      "paid_verifications": "UNKNOWN"
+    },
+    "verification_time_cost_baseline": "UNKNOWN",
+    "saved_time_cost": "NOT_ESTABLISHED",
+    "external_material_reuse": "UNKNOWN",
+    "correction_latency": "UNKNOWN",
+    "actual_decision_material_citations": "UNKNOWN"
+  },
+  "limits": "JSON parsing and exact readback succeeded; no executable code changed. Case reviews and Sunday source/full-week coverage are incomplete. Saving this receipt does not prove platform delivery, public publishing, customer traction or source-native factual truth. Monitoring remains ongoing; no automation changed."
+}

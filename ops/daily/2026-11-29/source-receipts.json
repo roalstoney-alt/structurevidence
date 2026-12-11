@@ -1,0 +1,265 @@
+{
+  "date": "2026-11-29",
+  "receipts": [
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37062036/",
+      "http": "203",
+      "sha256": "ce0873f813812500c756e269d241b9c667ec321136acd70709992e17015daf7b",
+      "bytes": 5590,
+      "observed_at": "2026-11-29T14:00:06.409Z"
+    },
+    {
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42307937/",
+      "http": "203",
+      "sha256": "e0be64b0d972de4bc59fa65b21a72c3ad2f186fcc510ecbef9a927561649a309",
+      "bytes": 5590,
+      "observed_at": "2026-11-29T14:00:06.431Z"
+    },
+    {
+      "url": "https://www.iren.com/investors/news",
+      "http": "200",
+      "sha256": "5aef3d00cc2f971ed3de24a35c217f4d0391e1cc8038fbb4b4a50b76b3d90075",
+      "bytes": 162776,
+      "observed_at": "2026-11-29T14:00:06.533Z"
+    },
+    {
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results",
+      "http": "200",
+      "sha256": "deb9a9e686816cdba1a5b37e239d9a21b1e1335e3716b52a2b74b739a9a9744f",
+      "bytes": 171598,
+      "observed_at": "2026-11-29T14:00:06.639Z"
+    },
+    {
+      "url": "https://www.nmpa.gov.cn/zhuanti/cxylqx/cxypxx/20240524110617125.html",
+      "http": "412",
+      "sha256": "54d7c68e043a53e66dafae42550e7c54b23bb3a33a06447011448cb4e7344495",
+      "bytes": 2608,
+      "observed_at": "2026-11-29T14:00:07.110Z"
+    },
+    {
+      "url": "https://structurevidence.org/changes.json",
+      "http": "200",
+      "sha256": "cfbcffb4f9e55f0900abb8d488364781552c34d417c22a7452e04504231468d3",
+      "bytes": 2027,
+      "observed_at": "2026-11-29T14:00:07.197Z"
+    },
+    {
+      "url": "https://structurevidence.org/observations/feed.json",
+      "http": "200",
+      "sha256": "21f311803318582e4ac6e20f764c8fa5e1f8d9299100fc74449deea6cf336e3f",
+      "bytes": 133,
+      "observed_at": "2026-11-29T14:00:07.211Z"
+    },
+    {
+      "url": "https://structurevidence.org/",
+      "http": "200",
+      "sha256": "ccc27c77d29434fa19477d0be3500122396c2576c9523e1905ca70927555612f",
+      "bytes": 8678,
+      "observed_at": "2026-11-29T14:00:07.241Z"
+    },
+    {
+      "url": "https://structurevidence.org/cases/nsq-nsclc-china/",
+      "http": "200",
+      "sha256": "091e80d9ccb3e0582367cd0002fc7745f6e81a5d9c2a59eb60aabebcb2f0f706",
+      "bytes": 14586,
+      "observed_at": "2026-11-29T14:00:07.254Z"
+    },
+    {
+      "url": "https://structurevidence.org/cases/irkutsk-lab-worker-death/",
+      "http": "200",
+      "sha256": "9f3183aaea8ff49c4a69bc43093442e5abc840a7a67b49cc10234c9bb97eb022",
+      "bytes": 16214,
+      "observed_at": "2026-11-29T14:00:07.262Z"
+    },
+    {
+      "url": "https://structurevidence.org/cases/sodium-ion-bess/",
+      "http": "200",
+      "sha256": "23c6496694b933888aceafecf1cc25eaf9b65651a6404873accdb8bc065956ea",
+      "bytes": 19467,
+      "observed_at": "2026-11-29T14:00:07.282Z"
+    },
+    {
+      "url": "https://structurevidence.org/cases/800vdc/",
+      "http": "200",
+      "sha256": "06c69bfdbca2ccb5bce25c487319d04ecd5067eea7ff54d2c9228f5f42222cfa",
+      "bytes": 21504,
+      "observed_at": "2026-11-29T14:00:07.302Z"
+    },
+    {
+      "url": "https://structurevidence.org/cases/iren-ai-cloud-transition/",
+      "http": "200",
+      "sha256": "f8067bb92b3b98ba4d4a95ab6ff38ca25b23eda222179abe19b49cb373c61a37",
+      "bytes": 55304,
+      "observed_at": "2026-11-29T14:00:07.326Z"
+    },
+    {
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620",
+      "http": "200",
+      "sha256": "e93f2b50c58c7746b3b0240f6608187cc0d9de58aed04ca186bc3d5d7712a7e7",
+      "bytes": 116495,
+      "observed_at": "2026-11-29T14:00:07.815Z"
+    },
+    {
+      "url": "https://www.benanenergy.com/site/news-detail/191",
+      "http": "200",
+      "sha256": "fbd63fe8032fc5e202c99cf1c53e231b95df8dd06b47f4a234702903a7de4bb9",
+      "bytes": 28436,
+      "observed_at": "2026-11-29T14:00:08.068Z"
+    },
+    {
+      "url": "https://www.figure.ai/news/production-at-bmw",
+      "http": "200",
+      "sha256": "34144112c10226e8d2b1af6f9274a5c81f7d793b292ceb19e4e880d6d6fb7a48",
+      "bytes": 42412,
+      "observed_at": "2026-11-29T14:00:08.446Z"
+    },
+    {
+      "url": "https://www.figure.ai/news/f-02-decommission",
+      "http": "200",
+      "sha256": "0b15ed045dbcbd8660323715390ff48302ea1a3153976c973dc24fbd33374e83",
+      "bytes": 39231,
+      "observed_at": "2026-11-29T14:00:08.449Z"
+    },
+    {
+      "url": "https://thuthuatai.net/anthropic-900-ty-junk-bond/",
+      "http": "200",
+      "sha256": "ed3c135bb2a9d6642443e2925d0aea6b59fec6ca3b9303009b22a621ea71cc8e",
+      "bytes": 113562,
+      "observed_at": "2026-11-29T14:00:08.616Z"
+    },
+    {
+      "url": "https://epaper.scdaily.cn/shtml/scrb/20261127/1095526.html",
+      "http": "200",
+      "sha256": "65a6e3a0b929b21c2e56b4d84c50826285fda27e1e981ad5d43fec5e23b4f1c1",
+      "bytes": 12067,
+      "observed_at": "2026-11-29T14:00:11.576Z"
+    },
+    {
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+      "http": "200",
+      "sha256": "731bf5f309f142d555d02e35d6db74a247747842b32961271afd33a0f35e43d3",
+      "bytes": 181150,
+      "observed_at": "2026-11-29T14:00:47.647Z"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11797401/",
+      "http": "203",
+      "sha256": "c7f7f2cf823411d4d917a4c368e0ef411eba2d33c4f1cc777c940f014008010c",
+      "bytes": 5581,
+      "observed_at": "2026-11-29T14:00:47.946Z"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13276664/",
+      "http": "203",
+      "sha256": "fbce1d266fef5f12ae6c8038c910b389357639bf96c5cf721f5db6962f1aa99e",
+      "bytes": 5581,
+      "observed_at": "2026-11-29T14:00:47.952Z"
+    },
+    {
+      "url": "https://vantage-dc.com/news/vantage-and-heron-power-electronics-announce-gigawatt-scale-800-vdc-agreement-to-accelerate-ai-infrastructure-delivery/",
+      "http": "403",
+      "sha256": "57c854693e1eb9c70fa2f153570652c834f6481cc486711901bd218b0f888038",
+      "bytes": 4544,
+      "observed_at": "2026-11-29T14:00:48.124Z"
+    },
+    {
+      "url": "https://www.nhc.gov.cn/yzygj/c100068/202204/0c1f7d3aca0545abbeb02030ce255930.shtml",
+      "http": "412",
+      "sha256": "4cf1559666324508b0ad194b8d21b78d4bc2896d14ce3e130eb0c8be0fe21bf5",
+      "bytes": 3907,
+      "observed_at": "2026-11-29T14:00:50.863Z"
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-CML-002",
+      "http": "200",
+      "sha256": "a8f84e449012a27fd23e3387bed2f70dfb9e4ff98bd18e6441690db4ab4d77a5",
+      "bytes": 1759,
+      "observed_at": "2026-11-29T14:00:51.586Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-002",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-001",
+      "http": "200",
+      "sha256": "aa9a8fb647ce9d5b581384ba12359f52b5caa10863135197db5a5d7b1eb485db",
+      "bytes": 2008,
+      "observed_at": "2026-11-29T14:00:51.587Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-005",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-001",
+      "http": "200",
+      "sha256": "3ac2bd40436a56cedb4485ef900763f8f42924e92373c036e1665215efa6531b",
+      "bytes": 1715,
+      "observed_at": "2026-11-29T14:00:51.587Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-003",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-CML-001",
+      "http": "200",
+      "sha256": "575e02f4dd1eb55fd9c27e899edec4c856408241129deb494975ec6b350b3205",
+      "bytes": 1749,
+      "observed_at": "2026-11-29T14:00:51.589Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-001",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-002",
+      "http": "200",
+      "sha256": "c8615f815d396f3847a3951cc1d433d5cad0f461b4c7e1cce37b10364add3ab5",
+      "bytes": 2220,
+      "observed_at": "2026-11-29T14:00:51.589Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-006",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-002",
+      "http": "200",
+      "sha256": "50ea1be59240d5131977c9d01b41591d2084d48da074ea35ab92565ed172faf4",
+      "bytes": 2375,
+      "observed_at": "2026-11-29T14:00:52.044Z",
+      "changes": [
+        {
+          "id": "OEG-CHANGE-004",
+          "type": "GAP_OPENED",
+          "at": "2026-10-05"
+        }
+      ]
+    },
+    {
+      "url": "https://jamanetwork.com/journals/jama/article-abstract/2850536",
+      "http": "403",
+      "sha256": "ae8fb6f7590e14ab155aea94ccca7b83e38a54864356ef0fef4b859b604c9ba9",
+      "bytes": 6085,
+      "observed_at": "2026-11-29T14:01:33.096Z"
+    }
+  ],
+  "boundary": "HTTP203/403/412 response hashes identify returned interstitial/error bodies, not original research text. Raw hash variation alone is not a substantive revision."
+}
