@@ -1,0 +1,147 @@
+{
+  "assets": {
+    "HYPE": {
+      "numeric_status": "VALUES_WITHHELD_OR_UNAVAILABLE",
+      "numerical": [],
+      "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+      "receipt_counts": {
+        "changed": 2,
+        "disagreements": 0,
+        "new_scoped": 0,
+        "repeated": 0,
+        "stale": 0,
+        "unchanged": 0,
+        "unknown": 7
+      },
+      "risk": "NO_CHANGE_QUALIFIED",
+      "slots": {
+        "HYPE-M01": "OBSERVED",
+        "HYPE-M02": "UNKNOWN",
+        "HYPE-M03": "OBSERVED",
+        "HYPE-M04": "OBSERVED",
+        "HYPE-M05": "OBSERVED",
+        "HYPE-M06": "OBSERVED"
+      },
+      "thresholds": {
+        "HYPE-T01": "NOT_COMPUTABLE",
+        "HYPE-T02": "NOT_COMPUTABLE"
+      }
+    },
+    "SKY": {
+      "numeric_status": "PUBLIC_LEDGER_FACTS",
+      "numerical": [
+        {
+          "absolute_change": "0.000000000000000000",
+          "effective_at": "2026-12-11T23:44:23+00:00",
+          "eth_block": 26610340,
+          "eth_block_hash": "0x061cdf6fbfe8ceb3f6befa0a8fe989ec6025488744a42e9b29f8bb1c441c0541",
+          "first_acquired_at": "2026-12-12T00:01:15.120644+00:00",
+          "measure": "ethereum_total_supply",
+          "metric_id": "SKY-M04",
+          "previous_value": "23444661704.605966560979671451",
+          "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+          "scope_id": "SKY-ETH",
+          "unit": "SKY",
+          "value": "23444661704.605966560979671451"
+        },
+        {
+          "absolute_change": "69028016.223434678127858491",
+          "effective_at": "2026-12-11T23:44:23+00:00",
+          "eth_block": 26610340,
+          "eth_block_hash": "0x061cdf6fbfe8ceb3f6befa0a8fe989ec6025488744a42e9b29f8bb1c441c0541",
+          "first_acquired_at": "2026-12-12T00:01:15.120644+00:00",
+          "measure": "combined_issuer_supply",
+          "metric_id": "SKY-M01",
+          "previous_value": "8242549098.290250240997442621",
+          "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+          "scope_id": "DAI-USDS-ISSUER-SUM",
+          "unit": "stablecoin-units",
+          "value": "8311577114.513684919125301112"
+        }
+      ],
+      "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+      "receipt_counts": {
+        "changed": 5,
+        "disagreements": 0,
+        "new_scoped": 0,
+        "repeated": 0,
+        "stale": 1,
+        "unchanged": 1,
+        "unknown": 4
+      },
+      "risk": "NO_CHANGE_QUALIFIED",
+      "slots": {
+        "SKY-M01": "OBSERVED",
+        "SKY-M02": "OBSERVED",
+        "SKY-M03": "OBSERVED",
+        "SKY-M04": "OBSERVED",
+        "SKY-M05": "OBSERVED",
+        "SKY-M06": "OBSERVED"
+      },
+      "thresholds": {
+        "SKY-T01": "NOT_COMPUTABLE",
+        "SKY-T02": "NOT_COMPUTABLE"
+      }
+    },
+    "SYRUP": {
+      "numeric_status": "PUBLIC_LEDGER_FACTS",
+      "numerical": [
+        {
+          "absolute_change": "0.000000000000000000",
+          "effective_at": "2026-12-11T23:44:23+00:00",
+          "eth_block": 26610340,
+          "eth_block_hash": "0x061cdf6fbfe8ceb3f6befa0a8fe989ec6025488744a42e9b29f8bb1c441c0541",
+          "first_acquired_at": "2026-12-12T00:01:15.120644+00:00",
+          "measure": "ethereum_total_supply",
+          "metric_id": "SYRUP-M04",
+          "previous_value": "1267875000.000000001042240000",
+          "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+          "scope_id": "SYRUP-ETH",
+          "unit": "SYRUP",
+          "value": "1267875000.000000001042240000"
+        }
+      ],
+      "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+      "receipt_counts": {
+        "changed": 2,
+        "disagreements": 0,
+        "new_scoped": 0,
+        "repeated": 0,
+        "stale": 1,
+        "unchanged": 2,
+        "unknown": 0
+      },
+      "risk": "NO_CHANGE_QUALIFIED",
+      "slots": {
+        "SYRUP-M01": "OBSERVED",
+        "SYRUP-M02": "UNKNOWN",
+        "SYRUP-M03": "STALE",
+        "SYRUP-M04": "OBSERVED",
+        "SYRUP-M05": "UNKNOWN",
+        "SYRUP-M06": "OBSERVED"
+      },
+      "thresholds": {
+        "SYRUP-T01": "NOT_COMPUTABLE",
+        "SYRUP-T02": "NOT_COMPUTABLE"
+      }
+    }
+  },
+  "collection": "PARTIAL_SOURCE_AVAILABILITY",
+  "completed_at": "2026-12-12T00:01:15.742668+00:00",
+  "cutoff_utc": "2026-12-12T00:00:00+00:00",
+  "date_utc": "2026-12-12",
+  "delay_seconds": 30,
+  "price_btc": "RIGHTS_HOLD_NO_REQUEST",
+  "rule_versions": {
+    "collector_implementation_sha": "86c9cb9bba1a757fe682b477096bbdbafb74272e",
+    "evidence_schema_sha256": "cb76b7381b5b4150b2b5129aa5066dd41125a1b33d1399535c62a3769db77766",
+    "metric_measure_extension_sha256": "a9b74adfc2ccd717ab02819a8e1fa22bd21032e5edb57279fbf45a053ca6a574",
+    "metric_registry_sha256": "3eeed09883c38284a424daa846e418cfcd1583af2e6e17b45ba27caaf3f8ff3d",
+    "publication_policy_sha256": "c40e85fc6d3a56fa33864b034ac375528a6fe2f3d82736860d3aaffcb498799d",
+    "structural_graph_sha256": "f7543ef02ad5569762c645bd767f5a732c6ea2152cbb01576cfb80faa23ee549",
+    "threshold_registry_sha256": "a14d6eff00f492debfbd4b154e66b98edf101fd2f2ed1e03548a2f3a7334018e"
+  },
+  "schema": "se-mvr-public-daily-v2",
+  "started_at": "2026-12-12T00:00:30.332803+00:00",
+  "value_policy": "AUTHORIZED_LEDGER_FACTS_ONLY"
+}
