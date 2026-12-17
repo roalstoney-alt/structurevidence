@@ -122,6 +122,20 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
 <p>Candidate thresholds and market checkpoints are displayed separately. Prospective scoring remains on hold.</p>
 {timeline(view,rules,events,outcomes)}</section>'''
 
+def capture_summary(snapshots):
+    """Count actual acquisitions once per snapshot, independent of asset count."""
+    times=sorted(clock(row["captured_at"]) for row in snapshots if row.get("captured_at"))
+    if not times:
+        return "No acquisition has been recorded."
+    dates={stamp.date() for stamp in times}
+    period=times[0].strftime("%d %b %Y")
+    if len(dates)>1:
+        period+=" – "+times[-1].strftime("%d %b %Y")
+    return (f"Latest capture · {display_time(times[-1])}. "
+            f"Recorded {len(times)} {'captures' if len(times)!=1 else 'capture'} across {len(dates)} UTC "
+            f"{'dates' if len(dates)>1 else 'date'} ({period}).")
+
+
 def site():
     a=registry("ASSET_REGISTRY"); metrics=registered_metrics(); rules=registry("THRESHOLD_REGISTER")
     graph=loaded_graph(); risks=registry("RISK_REGISTER")
@@ -137,7 +151,7 @@ def site():
 <section class="atlas-overview" aria-label="Three-asset structural overview">{maps}</section>
 {state_legend()}
 <section class="mvr-section"><h2>Read the research record</h2>
-<p>Manual captures on 9 December followed the 00:00 UTC cutoff. They cover one UTC observation date. Historical reconstructions remain separate from synchronized observations.</p>
+<p>{h(capture_summary(snapshots))} The daily cutoff is 00:00 UTC. Multiple captures on the same day count as one observation date. Historical reconstructions and unverified cutoffs are excluded.</p>
 <p>HYPE tests how trading activity reaches token holders. SKY tests issuer surplus and capital resilience. SYRUP tests credit and redemption liquidity. The methodology links each hypothesis to its null and the graph links evidence to original sources.</p>
 <p>{link(ROUTE+"methodology/","Methodology")} · {link(ROUTE+"validation/","Structural event and manifestation")}</p></section>'''
     files={ROUTE.strip("/")+"/index.html":frame("Market Value Reconstruction",ROUTE,start).encode()}
