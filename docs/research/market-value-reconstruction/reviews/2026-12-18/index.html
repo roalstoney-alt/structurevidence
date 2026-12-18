@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en" class="mvr-document">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>DAI and USDS supply rose 4.46% over eight days | StructEvidence</title>
+<meta name="description" content="A dated review of HYPE, SKY and SYRUP. Nine receipts show when Ethereum supply moved and which business questions remain open.">
+<link rel="canonical" href="https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-18/">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/product.css">
+<link rel="stylesheet" href="/assets/se-mvr.css">
+<style>
+.review{--ink:#13393e;--sea:#086b69;--line:#cad9d7;--amber:#8c4d12;--dim:#465e62;--sm:clamp(.8rem,1.15vw,.9rem);font-variant-numeric:tabular-nums;max-width:1120px}
+.review .crumb{display:flex;gap:.55rem;align-items:baseline;font-weight:620;font-size:.89rem;color:var(--dim);flex-wrap:wrap}
+.review .intro{padding:2.05rem 0 1.4rem}
+.review .kicker{font:700 .75rem/1.5 var(--p-mono);color:var(--sea);letter-spacing:.075em;text-transform:uppercase;margin:0 0 .75rem}
+body.product-site .review h1{font-size:clamp(2.05rem,4.55vw,3.75rem);letter-spacing:-.042em;line-height:1.04;max-width:17.5em;margin:0 0 .85rem;text-wrap:balance}
+.review .intro p:last-child{max-width:74ch;font-size:clamp(1.01rem,1.8vw,1.18rem);color:var(--dim);margin:0;line-height:1.5}
+.review a:hover{color:var(--sea)}
+.review .split{display:grid;grid-template-columns:minmax(0,1.93fr) minmax(0,1fr);background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.review figure{margin:0;padding:clamp(14px,2.5vw,26px);min-width:0}
+.review figure h2{font-size:clamp(1.13rem,2.25vw,1.5rem);letter-spacing:-.022em;line-height:1.22;margin:0 0 .3rem}
+.review .unit,.review figcaption,.review .key,.review .small{font-size:var(--sm);color:var(--dim);line-height:1.5}
+.review .unit{margin:0}
+.review .plot{width:100%;display:block;overflow:visible;margin:.6rem 0 .94rem}
+.review .plot text{fill:var(--dim);font:15px var(--p-mono)}
+.review .plot .endpoint{fill:var(--sea);font-weight:bold}
+.review .plot .callout{fill:var(--amber);font-weight:bold}
+.review .step{background:#133b40;color:white;padding:clamp(20px,2.9vw,34px);display:flex;flex-direction:column;justify-content:center;gap:1rem}
+.review .step h2{font:700 .76rem/1.4 var(--p-mono);text-transform:uppercase;letter-spacing:.09em;color:#b1e6df;margin:0}
+.review .step p{margin:0;font-size:1rem;line-height:1.5}
+.review .step strong{font-size:clamp(2.6rem,5vw,4rem);line-height:1;letter-spacing:-.048em;display:block;font-weight:680;color:#f8d59b;margin-bottom:.4rem}
+.review .step .check{padding-top:1rem;border-top:1px solid #618084;font-size:.91rem;color:#e2f5f2}
+.review .jump{display:flex;flex-wrap:wrap;font-size:.9rem;column-gap:1.35rem;row-gap:.4rem;margin:.9rem 0 0;color:var(--sea);font-weight:660}
+.review section{padding:2rem 0 1.3rem;border-bottom:1px solid var(--line)}
+.review [id]{scroll-margin-top:6.5rem}
+.review section h2{font-size:clamp(1.52rem,3.5vw,2.15rem);letter-spacing:-.033em;margin:0 0 .9rem}
+.review section>p{max-width:82ch;color:var(--dim);margin-bottom:1rem}
+.review .cases{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.25rem}
+.review .cases article{border-top:3px solid var(--sea);padding:.9rem 0 0}
+.review .cases article:nth-child(2){border-color:#668282}
+.review .cases article:last-child{border-color:#9d6022}
+.review .cases header{display:flex;gap:.5rem;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.review .cases h3{font-size:1.35rem;letter-spacing:-.025em;margin:0}
+.review .cases small{font:650 .77rem var(--p-mono);color:var(--dim)}
+.review .cases p{margin:.72rem 0;font-size:.96rem;line-height:1.53}
+.review .cases p:last-child{color:var(--dim);font-size:.91rem}
+.review .tablebox{border-radius:10px;background:#fff;border:1px solid var(--line);margin:1rem 0;overflow:hidden}
+.review table{width:100%;border-collapse:collapse;font-size:.94rem;color:var(--ink)}
+.review th,.review td{text-align:right;padding:.68rem .94rem;line-height:1.35;border-bottom:1px solid #deE8E6}
+.review th:first-child{text-align:left}
+.review tbody tr:last-child>*{border:0}
+.review thead th{color:var(--dim);background:#eaf1f0;font-size:.83rem}
+.review .matrix{table-layout:fixed}
+.review .matrix th:first-child{width:29%;font-size:.86rem}
+.review .matrix tr>*:not(:first-child){text-align:center;border-left:1px solid #edf2f1;padding:.64rem .1rem}
+.review .matrix td{font-weight:720;font-size:1rem}
+.review .key{display:flex;flex-wrap:wrap;gap:.4rem 1.3rem}
+.review .measure{background:#d3edeb;color:#075450}
+.review .flag{background:#e9f0f4;color:#385668}
+.review .stale{background:#fff0d8;color:#874b10}
+.review .gap{background:#f9faf9;color:#56696b}
+.review .key span{display:inline-block;padding:.15rem .42rem;border-radius:4px}
+.review .ledger td{font-family:var(--p-mono);font-size:.88rem}
+.review .ledger .focus{background:#fff4e4;color:#72400c;font-weight:700}
+.review .ledger .up{color:#00645d}
+.review .ledger .down{color:#814222}
+.review details summary{cursor:pointer;font-weight:670;color:var(--sea);padding:.4rem 0}
+.review details p,.review footer{font-size:.91rem;color:var(--dim);max-width:85ch}
+.review footer{margin-top:1.25rem}
+.review .visually-hidden{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap}
+@media(max-width:820px){
+ .review .split,.review .cases{grid-template-columns:1fr}
+ .review .step strong{font-size:2.5rem}
+ .review .step{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:.6rem 1.2rem}
+ .review .step h2{grid-column:1/-1}
+ .review .step .check{border:0;padding:0}
+ .review .cases{gap:.6rem}
+ .review .matrix th:first-child{width:31%}
+ .review td,.review th{padding:.59rem .5rem}
+}
+@media(max-width:570px){
+ .review .intro{padding:1.45rem 0 1.15rem}
+ .review .step{display:block}
+ .review .step p{margin-top:.75rem}
+ .review .step .check{padding-top:.75rem;border-top:1px solid #618084}
+ .review .plot text{font-size:21px}
+ .review .matrix th:first-child{font-size:.73rem;padding-left:.42rem;padding-right:.17rem;width:32%;overflow-wrap:anywhere}
+ .review .matrix thead th{font-size:.67rem}
+ .review .matrix td{font-size:.81rem}
+ .review .ledger tr>*{font-size:clamp(.66rem,2.87vw,.83rem);padding:.57rem .3rem}
+ .review .ledger tr>*:nth-child(4){display:none}
+ .review .key{gap:.4rem .7rem;font-size:.76rem}
+ .review section{padding-top:1.6rem}
+ .review .kicker{font-size:.69rem}
+ .review .crumb,.review .jump{font-size:.82rem}
+}
+</style>
+</head>
+<body class="product-site">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="product-header"><nav class="mvr-site-nav" aria-label="StructEvidence">
+<a href="/">StructEvidence</a><a href="/research/">Live Research</a><a href="/research/market-value-reconstruction/">MVR overview</a>
+</nav></header>
+<main class="mvr-wrap review" id="main">
+<nav class="crumb" aria-label="Review location"><a href="/research/market-value-reconstruction/">Market Value Reconstruction</a><span aria-hidden="true">/</span> Evidence review</nav>
+<header class="intro">
+<p class="kicker">10–18 Dec 2026 UTC · 9 observations · 8 intervals</p>
+<h1>DAI and USDS supply rose 4.46% in eight days</h1>
+<p>One interval accounted for most of the increase. The next two readings held near the higher level. We can trace how much supply changed. Whether SKY holders benefited remains open.</p>
+</header>
+<div class="split">
+<figure aria-labelledby="chart-label">
+<h2 id="chart-label">Combined DAI and USDS supply on Ethereum</h2>
+<p class="unit">Change from 10 Dec in millions of token units · UTC receipt dates</p>
+<svg class="plot" viewBox="0 0 615 330" role="img" aria-labelledby="plot-title plot-description" xmlns="http://www.w3.org/2000/svg">
+<title id="plot-title">Change in combined DAI and USDS supply since the 10 December capture</title>
+<desc id="plot-description">Millions of units above the first observation. The low was 17.80 million below the start on 11 December. The biggest daily change was an increase of 268.34 million between the 15 and 16 December receipts. The final point is 368.27 million above the start. The table below gives all nine readings.</desc>
+<rect x="383" y="49" width="65" height="236" rx="4" fill="#fff5e6"/>
+<line x1="58" x2="588" y1="268.0" y2="268.0" stroke="#849e9c" stroke-dasharray="4 3"/><text x="46" y="274.0" text-anchor="end">0</text><line x1="58" x2="588" y1="215.1" y2="215.1" stroke="#d5e2df" stroke-dasharray="none"/><text x="46" y="221.1" text-anchor="end">100</text><line x1="58" x2="588" y1="162.2" y2="162.2" stroke="#d5e2df" stroke-dasharray="none"/><text x="46" y="168.2" text-anchor="end">200</text><line x1="58" x2="588" y1="109.29999999999998" y2="109.29999999999998" stroke="#d5e2df" stroke-dasharray="none"/><text x="46" y="115.29999999999998" text-anchor="end">300</text><line x1="58" x2="588" y1="56.39999999999998" y2="56.39999999999998" stroke="#d5e2df" stroke-dasharray="none"/><text x="46" y="62.39999999999998" text-anchor="end">400</text>
+<polyline points="58,268.00 123,277.42 188,240.90 253,226.87 318,225.42 383,226.43 448,84.48 513,86.30 578,73.19" fill="none" stroke="#096a69" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="383" y1="226.43" x2="448" y2="84.48" stroke="#a35d16" stroke-width="5" />
+<path d="M 408 147 H 348 L 332 131" fill="none" stroke="#9a5e1d" stroke-width="1.6"/>
+<text class="callout" x="320" y="116" text-anchor="end">+268.34M</text>
+<text x="320" y="142" text-anchor="end">15–16 Dec</text>
+<text class="endpoint" x="586" y="34" text-anchor="end">+368.27M</text>
+<g><title>10 Dec · 8,260,350,055.02 units</title><circle cx="58" cy="268.00" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="58" y="314" text-anchor="middle">10</text></g><g><title>11 Dec · 8,242,549,098.29 units</title><circle cx="123" cy="277.42" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="123" y="314" text-anchor="middle">11</text></g><g><title>12 Dec · 8,311,577,114.51 units</title><circle cx="188" cy="240.90" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="188" y="314" text-anchor="middle">12</text></g><g><title>13 Dec · 8,338,092,892.45 units</title><circle cx="253" cy="226.87" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="253" y="314" text-anchor="middle">13</text></g><g><title>14 Dec · 8,340,845,568.15 units</title><circle cx="318" cy="225.42" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="318" y="314" text-anchor="middle">14</text></g><g><title>15 Dec · 8,338,924,450.55 units</title><circle cx="383" cy="226.43" r="5.4" fill="#fff" stroke="#98571a" stroke-width="3.2"/><text x="383" y="314" text-anchor="middle">15</text></g><g><title>16 Dec · 8,607,266,186.40 units</title><circle cx="448" cy="84.48" r="5.4" fill="#fff" stroke="#98571a" stroke-width="3.2"/><text x="448" y="314" text-anchor="middle">16</text></g><g><title>17 Dec · 8,603,837,359.61 units</title><circle cx="513" cy="86.30" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="513" y="314" text-anchor="middle">17</text></g><g><title>18 Dec · 8,628,619,204.06 units</title><circle cx="578" cy="73.19" r="5.4" fill="#fff" stroke="#0a6966" stroke-width="3.2"/><text x="578" y="314" text-anchor="middle">18</text></g></svg>
+<figcaption>Five increases and three declines. The combined balance rose from 8,260.35 million to 8,628.62 million units. Lines connect daily readings. The exact time of the change within each interval is unknown.</figcaption>
+</figure>
+<aside class="step" aria-label="Where the increase occurred">
+<h2>15 → 16 December</h2>
+<p><strong>72.9%</strong>of the net increase came in a single interval. Supply grew by 268.34 million units between those two readings.</p>
+<p class="check">The five earlier intervals added 78.57 million units in total. The last two added 21.35 million (+0.25%). Two follow-up readings give little evidence about how long the increase will last.</p>
+</aside></div>
+<nav class="jump" aria-label="Review sections"><a href="#findings">Three findings</a><a href="#coverage">Evidence by day</a><a href="#receipts">Check all nine records</a><a href="#validation">Validation status</a></nav>
+<section id="findings"><h2>What changed for each asset?</h2>
+<p>Three of the 18 metric groups had a public number on every date. All three measure supply. Only one series varied.</p>
+<div class="cases">
+<article><header><h3><a href="../../sky/">SKY ↗</a></h3><small>2 of 6 groups</small></header>
+<p><b>Issuer supply expanded.</b> The DAI and USDS sum rose by 368.27 million units. SKY’s own token supply held at about 23.44466 billion at all nine blocks.</p>
+<p>The sum includes balances that may be held in reserve or escrow. It cannot tell us how much new cash arrived, what the issuer earned or what reached holders.</p>
+<p><b>Next check</b> · Break out DAI and USDS, reconcile non-circulating balances and check executed buybacks against the capital buffer.</p></article>
+<article><header><h3><a href="../../syrup/">SYRUP ↗</a></h3><small>1 of 6 groups</small></header>
+<p><b>Supply held steady.</b> The Ethereum contract reported about 1.267875 billion SYRUP at each block. This gives no direct reading of credit quality or cash available for withdrawals.</p>
+<p>From 12 December, the operating economics field became unknown and the value capture field was marked stale. The change concerns evidence coverage. Borrower performance remains unresolved.</p>
+<p><b>Next check</b> · Match a named loan to its collateral terms and measure cash available for immediate redemption.</p></article>
+<article><header><h3><a href="../../hype/">HYPE ↗</a></h3><small>0 of 6 groups</small></header>
+<p><b>Direction remains unknown.</b> The holder field was marked observed on seven dates and unknown on 13 and 16 December. No daily receipt released a holder count.</p>
+<p>Protocol economics remained unknown on all nine dates. The public record cannot establish growth in the holder base, retained revenue or distributions.</p>
+<p><b>Next check</b> · Obtain comparable holder counts under one exclusion rule and reconcile retained revenue with actual distributions.</p></article>
+</div></section>
+<section id="coverage"><h2>Where the evidence changed</h2>
+<p>Selected fields from the three reports. An open circle means the collector flagged a field as observed. Readers still need a public value to compare its direction.</p>
+<div class="key"><span class="measure">● Public number</span><span class="flag">○ Observed, no public number</span><span class="gap">? Unknown</span><span class="stale">S Stale</span></div>
+<div class="tablebox"><table class="matrix" aria-label="Daily availability for eight selected metric groups, December 2026"><thead><tr><th scope="col">Metric · Dec</th><th scope="col">10</th><th scope="col">11</th><th scope="col">12</th><th scope="col">13</th><th scope="col">14</th><th scope="col">15</th><th scope="col">16</th><th scope="col">17</th><th scope="col">18</th></tr></thead><tbody><tr><th scope="row">SKY · DAI + USDS</th><td class="measure" title="SKY-M01 · 2026-12-10 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-11 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-12 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-13 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-14 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-15 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-16 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-17 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M01 · 2026-12-18 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td></tr><tr><th scope="row">SKY · token supply</th><td class="measure" title="SKY-M04 · 2026-12-10 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-11 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-12 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-13 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-14 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-15 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-16 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-17 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SKY-M04 · 2026-12-18 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td></tr><tr><th scope="row">SYRUP · token supply</th><td class="measure" title="SYRUP-M04 · 2026-12-10 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-11 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-12 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-13 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-14 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-15 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-16 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-17 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td><td class="measure" title="SYRUP-M04 · 2026-12-18 · Public number"><span aria-hidden="true">●</span><span class="visually-hidden">Public number</span></td></tr><tr><th scope="row">SYRUP · economics</th><td class="flag" title="SYRUP-M02 · 2026-12-10 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="SYRUP-M02 · 2026-12-11 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="gap" title="SYRUP-M02 · 2026-12-12 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-13 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-14 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-15 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-16 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-17 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M02 · 2026-12-18 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td></tr><tr><th scope="row">SYRUP · value capture</th><td class="flag" title="SYRUP-M03 · 2026-12-10 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="SYRUP-M03 · 2026-12-11 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="stale" title="SYRUP-M03 · 2026-12-12 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-13 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-14 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-15 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-16 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-17 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td><td class="stale" title="SYRUP-M03 · 2026-12-18 · Stale"><span aria-hidden="true">S</span><span class="visually-hidden">Stale</span></td></tr><tr><th scope="row">SYRUP · credit quality</th><td class="gap" title="SYRUP-M05 · 2026-12-10 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-11 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-12 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-13 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-14 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-15 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-16 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-17 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="SYRUP-M05 · 2026-12-18 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td></tr><tr><th scope="row">HYPE · holders</th><td class="flag" title="HYPE-M04 · 2026-12-10 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="HYPE-M04 · 2026-12-11 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="HYPE-M04 · 2026-12-12 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="gap" title="HYPE-M04 · 2026-12-13 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="flag" title="HYPE-M04 · 2026-12-14 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="HYPE-M04 · 2026-12-15 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="gap" title="HYPE-M04 · 2026-12-16 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="flag" title="HYPE-M04 · 2026-12-17 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td><td class="flag" title="HYPE-M04 · 2026-12-18 · Observed, no public number"><span aria-hidden="true">○</span><span class="visually-hidden">Observed, no public number</span></td></tr><tr><th scope="row">HYPE · economics</th><td class="gap" title="HYPE-M02 · 2026-12-10 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-11 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-12 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-13 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-14 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-15 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-16 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-17 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td><td class="gap" title="HYPE-M02 · 2026-12-18 · Unknown"><span aria-hidden="true">?</span><span class="visually-hidden">Unknown</span></td></tr></tbody></table></div>
+<p class="small">Each column is one UTC receipt. All three numerical series share one Ethereum block per date. Rechecking a block through another endpoint can verify a reading, but it gives no independent evidence about business performance.</p>
+</section>
+<section id="receipts"><h2>Recheck the eight changes</h2>
+<p>Open a date for the full record, including the token supplies and field states for all three assets. Each commit carries the SHA-256 digest of the corresponding daily file.</p>
+<div class="tablebox"><table class="ledger" aria-label="Daily SKY-M01 readings in millions of stablecoin units">
+<thead><tr><th scope="col">Receipt</th><th scope="col">DAI + USDS<br>(millions)</th><th scope="col">Change<br>(millions)</th><th scope="col">ETH block</th><th scope="col">Commit</th></tr></thead>
+<tbody><tr><th scope="row"><a href="../../daily/2026-12-10.json" aria-label="Open 10 December daily JSON">10 Dec</a></th>
+<td>8,260.35</td><td class="">Base</td>
+<td><a href="https://etherscan.io/block/26595991">26595991</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/d23630c8a22fd5e6decbe3f043c9b6475d638280" title="Receipt SHA-256 · 4d6c54f0ba29edcb50f4e8953600bffe3b5d964e1da577d3863718639dbc754e" aria-label="10 December publication and receipt digest">d23630c</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-11.json" aria-label="Open 11 December daily JSON">11 Dec</a></th>
+<td>8,242.55</td><td class="down">−17.80</td>
+<td><a href="https://etherscan.io/block/26603171">26603171</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/8a3c8324dd40477f8f15fae53b9b1cb6d34e6ffe" title="Receipt SHA-256 · f25ffc06c0dd81581847e7016f1cafd64ebb359545a8ecb3b99a4e905694a430" aria-label="11 December publication and receipt digest">8a3c832</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-12.json" aria-label="Open 12 December daily JSON">12 Dec</a></th>
+<td>8,311.58</td><td class="up">+69.03</td>
+<td><a href="https://etherscan.io/block/26610340">26610340</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/ba2bfbcd3b26805e7cd74e661ffeceaa0b53f8cc" title="Receipt SHA-256 · 39e6dd1d6cbd0bcf8b574f98436c174b42fc2d8e9e10ddf7f2a26d63cafd8aeb" aria-label="12 December publication and receipt digest">ba2bfbc</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-13.json" aria-label="Open 13 December daily JSON">13 Dec</a></th>
+<td>8,338.09</td><td class="up">+26.52</td>
+<td><a href="https://etherscan.io/block/26617527">26617527</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/7c4e31fd04aace2e062b97eec475b493eae7109d" title="Receipt SHA-256 · 0ea64c6856bd903976e4bab1f170b680a0e5bf051f20e399f20b8d75cb92888d" aria-label="13 December publication and receipt digest">7c4e31f</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-14.json" aria-label="Open 14 December daily JSON">14 Dec</a></th>
+<td>8,340.85</td><td class="up">+2.75</td>
+<td><a href="https://etherscan.io/block/26624708">26624708</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/f3e8ad6873919a42be2ed9e204d459ba4ecc95d5" title="Receipt SHA-256 · ea075db1746eb1fdcd6731aec56981df0b0edb80c0bdc0deb6d33eb64b3388bf" aria-label="14 December publication and receipt digest">f3e8ad6</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-15.json" aria-label="Open 15 December daily JSON">15 Dec</a></th>
+<td>8,338.92</td><td class="down">−1.92</td>
+<td><a href="https://etherscan.io/block/26631890">26631890</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/a196b5ec7b272ff3c65f356343ac7fc08d51d94b" title="Receipt SHA-256 · 38d89350bb7ced7dd2b993043dc4ea296b09109010dec3f523145eb884674f65" aria-label="15 December publication and receipt digest">a196b5e</a></td></tr><tr class="focus"><th scope="row"><a href="../../daily/2026-12-16.json" aria-label="Open 16 December daily JSON">16 Dec</a></th>
+<td>8,607.27</td><td class="">+268.34</td>
+<td><a href="https://etherscan.io/block/26639074">26639074</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/55298663e7f06a4df245f230433479c45fcbf3ae" title="Receipt SHA-256 · 3e3739db5823baa5f3fd2a1b7917d9b77a58d8fac2f3fbd367bbdda80c0ee3b9" aria-label="16 December publication and receipt digest">5529866</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-17.json" aria-label="Open 17 December daily JSON">17 Dec</a></th>
+<td>8,603.84</td><td class="down">−3.43</td>
+<td><a href="https://etherscan.io/block/26646253">26646253</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/01698a2b2b9661a70ced9343a634055012e240f3" title="Receipt SHA-256 · c6d549fae7bc4f93383b286b4704b57d20fb4d6616082fcec096a7fd68ad1bb6" aria-label="17 December publication and receipt digest">01698a2</a></td></tr><tr><th scope="row"><a href="../../daily/2026-12-18.json" aria-label="Open 18 December daily JSON">18 Dec</a></th>
+<td>8,628.62</td><td class="up">+24.78</td>
+<td><a href="https://etherscan.io/block/26653430">26653430</a></td>
+<td><a href="https://github.com/roalstoney-alt/structurevidence/commit/3ca610250225423747439cb81cac63b9457ac995" title="Receipt SHA-256 · e96a45c95a8975da2335854c8bbd9f868e33028700c1f324e4ff702311e616c1" aria-label="18 December publication and receipt digest">3ca6102</a></td></tr></tbody></table></div>
+<p class="small">Differences use the full precision of SKY-M01 before rounding. The 72.9% share divides the 15–16 December change by the 10–18 December net increase. The base excludes the three manual captures on 9 December.</p>
+<details><summary>Which dates did the blocks measure?</summary>
+<p>Each block was effective at 23:44:23 UTC on the preceding date. The largest increase therefore spans 14 Dec 23:44:23 to 15 Dec 23:44:23 UTC, between blocks 26,631,890 and 26,639,074. Each receipt uses its collection date. Collection started 21.65 to 84.68 seconds after 00:00 UTC. All three numbers were first acquired after the cutoff on every date.</p>
+<p>All nine public files matched their recorded SHA-256 digests. The three asset histories agreed with all 27 daily asset records. These checks establish consistency across public records. They do not re-execute the underlying contract calls.</p></details>
+<details><summary>Why did the earlier overview mention only one date?</summary>
+<p>The <a href="https://github.com/roalstoney-alt/structurevidence/blob/163bc7fbef3df1da18958f9b6c2d7c5e7a3edf36/docs/research/market-value-reconstruction/index.html">earlier overview</a> described three manual captures on 9 December. Nine later daily receipts bring the archive to 12 captures across 10 UTC dates through 18 December. This review uses only those nine daily receipts.</p>
+<p>The older source panel could show a missing observation for a daily reading without a legacy record ID. The panel now links the dated public receipt. The measurements and research decisions are unchanged.</p></details>
+</section>
+<section id="validation"><h2>What can this window test?</h2>
+<p><b>Observation only.</b> All six candidate thresholds remained uncomputable on all nine dates. No crossing was registered. The supply increase alone cannot satisfy the buyback or capital buffer tests.</p>
+<p>Daily price references remained on hold. These late acquisitions cannot count as information available at midnight. This window adds no eligible forecast dates and establishes no lead over prices or trading advantage. Research time saved also remains unmeasured.</p>
+<nav class="jump" aria-label="Study details"><a href="../../methodology/">Hypotheses and rules</a><a href="../../validation/">Event and outcome history</a><a href="../../">Structural graphs</a></nav>
+</section>
+<footer>StructEvidence · SE-MVR-001 · Fixed review through <time datetime="2026-12-18">18 Dec 2026 UTC</time>. Live graphs may show later dates. <a href="review.json">Review record and source hashes</a> · SE-MVR-001-OBS-20261218-01</footer>
+</main></body></html>

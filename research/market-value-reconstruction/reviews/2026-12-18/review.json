@@ -1,0 +1,133 @@
+{
+  "review_id": "SE-MVR-001-OBS-20261218-01",
+  "case_id": "SE-MVR-001",
+  "reviewed_at": "2026-12-18T22:35:12Z",
+  "evidence_state_as_of": "2026-12-18T00:01:41.324957+00:00",
+  "receipt_dates_utc": [
+    "2026-12-10",
+    "2026-12-18"
+  ],
+  "search_boundary": "9 daily public files, 3 linked public asset graphs, public methodology and validation, and corresponding GitHub publication records. The first receipt sets the base. No private raw data or new contract queries.",
+  "source_revision": "163bc7fbef3df1da18958f9b6c2d7c5e7a3edf36",
+  "derived_from": [
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-10.json",
+      "commit": "d23630c8a22fd5e6decbe3f043c9b6475d638280",
+      "sha256": "4d6c54f0ba29edcb50f4e8953600bffe3b5d964e1da577d3863718639dbc754e",
+      "pages_run_id": 48466743181
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-11.json",
+      "commit": "8a3c8324dd40477f8f15fae53b9b1cb6d34e6ffe",
+      "sha256": "f25ffc06c0dd81581847e7016f1cafd64ebb359545a8ecb3b99a4e905694a430",
+      "pages_run_id": 48678060246
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-12.json",
+      "commit": "ba2bfbcd3b26805e7cd74e661ffeceaa0b53f8cc",
+      "sha256": "39e6dd1d6cbd0bcf8b574f98436c174b42fc2d8e9e10ddf7f2a26d63cafd8aeb",
+      "pages_run_id": 48902832578
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-13.json",
+      "commit": "7c4e31fd04aace2e062b97eec475b493eae7109d",
+      "sha256": "0ea64c6856bd903976e4bab1f170b680a0e5bf051f20e399f20b8d75cb92888d",
+      "pages_run_id": 49043550614
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-14.json",
+      "commit": "f3e8ad6873919a42be2ed9e204d459ba4ecc95d5",
+      "sha256": "ea075db1746eb1fdcd6731aec56981df0b0edb80c0bdc0deb6d33eb64b3388bf",
+      "pages_run_id": 49182469300
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-15.json",
+      "commit": "a196b5ec7b272ff3c65f356343ac7fc08d51d94b",
+      "sha256": "38d89350bb7ced7dd2b993043dc4ea296b09109010dec3f523145eb884674f65",
+      "pages_run_id": 49425521722
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-16.json",
+      "commit": "55298663e7f06a4df245f230433479c45fcbf3ae",
+      "sha256": "3e3739db5823baa5f3fd2a1b7917d9b77a58d8fac2f3fbd367bbdda80c0ee3b9",
+      "pages_run_id": 49679751346
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-17.json",
+      "commit": "01698a2b2b9661a70ced9343a634055012e240f3",
+      "sha256": "c6d549fae7bc4f93383b286b4704b57d20fb4d6616082fcec096a7fd68ad1bb6",
+      "pages_run_id": 49937747560
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/daily/2026-12-18.json",
+      "commit": "3ca610250225423747439cb81cac63b9457ac995",
+      "sha256": "e96a45c95a8975da2335854c8bbd9f868e33028700c1f324e4ff702311e616c1",
+      "pages_run_id": 50188822495
+    }
+  ],
+  "asset_graphs": [
+    {
+      "path": "docs/research/market-value-reconstruction/sky/evidence.json",
+      "sha256": "0395f490ef6ef49a80e333bb1aed7f62dc036b0853d59d806d75f5b69bbf8dc2"
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/syrup/evidence.json",
+      "sha256": "c08216ddb284d5cfdd947867b1528bc7f2c5bb78f5a2225b7823aef8a51e0385"
+    },
+    {
+      "path": "docs/research/market-value-reconstruction/hype/evidence.json",
+      "sha256": "3978b7ccd1de4e652294014595131bbb1b4c2d4bcf9ede7c10122b60f329ecf7"
+    }
+  ],
+  "result": {
+    "classification": "DESCRIPTIVE_ONLY",
+    "metric": "SKY-M01",
+    "scope_id": "DAI-USDS-ISSUER-SUM",
+    "unit": "stablecoin-units",
+    "first_value": "8260350055.019596758341673396",
+    "last_value": "8628619204.056956531973709414",
+    "net": "368269149.037359773632036018",
+    "pct_change_6dp": "4.458275",
+    "largest_increase_interval_utc_receipts": [
+      "2026-12-15",
+      "2026-12-16"
+    ],
+    "largest_increase": "268341735.846059834404268174",
+    "share_of_net_pct_6dp": "72.865657",
+    "observations": 9,
+    "intervals": 8,
+    "other_series_flat_at_readings": [
+      "SKY-M04",
+      "SYRUP-M04"
+    ],
+    "hype_numeric_series": 0,
+    "uncomputable_thresholds_per_date": 6,
+    "registered_crossings": 0,
+    "eligible_forecast_dates_added": 0
+  },
+  "limitations": [
+    "First acquisition after the intended cutoff on all 9 dates.",
+    "Partial source availability. The 3 public numbers share a block per date.",
+    "Gross issuance, cash flow, holder counts and prices are distinct measures.",
+    "No change to evidence rules, risk classification, model status or thresholds."
+  ],
+  "projection_note": {
+    "id": "SE-MVR-001-DISPLAY-20261218-01",
+    "type": "PUBLICATION_DELIVERY_DEFECT",
+    "predecessor_commit": "163bc7fbef3df1da18958f9b6c2d7c5e7a3edf36",
+    "originals": [
+      {
+        "path": "docs/research/market-value-reconstruction/index.html",
+        "blob_sha": "675a9fcc833a733b3b33336a131e587fbf3a8bd6",
+        "sha256": "1588e80633ee50fd80deff1a0e1e041fb8e253229f1fac87ebddd3dfd99587ab"
+      },
+      {
+        "path": "docs/assets/se-mvr.js",
+        "blob_sha": "9aadb6ced33101f33eef934ac8efe5d448987180",
+        "sha256": "0d7d5edbacc69d64c5e447507b1851d39f010f049c986047009ee7b3e899ddb8"
+      }
+    ],
+    "observation": "The 18 December overview again described only the 9 December manual baseline. The inspector could display a missing observation when the source was a daily record instead of a legacy evidence ID.",
+    "clarification": "Three manual captures on 9 December, then nine daily receipts through 18 December. A daily supply reading has a dated receipt and a block. No historical evidence was replaced."
+  }
+}

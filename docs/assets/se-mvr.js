@@ -1,4 +1,22 @@
 'use strict';
+// Preserve access to the fixed review when the collector regenerates the overview.
+if (document.querySelector('.atlas-overview')) {
+  const intro = document.querySelector('header.atlas-landing h1 + p');
+  const href = '/research/market-value-reconstruction/reviews/2026-12-18/';
+  if (intro && !intro.querySelector('a')) {
+    const anchor = document.createElement('a');
+    anchor.href = href;
+    anchor.dataset.mvrReview = '2026-12-18';
+    anchor.textContent = '10–18 Dec 2026 · DAI and USDS supply rose 4.46% over eight days →';
+    if (intro.textContent.trim() === 'Trace what was observed across HYPE, SKY and SYRUP, and where evidence stops.') intro.replaceChildren(anchor);
+    else intro.append(' ', anchor);
+  }
+  const note = document.querySelector('.atlas-legend + .mvr-section h2 + p');
+  if (note && note.textContent.trim() === 'Manual captures on 9 December followed the 00:00 UTC cutoff. They cover one UTC observation date. Historical reconstructions remain separate from synchronized observations.') {
+    note.textContent = 'The three manual captures on 9 Dec 2026 cover one UTC date. Later daily captures appear on the asset timelines. Each graph shows its own capture date and counts only groups with a public reading.';
+  }
+}
+
 const evolution = document.querySelector('[data-mvr-asset]');
 
 if (evolution) {
@@ -47,7 +65,34 @@ if (evolution) {
       if(button.dataset.inspect===id) button.setAttribute('aria-current','true');
       else button.removeAttribute('aria-current');
     });
-    if (!group.ids.length) inspector.append(ele('p','No observation supports this metric at the selected date.'));
+    const shot = captures.get(selected);
+    const daily = /^daily-(\d{4}-\d{2}-\d{2})$/.exec(shot.id);
+    if (daily) {
+      const value = group.public_measurement;
+      const date = daily[1];
+      if (value && value.metric_id === id) {
+        inspector.append(fieldBlock({
+          'Metric':id, 'Value':value.value+' '+value.unit,
+          'Change':value.absolute_change+' '+value.unit,
+          'Effective':value.effective_at, 'First acquired':value.first_acquired_at,
+          'Scope':value.scope_id, 'Ethereum block':value.eth_block, 'Block hash':value.eth_block_hash
+        }));
+        if (value.scope_id === 'DAI-USDS-ISSUER-SUM') {
+          inspector.append(ele('p','Gross DAI and USDS supply on Ethereum. Reserve and escrow balances may be included. Cash flows are unmeasured.'));
+        } else if (value.measure === 'ethereum_total_supply') {
+          inspector.append(ele('p','The contract reports total supply. Holder counts and immediately available liquidity require separate evidence.'));
+        }
+      } else if (!group.ids.length) {
+        const flag = shot.daily_status?.slots?.[id];
+        const message = flag === 'STALE' ? 'The source is stale for this date.'
+          : flag === 'OBSERVED' ? 'The collector observed this field. No numerical value is public for this date.'
+          : 'The daily record has no comparable public value for this metric.';
+        inspector.append(ele('p',message));
+      }
+      inspector.append(link('../daily/'+date+'.json','Public record · '+date+' UTC'));
+    } else if (!group.ids.length) {
+      inspector.append(ele('p','No observation supports this metric at the selected date.'));
+    }
     for (const ident of group.ids) {
       const row=byId.get(ident).record;
       const details=document.createElement('details');
