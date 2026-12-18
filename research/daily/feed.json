@@ -2,6 +2,22 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2026-12-18",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-18T15:07:08.481337+00:00",
+      "sha256": "ecda3f113bb8d81575a8ac11cf5a03d0981cbcb1510d73fdc719a65fc599ef57",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-18/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-mos-nasdaq-holiday-alert-2026-12-15",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-18T15:07:08.479761+00:00",
+      "sha256": "c25a72feeead0990b40073f98b8ef9e8d466719bdafd4676ffd07e1f09b9a57a",
+      "url": "https://structurevidence.org/research/daily/records/lr-mos-nasdaq-holiday-alert-2026-12-15/"
+    },
+    {
+      "event_at": null,
       "id": "lr-mos-nasdaq-overnight-feed-notice-2026-09-24",
       "kind": "PUBLIC_OBSERVATION",
       "observed_at": "2026-12-09T15:06:19.464479+00:00",

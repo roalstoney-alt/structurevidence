@@ -1,0 +1,73 @@
+{
+  "event_at": null,
+  "id": "lr-coverage-2026-12-18",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-18T15:05:46.618796+00:00",
+  "limitations": "This is a bounded coverage record. It advances no accepted case state, instrument-level T0, or statistical conclusion. An issuer milestone requires evidence at the specific site and scope under review.",
+  "observed_at": "2026-12-18T15:07:08.481337+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:46.618796+00:00",
+      "role": "PRIMARY",
+      "sha256": "adac42b2091a4fde22a1554c26ce720bd2b9ccb8e5a0d790cf36b841f4c01d7b",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:45.624906+00:00",
+      "role": "PRIMARY",
+      "sha256": "232304f767a93a02dca47316e040a9226e74fcc8801951ab5da116bf84b3d071",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-09/html/2026-24965.htm"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:45.103063+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:45.606582+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "9bdc042c17d2d2bdc7e1bfc384a9bd98a33c8dc85ba8db8c9ee3d49852ae7c9f",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:46.054690+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [
+        "https://structurevidence.org/cases/publication-status-v0.1.json"
+      ],
+      "retrieved_at": "2026-12-18T15:05:46.060150+00:00",
+      "role": "DEPENDENT",
+      "sha256": "0fcc110377b529376b448465f57c1bc291dc825334f9312af2162545fe067796",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/activation-projection-v0.2.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:46.376496+00:00",
+      "role": "PRIMARY",
+      "sha256": "f6a13fad38b77262a3b7d48b4415f7c394d6888feea435be3423ed63cc605dda",
+      "url": "https://structurevidence.org/research/value-migration/"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:46.446781+00:00",
+      "role": "PRIMARY",
+      "sha256": "e96a45c95a8975da2335854c8bbd9f868e33028700c1f324e4ff702311e616c1",
+      "url": "https://structurevidence.org/research/market-value-reconstruction/daily/2026-12-18.json"
+    }
+  ],
+  "summary": "Nasdaq published Christmas trading hours that matter for selecting comparable windows. The first eligible Nasdaq-executed QQQ or IBIT print remains unverified. Named sodium-ion field reports retain separate manufacturer and supplier scopes. Anthropic has public first-phase evidence and a pending activation overlay. SE-VMR-001 remains proposed. SE-MVR-001, a separate program, published a December 18 capture with partial source availability.",
+  "supersedes": null,
+  "title": "December 18 research coverage and evidence boundaries",
+  "visibility": "PUBLIC"
+}

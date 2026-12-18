@@ -1,0 +1,22 @@
+{
+  "event_at": null,
+  "id": "lr-mos-nasdaq-holiday-alert-2026-12-15",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-18T15:05:46.618796+00:00",
+  "limitations": "This records the notice and scheduled hours. Actual session operation, an eligible first-session print, and instrument-level study T0 remain outside the evidence supplied by this notice.",
+  "observed_at": "2026-12-18T15:07:08.479761+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-18T15:05:46.618796+00:00",
+      "role": "PRIMARY",
+      "sha256": "adac42b2091a4fde22a1554c26ce720bd2b9ccb8e5a0d790cf36b841f4c01d7b",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+    }
+  ],
+  "summary": "In a notice dated December 15, 2026, Nasdaq scheduled an early close on December 24, a Christmas Day closure, and a December 27 equity reopening at 9 p.m. Eastern. MOS-SE-235-001 flags these scheduled intervals for comparison-window review under its registered holiday rule.",
+  "supersedes": null,
+  "title": "Nasdaq publishes Christmas hours relevant to the 23/5 study",
+  "visibility": "PUBLIC"
+}
