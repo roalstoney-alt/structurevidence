@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "A vendor may offer several configurations before field validation by independent operators."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "completed_at": "2026-12-20T15:06:15.676941+00:00",
+  "conclusion": "The checked material leaves the independent performance and comparable replication gates open.",
+  "counterevidence": [
+    "Product scope and a description of a previously reported site supply distinct kinds of evidence. Comparable independent measurements were absent from the checked bodies."
+  ],
+  "falsification_conditions": [
+    "A dated measurement package attributable to operators or independent testing would reopen the qualification."
+  ],
+  "findings": [
+    "Two operator disclosures and a site-visit account were reviewed. The November Vertiv announcement describes additional product configurations."
+  ],
+  "limitations": "Bounded issuer and counterevidence review of public material.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-09/800vdc/se-review-20261209-cml-pdre-001-01.json"
+  ],
+  "queries": [
+    "December named-site 800 VDC energization and measurements",
+    "Origin check on Vertiv product announcement and independent Galaxy site reporting"
+  ],
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "review_complete": true,
+  "review_id": "SE-REVIEW-20261220-CML-PDRE-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named 800 VDC operation, validation and replication checked against vendor scope",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Issuer public operation account.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CHINDATA",
+      "published_at": "2026-07-02",
+      "publisher": "Chindata",
+      "retrieved_at": "2026-12-20T15:03:33.273059+00:00",
+      "role": "OPERATOR",
+      "sha256": "f6574668d2562e3f31e9d7b3b8805540a5305a3b99428d9b6293ce30561fd024",
+      "url": "https://www.chindatagroup.com/media/news/533.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Issuer operating report identifies a named deployment.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ENVISION",
+      "published_at": "2026-11-02",
+      "publisher": "Envision via PR Newswire",
+      "retrieved_at": "2026-12-20T15:03:27.926294+00:00",
+      "role": "OPERATOR",
+      "sha256": "075887d11cb2a0dedea62ce42353314d77aa56340a64c76f5da8b43bb19a8796",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Vendor release extends advertised pod- and data-hall product scope.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-VERTIV",
+      "published_at": "2026-11-17",
+      "publisher": "Vertiv",
+      "retrieved_at": "2026-12-20T15:03:30.732863+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "09c1b18dbfea7f9241461921c4fa3abdc4d6867cf9a21348a7acaf72d4f48779",
+      "url": "https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Visitor reporting concerns the same Galaxy site.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-SEMI",
+      "published_at": "2026-11-07",
+      "publisher": "SemiAnalysis",
+      "retrieved_at": "2026-12-20T15:03:28.614631+00:00",
+      "role": "SITE_VISIT",
+      "sha256": "82dd90bf725ed00d382c8d2fbb1b3c368d9e416b0850ca68735115852d567623",
+      "url": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner"
+    }
+  ],
+  "started_at": "2026-12-20T15:03:27.428881+00:00",
+  "unknowns": [
+    "Protocols, operating periods and independently reported measurements across comparable sites."
+  ],
+  "visibility": "PUBLIC"
+}

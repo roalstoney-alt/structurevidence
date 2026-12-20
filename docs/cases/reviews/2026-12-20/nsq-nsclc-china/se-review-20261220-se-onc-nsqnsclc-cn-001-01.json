@@ -1,0 +1,80 @@
+{
+  "alternative_explanations": [
+    "A change in another indication or jurisdiction needs a separate scope assessment."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-ONC-NSQNSCLC-CN-001",
+  "case_slug": "nsq-nsclc-china",
+  "completed_at": "2026-12-20T15:06:15.676941+00:00",
+  "conclusion": "The bounded review remains incomplete. The case remains folded and substantive interpretation awaits the existing human gate.",
+  "counterevidence": [
+    "Recent squamous-only coverage has a different case population."
+  ],
+  "falsification_conditions": [
+    "A dated original regulatory correction with the covered indication and population would trigger formal human review."
+  ],
+  "findings": [
+    "The source refresh was performed. The correction index could not be verified as a direct byte read."
+  ],
+  "limitations": "This receipt documents review coverage only.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-05/nsq-nsclc-china/se-review-20261205-se-onc-nsqnsclc-cn-001-01.json"
+  ],
+  "queries": [
+    "Folded NSCLC regulatory and trial-record check",
+    "Primary article correction and scope of recent reports"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261220-SE-ONC-NSQNSCLC-CN-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Sunday evidence-scope check under the existing folded NSCLC case",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Existing scoped regulatory notice.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-NSCLC-REGULATOR",
+      "published_at": "2025-02-19",
+      "publisher": "China NMPA",
+      "retrieved_at": "2026-12-20T15:03:32.037926+00:00",
+      "role": "REGULATOR",
+      "sha256": "06b5519b3fa574ec2389005020e1a207144f384ff179fd4a9fd13dd224fc72f5",
+      "url": "https://english.nmpa.gov.cn/2025-02/19/c_1073547.htm"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Study record checked for trial population and scope.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-NSCLC-REGISTRY",
+      "published_at": null,
+      "publisher": "ClinicalTrials.gov",
+      "retrieved_at": "2026-12-20T15:03:30.750960+00:00",
+      "role": "REGISTRY",
+      "sha256": "be1003da40dd19c79a813dc37f4a8389068fb526554686f4a76a495118f9f0cd",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT05499390"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "Published correction index targeted for direct reread.",
+      "direct_fetch_outcome": "ValueError",
+      "http_status": 203,
+      "id": "SRC-NSCLC-CORR",
+      "published_at": null,
+      "publisher": "PubMed",
+      "retrieved_at": "2026-12-20T15:03:30.457834+00:00",
+      "role": "CORRECTION_INDEX",
+      "sha256": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42805208/"
+    }
+  ],
+  "started_at": "2026-12-20T15:03:27.428881+00:00",
+  "unknowns": [
+    "Original correction scope and separate adjudication of newly located regulatory material."
+  ],
+  "visibility": "PUBLIC"
+}

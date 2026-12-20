@@ -1,0 +1,119 @@
+{
+  "alternative_explanations": [
+    "Supplier dispatch can precede grid connection and buyer signoff by separate intervals."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-BESS-SODIUM-001",
+  "case_slug": "sodium-ion-bess",
+  "completed_at": "2026-12-20T15:06:15.676941+00:00",
+  "conclusion": "The directly checked sources preserve the difference between named supplier-reported evidence and an exact CATL acceptance case.",
+  "counterevidence": [
+    "Earlier planned dates and reported shipment describe separate milestones. The December 17 award does not identify Renqiu."
+  ],
+  "falsification_conditions": [
+    "An independently attributable commissioning or acceptance record with site, subsystem and date would reopen the case."
+  ],
+  "findings": [
+    "The owner tender and shipment reporting are available. Neither of the additional routes supplied an owner-issued acceptance or measured continued operation."
+  ],
+  "limitations": "The original shipment and award statements were not located in the bounded search.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-09/sodium-ion-bess/se-review-20261209-se-bess-sodium-001-01.json"
+  ],
+  "queries": [
+    "Renqiu December commissioning and buyer acceptance before December 20",
+    "December 17 award project identity and original issuer or procurement disclosure"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261220-SE-BESS-SODIUM-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named sodium-ion operation and exact Renqiu commissioning and customer acceptance",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Operator scope at Qianjiang.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-DATANG",
+      "published_at": null,
+      "publisher": "China Datang",
+      "retrieved_at": "2026-12-20T15:03:30.369831+00:00",
+      "role": "OPERATOR",
+      "sha256": "3b5a1018567df283cfadd96e9854f7c4b17b4f8f64f4742bf2094c2a249a476d",
+      "url": "https://www.china-cdt.com/dtwz/xwzx/ztzl/20j4zqh/djt/2025/11/I1441424361746595840.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Reported sodium subsystem commissioning at Heze.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-BENAN",
+      "published_at": null,
+      "publisher": "BENAN Energy",
+      "retrieved_at": "2026-12-20T15:03:29.913128+00:00",
+      "role": "SUPPLIER",
+      "sha256": "9bdc042c17d2d2bdc7e1bfc384a9bd98a33c8dc85ba8db8c9ee3d49852ae7c9f",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Product announcement and expectations.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL",
+      "published_at": "2026-06-22",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-20T15:03:28.045783+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Renqiu transmission works tender sets a planned date.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-OWNER-TENDER",
+      "published_at": "2026-11-18",
+      "publisher": "Beijing Public Resources Trading Service",
+      "retrieved_at": "2026-12-20T15:03:29.061636+00:00",
+      "role": "PROCUREMENT",
+      "sha256": "7d8d9e37680c257b5762f45c3524d1b3470220be9bf271cd48cd5642a8a53335",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20261118/5792127.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Reports CATL shipment and delivery-stage statement.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-RENQIU",
+      "published_at": "2026-12-10",
+      "publisher": "China Securities Journal",
+      "retrieved_at": "2026-12-20T15:03:31.317072+00:00",
+      "role": "ATTRIBUTED_REPORT",
+      "sha256": "5861e24c43df1160f508eab49ca41860951227b2747940bf4030c9de0c420683",
+      "url": "https://www.cs.com.cn/ssgs/01/2026/12/10/detail_2026121010058104.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Reports a separate project award with the location and chemistry share unspecified.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-AWARD",
+      "published_at": "2026-12-17",
+      "publisher": "Securities Times",
+      "retrieved_at": "2026-12-20T15:03:30.500195+00:00",
+      "role": "ATTRIBUTED_REPORT",
+      "sha256": "a302d8b45d691745b3c479da3e2dbef0c527c17f6c538f92bc3941ea3e535db6",
+      "url": "https://www.stcn.com/article/detail/4384793.html"
+    }
+  ],
+  "started_at": "2026-12-20T15:03:27.428881+00:00",
+  "unknowns": [
+    "Buyer or grid-operator acceptance, exact product configuration and a documented operating period."
+  ],
+  "visibility": "PUBLIC"
+}
