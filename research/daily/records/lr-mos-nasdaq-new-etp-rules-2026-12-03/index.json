@@ -1,0 +1,22 @@
+{
+  "event_at": null,
+  "id": "lr-mos-nasdaq-new-etp-rules-2026-12-03",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-20T15:03:31.074786+00:00",
+  "limitations": "The notice concerns specified newly listed products. The registered MOS-SE-235-001 gate still requires a qualified first-session execution in QQQ or IBIT.",
+  "observed_at": "2026-12-20T15:04:56.614203+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:31.074786+00:00",
+      "role": "PRIMARY",
+      "sha256": "2e170fc266d4007a531bd8054916f73747a2967e2893b9d1f311e3e553ed1fac",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-76"
+    }
+  ],
+  "summary": "Nasdaq Trader Alert 2026-76, dated December 3, 2026, describes how newly Nasdaq-listed exchange-traded products without an Initial ETP Open enter a New Issue Halt and generally remain halted through 8:55 a.m. Eastern on launch day. The procedure reinforces the need to distinguish an eligible symbol and session from an actual execution receipt.",
+  "supersedes": null,
+  "title": "Nasdaq documents the launch procedure for certain newly listed ETPs under 23/5",
+  "visibility": "PUBLIC"
+}

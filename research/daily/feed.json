@@ -2,6 +2,30 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2026-12-20",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-20T15:04:56.621254+00:00",
+      "sha256": "647924285c5850d671f9977736580bbc2f605717cb9e78478350b0e4a4dc175d",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-20/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-mos-nasdaq-new-etp-rules-2026-12-03",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-20T15:04:56.614203+00:00",
+      "sha256": "e2c9fb8887af97bd9476ab94cf23ffbdd804199ad9a3f1faae4c64eaaf460db4",
+      "url": "https://structurevidence.org/research/daily/records/lr-mos-nasdaq-new-etp-rules-2026-12-03/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-800v-vertiv-portfolio-announcement-2026-11-17",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-20T15:04:56.612446+00:00",
+      "sha256": "b8b43b6664984ed1e0d8fd5b007c6376cddef3dd92d53543a500208b5ed3d9c3",
+      "url": "https://structurevidence.org/research/daily/records/lr-800v-vertiv-portfolio-announcement-2026-11-17/"
+    },
+    {
+      "event_at": null,
       "id": "lr-coverage-2026-12-18",
       "kind": "OPERATIONAL_STATUS",
       "observed_at": "2026-12-18T15:07:08.481337+00:00",

@@ -1,0 +1,73 @@
+{
+  "event_at": null,
+  "id": "lr-coverage-2026-12-20",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-20T15:03:31.074786+00:00",
+  "limitations": "The reviewed documents do not advance the accepted case states, instrument-level T0, or statistical conclusions. Scope-specific clinical review follows its separate approval process.",
+  "observed_at": "2026-12-20T15:04:56.621254+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:30.732863+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "09c1b18dbfea7f9241461921c4fa3abdc4d6867cf9a21348a7acaf72d4f48779",
+      "url": "https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:31.074786+00:00",
+      "role": "PRIMARY",
+      "sha256": "2e170fc266d4007a531bd8054916f73747a2967e2893b9d1f311e3e553ed1fac",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-76"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:28.045783+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:29.913128+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "9bdc042c17d2d2bdc7e1bfc384a9bd98a33c8dc85ba8db8c9ee3d49852ae7c9f",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:29.168334+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [
+        "https://structurevidence.org/cases/publication-status-v0.1.json"
+      ],
+      "retrieved_at": "2026-12-20T15:03:29.653440+00:00",
+      "role": "DEPENDENT",
+      "sha256": "0fcc110377b529376b448465f57c1bc291dc825334f9312af2162545fe067796",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/activation-projection-v0.2.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:29.580902+00:00",
+      "role": "PRIMARY",
+      "sha256": "f6a13fad38b77262a3b7d48b4415f7c394d6888feea435be3423ed63cc605dda",
+      "url": "https://structurevidence.org/research/value-migration/"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-20T15:03:29.814574+00:00",
+      "role": "PRIMARY",
+      "sha256": "00572171f71529a8c5b1b08f35f929762744e5f0ae45a4cd8b670beb80195840",
+      "url": "https://structurevidence.org/research/market-value-reconstruction/daily/2026-12-20.json"
+    }
+  ],
+  "summary": "Two dated documents clarify 800 VDC vendor scope and Nasdaq launch procedures for certain new exchange-traded products. Independent field measurements and the first eligible QQQ or IBIT Nasdaq execution remain open. The sodium-ion review retains separate supplier and manufacturer scopes. Anthropic has a published first phase and a pending activation overlay. SE-VMR-001 remains proposed. The separate SE-MVR-001 capture reported partial source availability.",
+  "supersedes": null,
+  "title": "December 20 research coverage and evidence boundaries",
+  "visibility": "PUBLIC"
+}
