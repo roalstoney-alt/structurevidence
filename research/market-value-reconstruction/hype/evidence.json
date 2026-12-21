@@ -1788,6 +1788,43 @@
       "label": "2026-12-20 UTC · verified capture receipt",
       "reverified_ids": [],
       "status": "DAILY_PUBLIC_SAFE"
+    },
+    {
+      "captured_at": "2026-12-21T00:01:19.648459+00:00",
+      "daily_path": "../daily/2026-12-21.json",
+      "daily_status": {
+        "numeric_status": "VALUES_WITHHELD_OR_UNAVAILABLE",
+        "numerical": [],
+        "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+        "receipt_counts": {
+          "changed": 0,
+          "disagreements": 0,
+          "new_scoped": 2,
+          "repeated": 0,
+          "stale": 0,
+          "unchanged": 0,
+          "unknown": 7
+        },
+        "risk": "NO_CHANGE_QUALIFIED",
+        "slots": {
+          "HYPE-M01": "OBSERVED",
+          "HYPE-M02": "UNKNOWN",
+          "HYPE-M03": "OBSERVED",
+          "HYPE-M04": "OBSERVED",
+          "HYPE-M05": "OBSERVED",
+          "HYPE-M06": "OBSERVED"
+        },
+        "thresholds": {
+          "HYPE-T01": "NOT_COMPUTABLE",
+          "HYPE-T02": "NOT_COMPUTABLE"
+        }
+      },
+      "evidence_ids": [],
+      "id": "daily-2026-12-21",
+      "intended_cutoff": "2026-12-21T00:00:00+00:00",
+      "label": "2026-12-21 UTC · verified capture receipt",
+      "reverified_ids": [],
+      "status": "DAILY_PUBLIC_SAFE"
     }
   ],
   "thresholds": [
