@@ -1,0 +1,256 @@
+{
+  "schema": "se-mvr-decision-evidence-brief-v0.1-proposed",
+  "record_id": "SE-MVR-001-DEC-20261222-01",
+  "version": "v0.1-research-review",
+  "observation_date_utc": "2026-12-22",
+  "source_cutoff": "2026-12-22T00:00:00Z",
+  "public_daily_receipt": {
+    "url": "https://structurevidence.org/research/market-value-reconstruction/daily/2026-12-22.json",
+    "git_blob_sha": "a18a5663659a50d13bcf7b684f77cef25dc6d9e2",
+    "main": "954a8c331ad55eb936c5641f6343f8bc70cbda40",
+    "live_semantic_match": true,
+    "eth_block": 26682130,
+    "canonical_status_unchanged": true
+  },
+  "prospective_eligibility": "NO_LATE_ACQUISITION",
+  "registered_event_status": "NO_REGISTERED_CROSSING; THRESHOLDS_NOT_COMPUTABLE",
+  "records": [
+    {
+      "asset_id": "HYPE",
+      "claim_id": "HYPE-CLAIM",
+      "evidence_id": "MVR-20261222-HYPE-01",
+      "metric_ids": [
+        "HYPE-M02",
+        "HYPE-M03",
+        "HYPE-M05"
+      ],
+      "status": "SOURCE_DEFINITION_CONFLICT",
+      "source_urls": [
+        "https://hyperliquid.gitbook.io/hyperliquid-docs/trading/fees",
+        "https://t.me/s/hyperliquid_announcements/505",
+        "https://tokenomist.ai/hyperliquid/buyback",
+        "https://app.blockworks.com/projects/hyperliquid/token-unlocks",
+        "https://defillama.com/unlocks/hyperliquid",
+        "https://www.faro.io/data/hype"
+      ],
+      "source_role": "PROTOCOL_DOCUMENTATION_AND_SECONDARY_DATA_PROVIDERS",
+      "effective_at": null,
+      "first_acquired_date": "2026-12-22",
+      "decision_constraint": "Fee allocation and executed burn versus actually transferable releases; modeled schedule does not establish release",
+      "missing_condition": "Matched-period AF acquired/burned and transfers or newly claimable/claimed/unstaked actual receipts with same float scope; reconcile provider definitions",
+      "counterevidence": "Official documentation supports burn and deployer fee share; vendor scheduled release and no listed upcoming release conflict",
+      "ablation": "Remove actual release evidence and capture-to-net-float claim cannot be established; removing price level does not resolve release definition",
+      "next_observable": "Reconcile contributor wallet and native fund receipts with identical windows, not price or estimated schedule alone",
+      "value": null,
+      "stable_citation_url_if_released": "https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-22-constraints/#hype"
+    },
+    {
+      "asset_id": "SKY",
+      "claim_id": "SKY-CLAIM",
+      "evidence_id": "MVR-20261222-SKY-01",
+      "metric_ids": [
+        "SKY-M01",
+        "SKY-M02",
+        "SKY-M03",
+        "SKY-M05",
+        "SKY-M06"
+      ],
+      "status": "PUBLIC_INDEX_RECONCILED_NOT_PINNED",
+      "source_urls": [
+        "https://eth.blockscout.com/api/v2/addresses/0xD00e0079B8CAB524F3fa20EA879a7736E512a5Fc/token-transfers?type=ERC-20&token=0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
+        "https://eth.blockscout.com/api/v2/addresses/0xD00e0079B8CAB524F3fa20EA879a7736E512a5Fc/token-balances",
+        "https://etherscan.io/tx/0x3cbcbb0f2790aaca697a7bbc3f10a1b847da2c095be0b87dbfab72b740b32672",
+        "https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-18/",
+        "https://usdd.io/smart-allocator"
+      ],
+      "source_role": "SAME_CHAIN_INDEX_AND_PRIOR_RESEARCH",
+      "effective_at": null,
+      "first_acquired_date": "2026-12-22",
+      "same_index_not_independent": true,
+      "index_snapshot": {
+        "address": "0xD00e0079B8CAB524F3fa20EA879a7736E512a5Fc",
+        "token": "0xa3931d71877C0E7a3148CB7Eb4463524FEc27fbD",
+        "decimals": 18,
+        "transfer_count": 18,
+        "next_page": null,
+        "net_balance_base_units": "312569890419234393184575215",
+        "reported_balance_base_units": "312569890419234393184575215",
+        "last_transfer_utc": "2026-12-15T12:08:59Z",
+        "last_transfer_tx": "0x3cbcbb0f2790aaca697a7bbc3f10a1b847da2c095be0b87dbfab72b740b32672",
+        "last_transfer_base_units": "267892691947704947092971586",
+        "prior_dec09_mint_base_units": "44677198471529446091603629",
+        "nov06_burn_base_units": "605938119513289031589471957",
+        "index_status_code": 200,
+        "transfer_rows": [
+          {
+            "timestamp": "2026-12-15T12:08:59.000000Z",
+            "block": 26635607,
+            "tx": "0x3cbcbb0f2790aaca697a7bbc3f10a1b847da2c095be0b87dbfab72b740b32672",
+            "amount_base_units": "267892691947704947092971586",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-12-09T06:42:35.000000Z",
+            "block": 26590915,
+            "tx": "0xca6dbe7a44a85f795a6e5f2ab0d1e65d108a73e3e803903528f08a0021885268",
+            "amount_base_units": "44677198471529446091603629",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-11-06T15:58:11.000000Z",
+            "block": 26356855,
+            "tx": "0x945a07e49d8bfc0cf01a90fcdb6ab379334bee8194ed690bc134c6165e530768",
+            "amount_base_units": "157674596357284269934033037",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-11-06T15:55:35.000000Z",
+            "block": 26356842,
+            "tx": "0xc2b50faa891d1407e2f930f913956aa297b5a7f1286cbc60d749de81aabffca2",
+            "amount_base_units": "268958057402405815899576917",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-11-06T15:48:11.000000Z",
+            "block": 26356805,
+            "tx": "0x6617d4327e5837d217286abd1c2a9e7d7f90eae84f718407fb3e141e0619461b",
+            "amount_base_units": "179305465753598945755862003",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-10-28T06:33:11.000000Z",
+            "block": 26289454,
+            "tx": "0x5f10161652d5e6c3108a94e71cd8445f619419c95a5409b305d64d83f9eee212",
+            "amount_base_units": "44869375725286676064336261",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-05-18T06:35:35.000000Z",
+            "block": 25120333,
+            "tx": "0x54b716d32b1d2fd88aec460c7f336e705f6db9dabad8b2240287aa43bcdf4938",
+            "amount_base_units": "5162911603083791761951017",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-05-18T06:32:35.000000Z",
+            "block": 25120318,
+            "tx": "0x31a07e89526f1ab380b6ca30b35a1e6a0d26d0987887102f68dfd2aa4ee159de",
+            "amount_base_units": "364644887866521032763312211",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-05-09T12:36:35.000000Z",
+            "block": 25057565,
+            "tx": "0x463cf6bbad0591c69483caed106791e701fbe5210fbe3410c73d6afdfc9f2e32",
+            "amount_base_units": "91248512398590222261555689",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-05-08T08:21:59.000000Z",
+            "block": 25049111,
+            "tx": "0xd06d1b6701d9435b0845db94aaddaed941f6869cfa0ee873168fb3a055a950de",
+            "amount_base_units": "31940670948723627441964531",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-04-20T15:48:23.000000Z",
+            "block": 24922106,
+            "tx": "0x99032dcc1a9facc28e55141304c7fe5e72ed8db527d3fe9d04220afb04c7ec76",
+            "amount_base_units": "45709110850927848404617341",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-04-20T15:17:35.000000Z",
+            "block": 24921953,
+            "tx": "0xc1660f1e63ab9aceff3d3f880fa06844615dbda3949c1d534fbbe40fed3b207b",
+            "amount_base_units": "45709209458733093376687471",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-03-05T06:36:59.000000Z",
+            "block": 24589516,
+            "tx": "0x69dfad21df39176c74df12b06e488e824e8be495eba1190e4e4b08c8cf87a193",
+            "amount_base_units": "28064498003489904976344965",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-03-03T12:34:35.000000Z",
+            "block": 24576962,
+            "tx": "0x135227e3db1f988bf00305ed5216e672718f1eaa51e944bf7402f44ac4676933",
+            "amount_base_units": "82680164196243694734265639",
+            "direction": "in"
+          },
+          {
+            "timestamp": "2026-01-13T13:36:11.000000Z",
+            "block": 24226132,
+            "tx": "0x597ece897d9b92cb531657b65d8a41ad3122349096eac377a9b2805bbc5be0a7",
+            "amount_base_units": "18470280368016734793059894",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-01-13T12:13:47.000000Z",
+            "block": 24225722,
+            "tx": "0x9c02cc57a77b5a6d0a329a5d949ae5aa9a00ce4d8671fd1031daffb054ccf55e",
+            "amount_base_units": "27705590906451853897239815",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-01-13T12:09:47.000000Z",
+            "block": 24225702,
+            "tx": "0xd48d84b855b7c1f63c2684c66d203721581b11126c9ea89fa9df48ba910ab189",
+            "amount_base_units": "4617599862685146444899016",
+            "direction": "out"
+          },
+          {
+            "timestamp": "2026-01-13T11:31:11.000000Z",
+            "block": 24225511,
+            "tx": "0x83b3f6d80693e375d3e75b196db8e6b2643213a6d82dc1f3d67dc1e87c32de90",
+            "amount_base_units": "189277641668738110630917703",
+            "direction": "in"
+          }
+        ]
+      },
+      "decision_constraint": "Demand concentration and reversibility; retained deposits do not imply net earnings or holder capture",
+      "missing_condition": "Block-pinned balance and exact T+7/T+30, executable PSM liquidity, matched marginal yield minus deposit cost and attributable executed value capture",
+      "counterevidence": "No post-Dec15 transfer in bounded index; that index is not independent and lacks effective block on current balance; historical withdrawals demonstrate possible reversibility, not future exit",
+      "ablation": "Remove address-level movement and aggregate issuer supply cannot identify retention or concentration; remove net-income evidence and no holder benefit conclusion follows",
+      "next_observable": "T+7 = 2026-12-22T12:08:59Z (not matured at research time); recheck exact balance at common block and full flows",
+      "value": "312569890.419234393184575215",
+      "unit": "sUSDS shares",
+      "stable_citation_url_if_released": "https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-22-constraints/#sky"
+    },
+    {
+      "asset_id": "SYRUP",
+      "claim_id": "SYRUP-CLAIM",
+      "evidence_id": "MVR-20261222-SYRUP-01",
+      "metric_ids": [
+        "SYRUP-M01",
+        "SYRUP-M02",
+        "SYRUP-M03",
+        "SYRUP-M05",
+        "SYRUP-M06"
+      ],
+      "status": "ISSUER_DISCLOSURE_CONDITIONAL",
+      "source_urls": [
+        "https://maple.finance/transparency/products/syrupusdc",
+        "https://maple.finance/transparency/financials",
+        "https://maple.finance/transparency",
+        "https://governance.aave.com/t/syrup-usdc-syrupusdc-on-aave-arc-assessments/25729"
+      ],
+      "source_role": "ISSUER_DECLARED_AND_SEPARATE_RISK_ASSESSMENT",
+      "effective_at": null,
+      "first_acquired_date": "2026-12-22",
+      "decision_constraint": "Liquidity labelled instant is dependent on third-party pool withdrawals and DEX depth; collateralization and zero queue do not establish stressed executability",
+      "missing_condition": "Same product/date deposit denominator, withdrawable balances and utilization/depth across actual Aave v3 and DEX positions; queue flow; loan concentration and net realized revenue / buybacks",
+      "counterevidence": "Issuer reported zero pending requests with dated queue observation; this does not independently validate stress exits; Aave Arc assessment is separate from Aave v3 pool liquidity",
+      "ablation": "Remove third-party dependency and reported instant liquidity may be mistaken for cash; remove demand/queue data and current stress cannot be established",
+      "next_observable": "Position-level same-cutoff liquidity and redemption queue bridge; reconcile AUM versus product deposit denominator",
+      "value": null,
+      "stable_citation_url_if_released": "https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-22-constraints/#syrup"
+    }
+  ],
+  "no_trading_signal": true,
+  "source_hash_policy": "Public-index rows are extracted records, not raw response bytes; hashes of original web responses unavailable; no underlying RPC re-execution. No third-party price or vendor dataset redistributed.",
+  "publication_state": "SUPPLEMENTAL_RESEARCH_NO_STATE_CHANGE",
+  "stable_citation_url_if_released": "https://structurevidence.org/research/market-value-reconstruction/reviews/2026-12-22-constraints/"
+}
