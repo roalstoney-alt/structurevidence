@@ -1973,6 +1973,58 @@
       "label": "2026-12-21 UTC · verified capture receipt",
       "reverified_ids": [],
       "status": "DAILY_PUBLIC_SAFE"
+    },
+    {
+      "captured_at": "2026-12-22T00:01:20.328189+00:00",
+      "daily_path": "../daily/2026-12-22.json",
+      "daily_status": {
+        "numeric_status": "PUBLIC_LEDGER_FACTS",
+        "numerical": [
+          {
+            "absolute_change": "0.000000000000000000",
+            "effective_at": "2026-12-21T23:44:23+00:00",
+            "eth_block": 26682130,
+            "eth_block_hash": "0x60f4e80aaee6c6d5949395f4e252586bb466048ec6ab269e77b38a3aa673f34d",
+            "first_acquired_at": "2026-12-22T00:01:19.275309+00:00",
+            "measure": "ethereum_total_supply",
+            "metric_id": "SYRUP-M04",
+            "previous_value": "1267875000.000000001042240000",
+            "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+            "scope_id": "SYRUP-ETH",
+            "unit": "SYRUP",
+            "value": "1267875000.000000001042240000"
+          }
+        ],
+        "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+        "receipt_counts": {
+          "changed": 2,
+          "disagreements": 0,
+          "new_scoped": 0,
+          "repeated": 0,
+          "stale": 1,
+          "unchanged": 2,
+          "unknown": 0
+        },
+        "risk": "NO_CHANGE_QUALIFIED",
+        "slots": {
+          "SYRUP-M01": "OBSERVED",
+          "SYRUP-M02": "UNKNOWN",
+          "SYRUP-M03": "STALE",
+          "SYRUP-M04": "OBSERVED",
+          "SYRUP-M05": "UNKNOWN",
+          "SYRUP-M06": "OBSERVED"
+        },
+        "thresholds": {
+          "SYRUP-T01": "NOT_COMPUTABLE",
+          "SYRUP-T02": "NOT_COMPUTABLE"
+        }
+      },
+      "evidence_ids": [],
+      "id": "daily-2026-12-22",
+      "intended_cutoff": "2026-12-22T00:00:00+00:00",
+      "label": "2026-12-22 UTC · verified capture receipt",
+      "reverified_ids": [],
+      "status": "DAILY_PUBLIC_SAFE"
     }
   ],
   "thresholds": [
