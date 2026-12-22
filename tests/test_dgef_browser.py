@@ -8,7 +8,7 @@ import csv
 import io
 import json
 from urllib.parse import urlparse, parse_qs
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -72,7 +72,7 @@ def check_page(browser, base, *, mobile):
     page.locator('[data-asset="SKY"]').click()
     assert DATA["records"][1]["value"] in page.locator("#value-exact").inner_text()
     page.locator("#copy-cite").click()
-    assert "Copied" in page.locator("#action-status").inner_text()
+    expect(page.locator("#action-status")).to_contain_text("Copied to clipboard.", timeout=5000)
     assert DATA["records"][1]["evidence_id"] in page.evaluate("navigator.clipboard.readText()")
     full = json.loads(download(page, "#download-json"))
     assert full == DATA
@@ -97,6 +97,7 @@ def check_page(browser, base, *, mobile):
     # Do not open the external mail client or send a test enquiry.
     assert download(page, "#download-enquiry") == draft
     page.locator("#copy-enquiry").click()
+    expect(page.locator("#enquiry-status")).to_contain_text("Copied to clipboard.", timeout=5000)
     assert page.evaluate("navigator.clipboard.readText()") == draft
     page.keyboard.press("Escape")
     assert not page.locator("#subscribe-dialog").is_visible()
