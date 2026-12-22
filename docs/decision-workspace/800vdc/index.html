@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; font-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="Anonymous 800V DC decision workspace: use public evidence to identify the next verification step without sharing company data.">
+<link rel="canonical" href="https://structurevidence.org/decision-workspace/800vdc/">
+<title>StructEvidence | 800V DC Decision Workspace</title>
+<style>
+:root{--ink:#172b38;--muted:#536774;--accent:#087f76;--accent-bg:#e8f5f1;--line:#dae1df;--page:#f3f5f2;--paper:#fff;--amber:#986219;--amber-bg:#fff6e3;--navy:#132b39;--radius:14px;--shadow:0 3px 16px #152f3c07}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;color:var(--ink);background:var(--page);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Microsoft YaHei","PingFang SC",Arial,sans-serif;font-size:14px;line-height:1.6}
+button,select{font:inherit;color:inherit}button{cursor:pointer}button:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #50b9aa;outline-offset:3px}a{color:var(--accent);text-underline-offset:3px;overflow-wrap:anywhere}button{border:1px solid var(--line);border-radius:9px;padding:8px 12px;background:#fff;font-weight:650}button:hover{border-color:var(--accent);color:var(--accent)}button.primary{background:var(--accent);border-color:var(--accent);color:white}button.primary:hover{background:#066961}button.small{font-size:12px;padding:6px 9px}button[aria-pressed="true"]{background:var(--accent-bg);border-color:var(--accent);color:var(--accent)}
+header{background:var(--navy);color:white;display:flex;align-items:center;justify-content:space-between;gap:16px;padding:15px max(24px,calc((100vw - 1280px)/2));flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:11px;font-size:17px;font-weight:750;letter-spacing:-.3px;white-space:nowrap}.brand-mark{display:grid;place-items:center;background:#70cabb;color:#12323c;width:34px;height:34px;border-radius:8px;font-size:14px;font-weight:800}.header-right{display:flex;align-items:center;gap:11px;flex-wrap:wrap}.header-right button{border-color:#52656f;background:transparent;color:white}.header-right button:hover{border-color:#8fdfd1}.mode{color:#a9d8ce;font-size:12px}.wrap{max-width:1328px;padding:25px 24px 40px;margin:auto}
+.hero{display:grid;grid-template-columns:1fr minmax(260px,355px);gap:22px;align-items:start;margin-bottom:20px}.eyebrow{font-size:11px;letter-spacing:.9px;color:var(--accent);font-weight:780;text-transform:uppercase}.hero h1{font-size:clamp(27px,3.2vw,42px);line-height:1.16;letter-spacing:-.9px;margin:6px 0 9px;font-weight:760}.hero p{max-width:770px;margin:0;color:var(--muted);font-size:15px}.snapshot{padding:15px 17px;background:#e9eeeb;border:1px solid #d3ddda;border-radius:var(--radius);font-size:12px}.snapshot strong{display:block;color:var(--ink);font-size:14px;margin:3px 0}.snapshot a{font-weight:650}.privacy{border-left:3px solid var(--accent);padding:10px 14px;background:var(--accent-bg);color:#28574f;margin:0 0 16px;border-radius:0 8px 8px 0;font-size:13px}
+.layout{display:grid;grid-template-columns: minmax(282px,326px) minmax(0,1fr);gap:18px;align-items:start}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:19px;box-shadow:var(--shadow);min-width:0}.left{position:sticky;top:12px}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:12px}.section-head h2,h2{font-size:19px;line-height:1.3;font-weight:740;margin:0;letter-spacing:-.25px}.section-head p,p{margin:0}.muted{color:var(--muted);font-size:12px}.scenarios{display:flex;gap:6px;flex-wrap:wrap;margin:9px 0 14px}.scenarios button{font-size:12px;padding:7px 9px}.field{margin:0 0 12px}.field label{display:block;font-size:13px;font-weight:680;margin:0 0 4px}.field select{width:100%;border:1px solid #c7d3d1;border-radius:8px;background:#fbfcfa;padding:9px 10px;min-height:42px}.field select:disabled{opacity:.54;cursor:not-allowed}.field .muted{margin:4px 0 0;font-size:11px}.scope{font-size:12px;color:var(--muted);margin-bottom:12px}.scope strong{color:var(--ink)}.row-buttons{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}
+.main{display:grid;gap:15px;min-width:0}.outcome{background:#fff;position:relative;border-top:4px solid var(--accent)}.outcome .summary{font-size:22px;font-weight:740;line-height:1.35;margin:6px 0 7px;letter-spacing:-.2px}.status{display:inline-flex;align-items:center;gap:5px;font-size:11px;font-weight:750;border:1px solid #cddbd7;background:#eff4f1;color:#48635c;border-radius:40px;padding:4px 9px;white-space:normal;line-height:1.35}.status.good{background:var(--accent-bg);border-color:#b7ded4;color:#09675a}.status.open{background:var(--amber-bg);border-color:#eed8a6;color:var(--amber)}.outcome-body{font-size:14px;color:var(--muted);max-width:740px;margin-bottom:13px}.two{display:grid;grid-template-columns:1fr 1fr;gap:11px;margin:12px 0}.mini{background:#f7f9f7;border:1px solid #e3e9e5;border-radius:10px;padding:12px 13px}.mini b{display:block;font-size:12px;color:var(--accent);margin-bottom:4px}.mini p{font-size:13px}.mini.limit b{color:var(--amber)}.meta{font-size:11px;color:var(--muted);margin-top:8px}
+.next{background:var(--navy);color:#fff;border-color:var(--navy);padding:20px}.next .eyebrow{color:#83d6c7}.next h2{margin:6px 0 8px;font-size:22px;line-height:1.35}.next p{color:#c9dbe0}.next .next-info{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}.next .detail{background:#203b49;border:1px solid #3b5561;border-radius:9px;padding:12px;color:#eef8f6;min-width:0}.next .detail b{display:block;color:#a3dace;font-size:11px;margin-bottom:5px}.next .detail span{display:block;font-size:13px;line-height:1.5}.next .linkline{margin-top:12px;display:flex;flex-wrap:wrap;gap:7px}.next .linkline a{color:#a1e1d4;font-size:12px}
+.path{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:11px 0 4px}.step{border:1px solid var(--line);border-radius:10px;padding:12px;position:relative;background:#f8faf8}.step.active{border:2px solid var(--accent);background:var(--accent-bg);padding:11px}.step h3{font-size:13px;margin:0 0 4px;line-height:1.4}.step p{font-size:12px;color:var(--muted)}.step .sub{color:var(--accent);font-size:11px;font-weight:700;display:block;margin-top:6px}.gate-list{display:grid;gap:9px}.gate{border:1px solid var(--line);border-radius:10px;overflow:hidden}.gate.top{border:1.5px solid #adccc5}.gate summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:8px;cursor:pointer;padding:11px 12px;background:#fafbf9}.gate summary::-webkit-details-marker{display:none}.gate summary::after{content:"+";font-size:19px;color:var(--muted);grid-column:2;grid-row:1/3;align-self:center;margin-left:7px}.gate[open] summary::after{content:"−"}.gate-summary{min-width:0}.gate h3{font-size:14px;margin:0;line-height:1.4}.gate .why{font-size:12px;color:var(--muted);margin-top:3px}.gate .tag{grid-column:1;grid-row:2}.gate-body{padding:13px;border-top:1px solid var(--line);font-size:13px;display:grid;gap:8px}.gate-body b{color:var(--ink);font-size:12px}.gate-body .check{padding:10px;border-radius:8px;background:#f4f7f5;display:grid;gap:4px}.gate-body select{width:100%;border:1px solid #c8d6d0;border-radius:7px;background:#fff;padding:8px}.gate-body .references{font-size:11px;display:flex;gap:10px;flex-wrap:wrap}.gate-body .references a{font-weight:650}.gate-body .availability{font-size:11px;color:var(--muted)}
+.tabs{display:flex;gap:5px;flex-wrap:wrap;margin-top:10px;border-bottom:1px solid var(--line);padding-bottom:8px}.tabs button{font-size:12px}.evidence-list{display:grid;gap:9px;margin-top:12px}.ev{border:1px solid var(--line);border-radius:10px;padding:12px}.ev .subhead{display:flex;justify-content:space-between;gap:7px;align-items:start;flex-wrap:wrap}.ev h3{font-size:15px;margin:0;line-height:1.4}.ev p{font-size:13px;margin:7px 0}.ev p strong{font-size:12px}.ev a{font-size:12px}.ev .id{display:block;font-family:ui-monospace,Consolas,monospace;font-size:10px;color:var(--muted);overflow-wrap:anywhere;margin:5px 0}.timeline{border-left:2px solid #c3d9d1;margin:10px 0 0 5px;padding-left:15px;display:grid;gap:13px}.event{position:relative}.event:before{content:"";position:absolute;left:-21px;top:5px;width:10px;height:10px;background:var(--accent);border:2px solid white;box-shadow:0 0 0 1px #c3d9d1;border-radius:50%}.event time{font-size:11px;color:var(--muted);font-weight:650}.event h3{font-size:14px;margin:1px 0 3px}.event p{font-size:13px}.table-wrap{overflow:auto}table{width:100%;border-collapse:collapse;font-size:12px;margin-top:10px}th,td{text-align:left;vertical-align:top;padding:9px;border-bottom:1px solid var(--line)}th{font-size:11px;color:var(--muted)}td:first-child{font-weight:650;min-width:110px}.footer{margin:20px 0 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}.sr-only{position:absolute;width:1px;height:1px;clip:rect(0,0,0,0);overflow:hidden;white-space:nowrap}.rule-note{font-size:12px;color:var(--muted);margin-top:10px}.download-note{font-size:12px;color:var(--muted)}.alert{color:var(--amber);font-size:12px;margin-top:8px}.empty-state{border:1px dashed var(--line);border-radius:9px;padding:16px;background:#f8faf8;color:var(--muted);font-size:13px}#toast{min-height:22px;color:var(--accent);font-size:12px}.detail a{color:inherit}
+@media(max-width:900px){.layout{grid-template-columns:1fr}.left{position:static}.hero{grid-template-columns:1fr}.context-fields{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.wrap{padding:19px 15px 30px}}@media(max-width:550px){header{padding:12px 15px}.header-right{gap:6px}.mode{display:none}.hero h1{font-size:28px}.context-fields,.two,.next .next-info,.path{grid-template-columns:1fr}.card{padding:15px}.outcome .summary{font-size:20px}.next h2{font-size:20px}.section-head h2{font-size:17px}.path .step{min-height:auto}}
+@media print{body{background:#fff;font-size:11px}.wrap{padding:0}.header-right,.scenarios,.row-buttons,.tabs,#toast,.gate-body select,button,.privacy,.footer,.left .scope{display:none!important}header{padding:10px;background:white;color:#000;border-bottom:2px solid #555}.brand-mark{border:1px solid #555;background:white}.layout{display:block}.left{position:static;margin-bottom:10px;box-shadow:none}.context-fields{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}.field{margin-bottom:4px}.card{box-shadow:none;break-inside:avoid}.next{background:white;color:#111;border:1px solid #555}.next p,.next .detail,.next .detail b,.next .eyebrow,.next .linkline a{color:#111;background:white}.next .detail{border:1px solid #bbb}.main{display:block}.main>.card{margin-bottom:9px}.hero{display:block}.hero h1{font-size:25px}.snapshot{margin:10px 0}.gate-list{display:block}.gate{margin-bottom:4px;break-inside:avoid}.gate summary::after{display:none}.status{background:#fff!important;border:1px solid #aaa!important;color:#111!important}a{color:#222}.gate-body{display:block}.gate-body>div{margin-bottom:4px}#evidenceCard{break-inside:auto}}
+header a{color:#d0e7e3;font-size:13px}.feedback-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0}.feedback-grid .field{margin:0}.feedback-grid select{width:100%}.feedback-grid label{display:block;font-weight:650;margin-bottom:4px}.feedback-note{padding:12px;background:var(--accent-bg);border-radius:9px;margin:10px 0;font-size:13px}.feedback-note[hidden]{display:none}.feedback-actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin-top:12px}.feedback-actions button:disabled{opacity:.5;cursor:not-allowed}.baseline{margin:0 0 18px}.baseline .feedback-grid{margin-bottom:0}.feedback-status{color:var(--muted);font-size:12px;margin-top:8px}@media(max-width:550px){.feedback-grid{grid-template-columns:1fr}.brand{white-space:normal;flex-wrap:wrap}}@media print{.baseline,#feedback,header a{display:none!important}}
+</style>
+</head>
+<body>
+<header><div class="brand"><span class="brand-mark">SE</span>StructEvidence <span style="color:#b7c7ce;font-size:12px;font-weight:500" id="brandSub"></span></div><div class="header-right"><a href="../" id="allWorkspaces">All workspaces</a><span class="mode" id="localMode"></span><button id="langBtn" type="button" aria-label="Switch language">English</button></div></header>
+<main class="wrap">
+<div class="hero"><div><div class="eyebrow">SE-DDE-001 / CML-PDRE-001</div><h1 id="title"></h1><p id="subtitle"></p></div><div class="snapshot"><span id="snapshotLabel"></span><strong id="snapshotState"></strong><span id="cutoff"></span><br><a href="https://structurevidence.org/cases/800vdc/current-assessment/" target="_blank" rel="noopener noreferrer" id="currentLink"></a> · <a href="https://structurevidence.org/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json" target="_blank" rel="noopener noreferrer" id="receiptLink"></a></div></div>
+<div class="privacy" id="privacy"></div>
+<noscript>This workspace needs JavaScript to calculate locally. No information is submitted. <a href="/cases/800vdc/">Read the public case instead.</a></noscript>
+<section class="card baseline" aria-labelledby="baselineTitle">
+ <div class="section-head"><h2 id="baselineTitle"></h2><span class="muted" id="baselineOptional"></span></div>
+ <p class="muted" id="baselineNote"></p>
+ <div class="feedback-grid" id="baselineFields"></div>
+ <div class="feedback-actions"><button type="button" id="saveBaseline"></button><span id="baselineStatus" class="feedback-status" aria-live="polite"></span></div>
+</section>
+<div class="layout">
+<aside class="card left" aria-labelledby="contextTitle">
+<div class="section-head"><h2 id="contextTitle"></h2><button class="small" id="reset" type="button"></button></div>
+<div id="contextIntro" class="muted"></div><div id="scenarios" class="scenarios"></div>
+<form id="contextForm" class="context-fields"></form>
+<div class="scope" id="scope"></div>
+<div class="row-buttons"><button class="primary" type="button" id="exportBrief"></button><button type="button" id="exportJson"></button><button type="button" id="print"></button></div>
+<div class="download-note" id="exportNote"></div><div id="toast" aria-live="polite"></div>
+</aside>
+<div class="main">
+<section class="card outcome" aria-live="polite" aria-atomic="true"><div class="section-head"><span class="eyebrow" id="decisionLabel"></span><span id="decisionBadge" class="status"></span></div><div class="summary" id="outcomeTitle"></div><p class="outcome-body" id="outcomeText"></p><div class="two"><div class="mini"><b id="supportLabel"></b><p id="support"></p></div><div class="mini limit"><b id="limitLabel"></b><p id="limit"></p></div></div><div id="contextEffect" class="meta"></div></section>
+<section class="card next" aria-live="polite"><div class="eyebrow" id="nextLabel"></div><h2 id="nextTitle"></h2><p id="nextWhy"></p><div id="nextInfo" class="next-info"></div><div class="linkline" id="nextLinks"></div></section>
+<section class="card"><div class="section-head"><h2 id="pathTitle"></h2><span class="muted" id="pathNote"></span></div><div class="path" id="path"></div><p class="rule-note" id="pathRule"></p></section>
+<section class="card"><div class="section-head"><h2 id="gatesTitle"></h2><span class="muted" id="gateCount"></span></div><p class="muted" id="gatesNote"></p><div class="gate-list" id="gates" style="margin-top:12px"></div></section>
+<section class="card" id="evidenceCard"><div class="section-head"><h2 id="evidenceTitle"></h2><a href="https://structurevidence.org/cases/800vdc/index.json" target="_blank" rel="noopener noreferrer" id="machineLink" style="font-size:12px"></a></div><p class="muted" id="evNote"></p><div class="tabs" id="tabs" role="group"></div><div id="evidenceContent"></div></section>
+<section class="card" id="feedback" aria-labelledby="feedbackTitle">
+<div class="section-head"><h2 id="feedbackTitle"></h2><span class="muted" id="feedbackOptional"></span></div>
+<p class="muted" id="feedbackIntro"></p>
+<div class="feedback-grid" id="feedbackFields"></div>
+<div class="feedback-note" id="feedbackPreview" aria-live="polite"></div>
+<p class="muted" id="feedbackPrivacy"></p>
+<div class="feedback-actions"><button type="button" class="primary" id="downloadFeedback" disabled></button><button type="button" id="copyFeedback" disabled></button><a href="mailto:support@structevidence.com" id="sendFeedback"></a></div>
+<p id="feedbackStatus" class="feedback-status" aria-live="polite"></p>
+</section>
+<section class="card"><div class="section-head"><h2 id="boundaryTitle"></h2></div><p class="muted" id="boundaryText"></p><p class="rule-note" id="reviewText"></p><div class="row-buttons"><a href="https://structevidence.com/context/?case=800vdc" target="_blank" rel="noopener noreferrer" id="humanLink"></a><a href="https://structevidence.com/decision-pack/" target="_blank" rel="noopener noreferrer" id="packLink"></a></div></section>
+</div></div>
+<footer class="footer"><span>StructEvidence · Verify Your Verify</span><span>SE-DDE-001 · v0.2 · 2026-12-22 · PUBLIC BETA</span></footer>
+</main>
+<script>
+"use strict";
+const Z=(zh,en)=>({zh,en});
+const copy={
+brandSub:Z("决策工作区","Decision Workspace"),localMode:Z("匿名试用 · 本地计算","Anonymous trial · Local computation"),
+title:Z("800V DC：下一步值得验证什么？","800V DC: What should we verify next?"),
+subtitle:Z("将你的决策条件与 SE 已验证的公开证据匹配，获得下一条关键证据请求。无需提供项目名称、预算、合同或运行数据。","Match your decision constraints with SE’s public evidence to identify the next critical evidence request. No project name, budget, contract or operational data required."),
+snapshotLabel:Z("公开证据快照（非实时）","Public evidence snapshot (not live)"),
+snapshotState:Z("单实例证据已被人工接受","Human-reviewed single-instance evidence"),
+cutoff:Z("冻结停点：2026-09-20 · 最近完整有界审核：2026-12-20 UTC","Frozen stop point: 2026-09-20 · Last completed bounded review: 2026-12-20 UTC"),
+currentLink:Z("当前公开评估","Public assessment"),receiptLink:Z("审核回执","Review receipt"),
+privacy:Z("隐私边界：无需登录；本页面不上传选择、不使用追踪器、不保存浏览器状态。网站托管服务仍可能记录普通页面请求。外部链接仅在主动点击后打开。","Privacy boundary: no login, choice uploads, trackers or browser-state storage on this page. Hosting may retain ordinary page-request logs. External links open only when you click them."),
+contextTitle:Z("你的决策条件","Your decision context"),reset:Z("清空","Reset"),contextIntro:Z("选择类别即可；不确定就选“未确定”。以下示例不是企业实际数据。","Choose categories only; use “Unknown” if unsure. Presets are hypothetical, not company data."),
+exportBrief:Z("导出决策简报","Export decision brief"),exportJson:Z("JSON","JSON"),print:Z("打印","Print"),
+exportNote:Z("导出仅下载到本机，不会发给 SE。请自行审批后再分享。","Exports download locally and are not sent to SE. Review before sharing."),
+decisionLabel:Z("当前决策停点","Current decision stop point"),
+supportLabel:Z("已知依据","What is supported"),limitLabel:Z("不可推断","What cannot be inferred"),
+nextLabel:Z("最小下一条证据 / 核验请求","Minimum next evidence / verification request"),
+pathTitle:Z("决策路径","Decision paths"),pathNote:Z("不是技术成熟度评分","Not a technology maturity score"),
+pathRule:Z("当前路径只是核验工作范围，不授权建设、带电试验、采购或者投产。更改目标或条件可重排证据优先级；公开状态不会被修改。","The selected path only scopes verification. It does not authorize construction, energized testing, procurement or operation. Changing context reorders the evidence queue without altering public state."),
+gatesTitle:Z("约束与证据缺口","Constraints & evidence gaps"),gatesNote:Z("依据当前选择按规则排序。可标记企业内部是否持有相关材料；仅改变下一步核验动作，不关闭缺口。更改决策条件会清除先前的材料状态标记。","Ordered by transparent rules using your choices. Mark whether relevant material is held internally; availability changes the verification action, never closes a gap. Changing decision context resets prior material-status marks."),
+evidenceTitle:Z("公开证据链","Public evidence chain"),machineLink:Z("原始案例 JSON ↗","Original case JSON ↗"),
+evNote:Z("复用现有案例、事件、回执与 Decision Pack；未把本地选择写回公开证据。","Reuses the existing case, events, review receipt and Decision Pack. Local choices are not written back to the evidence record."),
+boundaryTitle:Z("进一步验证","Further verification"),
+boundaryText:Z("企业内部材料由企业控制。这里的决策推导是可审查规则，不是现场工程、安全、认证、采购或投资意见。实际应用需由有相应资质及权限的人员独立审核。","Internal material stays under company control. The decision overlay is a reviewable rule set, not site engineering, safety, certification, procurement or investment advice. Actual application requires independent review by appropriately qualified and authorized personnel."),
+reviewText:Z("如果需要 SE 协助，可主动使用原有人工范围审查渠道。打开链接不会携带本地选择；是否以及如何提供私有材料由你决定。提交仍不等于授权研究。","If SE assistance is needed, use the existing human-scoping channel voluntarily. Links do not carry local selections. You choose whether and how to disclose private material. Submitting does not authorize research."),
+allWorkspaces:Z("所有工作区","All workspaces"),
+baselineTitle:Z("先记录你原本的下一步","What was your planned next step?"),baselineOptional:Z("可选 · 不限制使用","Optional · Not required"),
+baselineNote:Z("如果愿意参与产品验证，请在更改下方条件之前记录你原本的计划。也可直接使用工作区。","For product validation, optionally record your original plan before changing the context below. Or skip straight to the workspace."),
+saveBaseline:Z("记录初始计划","Record original plan"),
+feedbackTitle:Z("这改变了你的下一步吗？","Did this change your next step?"),feedbackOptional:Z("自愿反馈 · 不要求身份","Voluntary · No identity required"),
+feedbackIntro:Z("评价实际决策或核验计划，而非网页观感。示例体验不等于真正的企业决策验证。","Evaluate the next decision or verification plan, not the page design. A demo is not evidence of an actual enterprise decision."),
+feedbackPrivacy:Z("反馈只含下列类别、试用类型和是否提前记录计划；不包含你的决策条件、内部材料状态、姓名、公司或设备 ID。复制或下载只在本机发生。若主动发送邮件，邮箱地址将被收件人看到；请勿附敏感数据。","Feedback contains only the selected categories, trial type and whether the plan was recorded early; no decision context, internal material status, name, company or device ID. Copy/download is local. If you choose email, the recipient sees your sender address. Do not attach sensitive information."),
+downloadFeedback:Z("下载反馈 JSON","Download feedback JSON"),copyFeedback:Z("复制反馈","Copy feedback"),sendFeedback:Z("自愿通过邮件分享 ↗","Share voluntarily by email ↗"),
+humanLink:Z("现有 Decision Context ↗","Existing Decision Context ↗"),packLink:Z("现有 Decision Pack ↗","Existing Decision Pack ↗")};
+const fields=[
+{id:"goal",label:Z("1. 当前需要决定什么？","1. What is the decision?"),opts:{market:Z("仅确认是否存在公开现场运行证据","Establish whether field-operation evidence exists"),pilot:Z("纳入技术候选 / 规划可行性验证","Shortlist / scope feasibility evaluation"),procure:Z("准备项目采购或部署审批","Prepare procurement or deployment approval")}},
+{id:"project",label:Z("2. 项目环境","2. Project environment"),opts:{unknown:Z("未确定 / 不披露","Unknown / not disclosed"),new:Z("新建项目","Greenfield"),retrofit:Z("现有设施改造","Retrofit")}},
+{id:"continuity",label:Z("3. 运行连续性限制","3. Continuity constraint"),opts:{unknown:Z("未确定 / 不披露","Unknown / not disclosed"),strict:Z("关键业务，停机限制严格","Critical service; strict outage restrictions"),isolated:Z("可能有独立验证环境","Potential isolated evaluation environment")}},
+{id:"standard",label:Z("4. 证据接受要求","4. Evidence acceptance requirement"),opts:{unknown:Z("尚未定义","Not defined"),independent:Z("要求独立、可审计验收材料","Independent, auditable acceptance required"),attributed:Z("来源可追溯即可进入研究候选","Attributable sources suffice for screening only")}},
+{id:"priority",label:Z("5. 最想降低哪项不确定性？","5. Main uncertainty to reduce?"),opts:{unknown:Z("尚未确定","Not defined"),reliability:Z("可靠性与维护影响","Reliability and maintainability"),economic:Z("总拥有成本与回报假设","TCO and return assumptions"),supplier:Z("供货、范围与交付可用性","Availability, scope and delivery"),validation:Z("项目适用性与合规验收","Applicability and acceptance")}},
+{id:"timing",label:Z("6. 决策时间约束","6. Decision timing"),opts:{unknown:Z("未确定","Not defined"),near:Z("近期需要决定是否进入下一阶段","Near-term stage decision"),flexible:Z("可以等补充证据后再评估","Can wait for further evidence")}}
+];
+const defaults={goal:"market",project:"unknown",continuity:"unknown",standard:"unknown",priority:"unknown",timing:"unknown"};
+const presets={
+ green:{label:Z("新建候选","Greenfield shortlist"),ctx:{goal:"pilot",project:"new",continuity:"isolated",standard:"attributed",priority:"economic",timing:"flexible"}},
+ retrofit:{label:Z("改造审批","Retrofit approval"),ctx:{goal:"procure",project:"retrofit",continuity:"strict",standard:"independent",priority:"reliability",timing:"near"}},
+ isolate:{label:Z("技术预研","Feasibility study"),ctx:{goal:"pilot",project:"unknown",continuity:"unknown",standard:"independent",priority:"validation",timing:"near"}}
+};
+const urls={
+ case:"https://structurevidence.org/cases/800vdc/",
+ current:"https://structurevidence.org/cases/800vdc/current-assessment/",
+ json:"https://structurevidence.org/cases/800vdc/index.json",
+ receipt:"https://structurevidence.org/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json",
+ envision:"https://structurevidence.org/cases/800vdc/events/envision-galaxy-800vdc-2026/",
+ pack:"https://structurevidence.org/reports/STRUCTUREEVIDENCE_800VDC_DECISION_PACK_SAMPLE_v1.0.pdf",
+ chindata:"https://www.chindatagroup.com/media/news/533.html",
+ evOrig:"https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html",
+ vertiv:"https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/",
+ semi:"https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner"
+};
+const refs={case:Z("案例证据与缺口","Case evidence & gaps"),current:Z("当前评估","Current assessment"),receipt:Z("12-20 审核回执","Dec 20 review receipt"),envision:Z("Envision 事件","Envision event"),pack:Z("原 Decision Pack 样本","Original Decision Pack sample"),json:Z("案例 JSON","Case JSON")};
+const evidence=[
+ {id:"L1-EV-CML-PDRE-001-FIELD-DEPLOYMENT-001",title:Z("Chindata · 桑园园区","Chindata · Sangyuan campus"),date:"2026-07-02",type:Z("运营方 · 人工接受","Operator · human-reviewed"),tone:"good",supports:Z("运营方报告在具名园区实现了相关 SST 至 800VDC 系统商业运行。","The operator reported commercial operation of a relevant SST-to-800VDC system at a named campus."),limit:Z("不是独立性能验收；不能证明长期可靠性、重复部署或项目适用性。","Not independent performance acceptance; no proof of long-term reliability, replication or project-specific applicability."),links:[["case",refs.case],["chindata",Z("原始运营方来源","Original operator source")]]},
+ {id:"CML-PDRE-001-EV-ENVISION-20261108-001",title:Z("Envision · Galaxy AI 数据中心","Envision · Galaxy AI Data Center"),date:"2026-11-02",type:Z("运营方 · 已记录事件","Operator · recorded event"),tone:"",supports:Z("运营方声明具名场地的集成系统为实际 AI 工作负载供电。","The operator reports an integrated system supplying live AI workloads at the named site."),limit:Z("公告日期不是确认投产日期；独立验收、实际 IT 负荷和长期数据未建立。未升级冻结停点。","Announcement date is not verified commissioning. Independent acceptance, actual IT load and long-term data remain unknown. Frozen stop point unchanged."),links:[["envision",refs.envision],["evOrig",Z("运营方披露","Operator disclosure")]]},
+ {id:"SRC-VERTIV",title:Z("Vertiv · 产品范围公告","Vertiv · product scope announcement"),date:"2026-11-17",type:Z("制造商 · 范围证据","Manufacturer · scope only"),tone:"open",supports:Z("12月20日审核将其描述为扩展所宣传的产品配置范围。","The Dec 20 review describes expanded advertised product configurations."),limit:Z("产品范围不等于现场验收、可比运行或实际交付能力。","Product scope is not field acceptance, comparable operation or actual delivery capacity."),links:[["receipt",refs.receipt],["vertiv",Z("厂商公告","Manufacturer announcement")]]},
+ {id:"SRC-SEMI",title:Z("SemiAnalysis · Galaxy 现场报道","SemiAnalysis · Galaxy site reporting"),date:"2026-11-07",type:Z("现场报道 · 同一场地","Site reporting · same site"),tone:"",supports:Z("12月20日回执记录了对 Galaxy 场地的访客报道。","The Dec 20 receipt records visitor reporting on the Galaxy site."),limit:Z("不是另一独立部署，也不建立独立可比性能测量。","Not another independent deployment or comparable independent performance measurement."),links:[["receipt",refs.receipt],["semi",Z("报道来源","Site reporting source")]]}
+];
+const gateDefs={
+ scope:{name:Z("项目边界与验收标准","Project boundary & acceptance standard"),base:Z("项目条件未由公开案例建立","Project conditions are not established by public cases"),why:Z("同一技术在不同设施和目标下不能直接转移验证结论。","Evidence does not transfer automatically between facilities or decision objectives."),request:Z("由项目负责人确认一份不含敏感数值的验证范围：目标、项目类型、接受依据及必须通过的审核类别。","Ask the project owner to confirm a non-sensitive validation scope: goal, project type, acceptable evidence and required review categories."),owner:Z("决策负责人 / 项目负责人","Decision owner / project owner"),change:Z("范围经内部确认后，才能将验证请求收窄到具体适用性与资格证据；不证明方案可行。","Internal scope confirmation permits narrower applicability and qualification requests; it does not establish feasibility."),refs:["case","pack"]},
+ continuity:{name:Z("适用性与业务连续性","Applicability & continuity"),base:Z("项目适配及停机影响未验证","Site fit and outage impact not verified"),why:Z("现有案例未建立你的设施兼容性，也没有证明运营连续性可满足。","The public case does not establish compatibility or continuity for your facility."),request:Z("请有权限的设施、运营及工程团队确认：是否存在符合业务连续性限制、经审查的验证范围（仅确认有 / 无 / 未知）。","Ask authorized facilities, operations and engineering teams whether a reviewed validation scope consistent with continuity constraints exists (yes/no/unknown only)."),owner:Z("运营 / 设施 / 合资格工程团队","Operations / facilities / qualified engineering"),change:Z("如果内部认可存在可审查的路径，才可进入下一项资格证据审查；若无或未知则保持待核验。","An internally accepted reviewable path allows the next qualification review; absent or unknown means the gap stays open."),refs:["case","pack","current"]},
+ acceptance:{name:Z("独立、项目相关的验收证据","Independent, project-relevant acceptance"),base:Z("公共审核未建立独立验收","Independent acceptance not established in public review"),why:Z("运营方声明、现场报道和产品范围证据都不能代替独立或项目要求的资格审查。","Operator statements, site reporting and product scope cannot replace independent or project-required qualification."),request:Z("寻找带日期、责任主体、适用范围、审核依据及结果的验收记录；仅由合资格人员判断是否覆盖本项目所需的法规、安全与技术审查。","Seek a dated acceptance record with accountable party, scope, review basis and result. Qualified personnel must assess whether it covers required regulatory, safety and technical reviews."),owner:Z("合资格工程 / 合规 / 审核责任人","Qualified engineering / compliance / acceptance owner"),change:Z("经审查的匹配证据可开启下一轮项目资格评估；不直接授权采购或运行。","Reviewed matching evidence can reopen project qualification; it does not authorize procurement or operation."),refs:["current","receipt","envision","pack"]},
+ reliability:{name:Z("运行历史与可维护性","Operating history & maintainability"),base:Z("长期运行及可比可靠性未知","Long-term history and comparable reliability unknown"),why:Z("首次报告运行无法说明可靠性、维护期间的影响或恢复能力。","Initial reported operation does not establish reliability, maintenance impact or restoration capability."),request:Z("寻找可归责、带日期的运营记录，注明观察周期、运行环境、可用性或维护影响及其口径。无需披露企业自身运行数据。","Seek attributable, dated operating records with observation period, environment and definitions of availability or maintenance impact. No internal operating data need be disclosed."),owner:Z("运营方 / 技术尽调负责人","Operator / technical due-diligence owner"),change:Z("若记录范围可比，则可进入可靠性比较；若仍不可比，保持未知并限制结论。","Comparable records allow reliability comparison; non-comparable records leave uncertainty and restrict conclusions."),refs:["case","current","receipt"]},
+ economics:{name:Z("同口径经济性与成本假设","Comparable economics & cost assumptions"),base:Z("经济收益未验证","Economic benefits not established"),why:Z("公开部署或宣传指标不能替代本项目在相同边界下的生命周期经济性。","Deployment or advertised metrics do not establish comparable lifecycle economics for your project."),request:Z("在企业内部用一致的范围、周期与假设比较现有和候选方案，先确认是否有经财务和技术负责人认可的比较记录；无需输入价格或成本。","Compare the current and candidate paths internally using consistent scope, time horizon and assumptions. Confirm whether an accountable finance/technical review exists; no prices or costs need be entered."),owner:Z("财务 / 技术方案负责人","Finance / technical solution owner"),change:Z("有同口径并已审核的比较才可讨论经济性；没有则不作回报结论。","An accountable like-for-like comparison enables economics review; without it, no return conclusion."),refs:["pack","envision","receipt"]},
+ supplier:{name:Z("供货范围与实际交付准备","Supplier scope & delivery readiness"),base:Z("产品范围不证明交付资格","Product scope does not establish delivery readiness"),why:Z("厂商公布的配置与实际项目交付、维护支持及重复采购不是一回事。","Advertised configurations differ from actual project delivery, support and repeat procurement."),request:Z("寻找供应方对拟选范围的具名、带日期的交付和验收责任确认；必要时内部审核可归责的可比交付记录。","Seek a named, dated supplier confirmation of delivery scope and acceptance responsibilities; internally review attributable comparable delivery records where needed."),owner:Z("采购 / 供应商管理负责人","Procurement / supplier management owner"),change:Z("范围与责任可核查才进入供应商资格评估；产品公告本身不能解除采购缺口。","Verifiable scope and responsibilities permit supplier qualification review; product announcements alone cannot close procurement gaps."),refs:["current","receipt","case"]},
+ replication:{name:Z("可比重复部署","Comparable replication"),base:Z("独立可比重复验证未建立","Independent comparable replication not established"),why:Z("两处运营方报告不等于经独立验证的跨主体、可比重复部署。","Two operator accounts do not establish independently verified, comparable replication across entities."),request:Z("寻找不同主体的具名运行记录与可比验证范围，保留来源角色、观察周期和条件差异。","Seek named operating records from different entities with comparable validation scope, source role, observation period and condition differences."),owner:Z("外部研究 / 技术尽调负责人","External research / technical due diligence"),change:Z("匹配的独立证据可使公开研究重新审核重复性；不会自动修改原有 SE 状态。","Matching independent evidence can trigger public replication review; it will not automatically change the SE public state."),refs:["case","current","receipt"]}
+};
+const priorityMap={reliability:"reliability",economic:"economics",supplier:"supplier",validation:"acceptance"};
+const supported=Z("一条人工接受的具名商业运行记录；另有运营方声明的 Galaxy 运行事件，未升级既有公开停点。","One human-reviewed named commercial-operation record, plus the separately recorded Galaxy operator-reported event; frozen public stop point remains unchanged.");
+const limits=Z("未建立独立可比验收、长期可靠性、跨主体重复部署或本项目经济性与适用性。","Independent comparable acceptance, long-term reliability, cross-entity replication, and this project’s economics and applicability remain unestablished.");
+const availabilityOpts={unknown:Z("未知 / 不披露","Unknown / not disclosed"),held:Z("可能有材料，需内部审核","Material may exist; internal review needed"),absent:Z("确认尚无相关材料","No relevant material currently held")};
+const outcomeData={
+ market:{badge:Z("窄问题已获支持","Narrow claim supported"),title:Z("存在具名运行证据；若只问这一点，可停止扩展检索。","Named operating evidence exists. Stop expanding the search if that is the only question."),text:Z("冻结在已接受的单实例证据；另有分开的运营方报告。没有理由仅为证明同一窄命题而继续扩大研究。若需要判断可靠性、市场采用或采购，则选择相应的下一阶段。","Retain the accepted single-instance stop point and separately recorded operator event. Do not expand research merely to answer the same narrow claim. Choose a new decision stage for reliability, adoption or procurement.")},
+ pilot:{badge:Z("仅可界定验证范围","Scope definition only"),title:Z("可将技术纳入研究候选，但尚不能认定试验可行。","Consider the technology for study; feasibility is not established."),text:Z("已公开的现场运行记录使它值得进行有边界的研究，但无法替代项目适用性、资格与连续性审查。先核验最关键前提，再决定是否规划试验。","Reported field operation supports bounded investigation, not project-specific suitability, qualification or continuity. Verify the key prerequisite before deciding whether to scope an evaluation.")},
+ procure:{badge:Z("采购 / 部署审批证据未闭合","Approval evidence incomplete"),title:Z("公共证据不足以支持项目采购或部署的正式审批。","Public evidence is insufficient for formal project procurement or deployment approval."),text:Z("本地条件只用于排列审核缺口。即便企业已有相关材料，也必须在内部审核其有效性、适用性和责任归属。","Local choices only prioritize review gaps. Even if internal material exists, its validity, applicability and accountability require review.")}
+};
+const paths=[
+ {id:"market",title:Z("公开研究","Public research"),desc:Z("回答具名运行的窄问题。","Answer the narrow named-operation question."),bound:Z("窄问题已支持","Narrow claim supported")},
+ {id:"pilot",title:Z("候选与可行性验证","Shortlist & feasibility"),desc:Z("先界定适用性和审核前提。","Define applicability and review prerequisites first."),bound:Z("仅为核验范围","Verification scope only")},
+ {id:"procure",title:Z("采购 / 部署审批","Procurement / deployment"),desc:Z("完整项目资格及内部授权仍必需。","Full project qualification and internal authorization remain necessary."),bound:Z("不能由公开证据批准","Not authorizable from public evidence")}
+];
+const history=[
+ {date:"2026-09-20",title:Z("人工接受单实例证据","Human acceptance of one field instance"),desc:Z("冻结公开结论：一条具名运营方记录，非独立性能验证。","Frozen public finding: one named operator record, not independent performance validation."),url:"case"},
+ {date:"2026-11-10",title:Z("记录 Galaxy 事件","Galaxy event recorded"),desc:Z("新增运营方声明，保持冻结停点不变。","Additional operator statement; frozen stop point unchanged."),url:"envision"},
+ {date:"2026-12-20",title:Z("有界审核完成","Bounded review completed"),desc:Z("独立性能与可比重复验证仍未建立；未发布新的状态升级。","Independent performance and comparable replication remain open; no state upgrade."),url:"receipt"}
+];
+const dependencies=[
+ [Z("SST","SST"),Z("FIELD_DEPLOYED · 单实例","FIELD_DEPLOYED · SINGLE INSTANCE"),Z("一条具名系统运行记录，不代表所有 SST。","One named system record, not all SSTs.")],
+ [Z("直流保护","DC protection"),Z("WATCH","WATCH"),Z("现有公共记录未建立子系统资格。","No subsystem qualification established.")],
+ [Z("绝缘 / 热管理 / 连接部件","Insulation / thermal / connectors"),Z("UNKNOWN","UNKNOWN"),Z("仍需项目级资格审查。","Project-level qualification remains necessary.")],
+ [Z("机柜 / Sidecar","Rack / sidecar"),Z("SYSTEM_VALIDATION","SYSTEM_VALIDATION"),Z("报道的演示不等于项目验收。","Reported demonstration is not project acceptance.")],
+ [Z("标准与认证","Standards & certification"),Z("DEVELOPMENT","DEVELOPMENT"),Z("标准活动不建立完成认证。","Standards activity does not establish completed certification.")],
+ [Z("SiC / GaN / 高频磁性元件","SiC / GaN / HF magnetics"),Z("UNKNOWN","UNKNOWN"),Z("尚未建立获准的部件级状态。","No accepted component-level state.")]
+];
+let lang="en", ctx={...defaults}, scenario=null, availability={}, tab="evidence", expanded=new Set(), printOpened=[];
+const $=id=>document.getElementById(id);
+const t=x=>typeof x==="string"?x:x[lang];
+const esc=x=>String(x).replace(/[&<>"']/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[m]));
+const h=x=>esc(t(x));
+const link=(key,label)=>'<a href="'+esc(urls[key])+'" target="_blank" rel="noopener noreferrer">'+h(label||refs[key]||key)+' ↗</a>';
+function orderedGates(c){
+ if(c.goal==="market")return [];
+ const order=[], add=(...keys)=>keys.forEach(k=>{if(k&&!order.includes(k))order.push(k)});
+ // Precedence is explicit, not a probability/score. Hard project constraints precede preference.
+ if(c.project==="unknown"||c.standard==="unknown"||c.continuity==="unknown")add("scope");
+ if(c.continuity==="strict"||c.project==="retrofit")add("continuity");
+ if(c.goal==="procure"||c.standard==="independent")add("acceptance");
+ add(priorityMap[c.priority]);
+ if(c.goal==="pilot")add("scope","continuity","acceptance","reliability","replication");
+ else add("scope","continuity","reliability","economics","supplier","replication");
+ return order;
+}
+function derive(c,a={}){
+ const order=orderedGates(c), top=order[0]||null;
+ let action=top?(a[top]==="held"?"review_internal":a[top]==="absent"?"request_evidence":"confirm_availability"):"stop_narrow";
+ return {order,top,action,stage:c.goal,publicState:"HUMAN-REVIEWED SINGLE-INSTANCE EVIDENCE",contextVerified:false,approvalAuthorized:false};
+}
+function contextLine(c){
+ if(c.goal==="market")return t(Z("本目标不需要企业项目数据。","This narrow objective requires no project data."));
+ let parts=[];
+ if(c.project==="unknown"||c.standard==="unknown"||c.continuity==="unknown")parts.push(t(Z("关键项目条件未定义：优先确认最小范围。","Missing project constraints: define the minimum scope first.")));
+ if(c.continuity==="strict"||c.project==="retrofit")parts.push(t(Z("改造/连续性条件将适用性前提提前。","Retrofit/continuity constraints move applicability prerequisites forward.")));
+ if(c.goal==="procure"||c.standard==="independent")parts.push(t(Z("独立或项目验收属于审核前提。","Independent or project acceptance is a qualification prerequisite.")));
+ if(c.priority!=="unknown")parts.push(t(Z("关注项在硬前提之后排序。","The selected focus follows hard prerequisites.")));
+ if(c.timing==="near")parts.push(t(Z("近期决策：若关键条件未闭合，提交待核验状态而不是缩短必要审核。","Near-term decision: report unresolved conditions rather than shortening required review.")));
+ if(c.timing==="flexible")parts.push(t(Z("允许等待：在新证据经审核后重新评估。","Time is flexible: reassess after new evidence is reviewed.")));
+ return parts.join(" ");
+}
+function gateAction(id){
+ const a=availability[id]||"unknown";
+ return t(a==="held"?Z("先在企业内部审查材料的真实性、范围、日期与责任主体；无需上传。", "First review provenance, scope, date and accountable party internally; no upload."):a==="absent"?Z("向责任主体请求下列最小证据；暂保留缺口。","Request the minimum evidence from the accountable owner; retain the open gap."):Z("先确认企业是否已经持有这类材料；若没有，再发起下面的证据请求。","First confirm whether this material is already held internally; otherwise issue the following evidence request."));
+}
+function renderStatic(){
+ document.documentElement.lang=lang==="zh"?"zh-CN":"en";
+ Object.keys(copy).forEach(k=>{if($(k))$(k).textContent=t(copy[k]);});
+ $("langBtn").textContent=lang==="zh"?"English":"简体中文";
+ $("langBtn").setAttribute("aria-label",lang==="zh"?"Switch to English":"切换到简体中文");
+ $("contextForm").innerHTML=fields.map(f=>'<div class="field"><label for="f_'+f.id+'">'+h(f.label)+'</label><select id="f_'+f.id+'" name="'+f.id+'"'+(ctx.goal==="market"&&f.id!=="goal"?" disabled":"")+'>'+Object.entries(f.opts).map(([value,label])=>'<option value="'+value+'"'+(ctx[f.id]===value?" selected":"")+'>'+h(label)+'</option>').join("")+'</select></div>').join("");
+ $("scenarios").innerHTML=Object.entries(presets).map(([key,p])=>'<button type="button" data-preset="'+key+'" aria-pressed="'+(scenario===key)+'">'+h(p.label)+'</button>').join("");
+ $("scope").innerHTML=scenario?'<strong>'+h(Z("示例条件：","Illustrative preset: "))+'</strong>'+h(presets[scenario].label):'<strong>'+h(Z("本地选择：","Local selections: "))+'</strong>'+h(Z("未验证企业条件；不构成事实。","Unverified context, not established facts."));
+ $("contextForm").addEventListener("change",onContext,{once:true});
+}
+function onContext(e){if(e.target.matches("select")){contextTouched=true;ctx[e.target.name]=e.target.value;scenario=null;availability={};expanded.clear();render();requestAnimationFrame(()=>$("f_"+e.target.name)?.focus());}}
+function renderDecision(){
+ const d=derive(ctx,availability),o=outcomeData[ctx.goal];$("decisionBadge").textContent=t(o.badge);$("decisionBadge").className="status "+(ctx.goal==="market"?"good":"open");$("outcomeTitle").textContent=t(o.title);$("outcomeText").textContent=t(o.text);$("support").textContent=t(supported);$("limit").textContent=t(limits);$("contextEffect").textContent=contextLine(ctx);
+ if(d.top){const g=gateDefs[d.top];$("nextTitle").textContent=t(g.name);$("nextWhy").textContent=gateAction(d.top);$("nextInfo").innerHTML=[ [Z("最小证据请求","Minimum evidence request"),g.request],[Z("由谁核验","Review owner"),g.owner],[Z("可能改变什么","What could change"),g.change],[Z("不改变什么","What remains unchanged"),Z("自报材料存在不等于证据已审核。公开停点不变；其余缺口仍需逐项验证。","Self-reported availability is not reviewed evidence. The public stop point stays unchanged; review other gaps individually.")]].map(([label,value])=>'<div class="detail"><b>'+h(label)+'</b><span>'+h(value)+'</span></div>').join("");$("nextLinks").innerHTML=g.refs.map(k=>link(k)).join(" · ");}
+ else{$("nextTitle").textContent=t(Z("保留现有证据，并明确停止条件","Keep the evidence and define the stop condition"));$("nextWhy").textContent=t(Z("对“是否存在具名报告运行的实例”这一窄问题，不需要额外请求企业材料。","No additional company material is needed to answer the narrow question of named reported operation."));$("nextInfo").innerHTML='<div class="detail"><b>'+h(Z("保留依据","Retain the basis"))+'</b><span>'+h(Z("已审核单实例、单独的 Galaxy 事件及证据边界。","Accepted single-instance record, separate Galaxy event and evidence limits."))+'</span></div><div class="detail"><b>'+h(Z("重新开启条件","Reopen if"))+'</b><span>'+h(Z("问题扩大到项目适用性、独立性能、重复性或经济性；或出现新的可归责测量记录。","Question expands to applicability, independent performance, replication or economics, or new attributable measurement records appear."))+'</span></div>';$("nextLinks").innerHTML=["case","current","receipt"].map(k=>link(k)).join(" · ");}
+ $("path").innerHTML=paths.map(p=>'<div class="step '+(p.id===ctx.goal?'active':'')+'"><h3>'+h(p.title)+'</h3><p>'+h(p.desc)+'</p><span class="sub">'+h(p.id===ctx.goal?Z("当前选择 · ","Selected · "):"")+h(p.bound)+'</span></div>').join("");
+ $("gateCount").textContent=d.order.length?t(Z("待核验 "+d.order.length+" 项",d.order.length+" open review gaps")):t(Z("窄问题停止","Narrow stop point"));
+ $("gates").innerHTML=d.order.length?d.order.map((id,i)=>{
+ const g=gateDefs[id];const av=availability[id]||"unknown";
+ return '<details class="gate '+(i===0?"top":"")+'" data-gate="'+id+'" '+((expanded.has(id)||(i===0&&!expanded.has("closed:"+id)))?"open":"")+'><summary><div class="gate-summary"><h3>'+h(i===0?Z("优先 · ","First · "):"")+h(g.name)+'</h3><div class="why">'+h(g.base)+'</div></div><span class="status open tag">'+h(Z("待核验","OPEN"))+' · '+h(availabilityOpts[av])+'</span></summary><div class="gate-body"><div><b>'+h(Z("为什么影响决策","Why this matters"))+'</b><br>'+h(g.why)+'</div><div><b>'+h(Z("最小证据","Minimum evidence"))+'</b><br>'+h(g.request)+'</div><div><b>'+h(Z("责任主体","Accountable owner"))+'</b><br>'+h(g.owner)+'</div><div class="check"><label for="av_'+id+'"><b>'+h(Z("材料是否已在企业内部？（选择不会被发送）","Is material held internally? (Not transmitted)"))+'</b></label><select id="av_'+id+'" data-av="'+id+'">'+Object.entries(availabilityOpts).map(([v,l])=>'<option value="'+v+'"'+(av===v?" selected":"")+'>'+h(l)+'</option>').join("")+'</select><div class="availability">'+h(gateAction(id))+'</div></div><div><b>'+h(Z("可能影响的下一步","What could change"))+'</b><br>'+h(g.change)+'</div><div class="references">'+g.refs.map(k=>link(k)).join(" · ")+'</div></div></details>';
+ }).join(""):'<div class="empty-state">'+h(Z("此处只回答公开运行证据的存在性。若要进入可行性或采购审批，请改变决策目标以生成项目相关缺口；原有研究未知项仍可在下方查阅。","This only answers the existence of public operating evidence. Change the decision goal to build project gaps; existing research unknowns remain below."))+'</div>';
+}
+function renderEvidence(){
+ const tabs={evidence:Z("证据与边界","Evidence & limits"),dependencies:Z("依赖转移","Dependency transfer"),history:Z("证据演化","Evidence evolution")};
+ $("tabs").innerHTML=Object.entries(tabs).map(([k,v])=>'<button type="button" data-tab="'+k+'" aria-pressed="'+(tab===k)+'">'+h(v)+'</button>').join("");
+ if(tab==="evidence")$("evidenceContent").innerHTML='<div class="evidence-list">'+evidence.map(e=>'<article class="ev"><div class="subhead"><h3>'+h(e.title)+'</h3><span class="status '+e.tone+'">'+h(e.type)+'</span></div><div class="id">'+esc(e.id)+' · '+esc(e.date)+'</div><p><strong>'+h(Z("支持：","Supports: "))+'</strong>'+h(e.supports)+'</p><p><strong>'+h(Z("不建立：","Does not establish: "))+'</strong>'+h(e.limit)+'</p><div>'+e.links.map(([k,l])=>link(k,l)).join(" · ")+'</div></article>').join("")+'</div>';
+ else if(tab==="dependencies")$("evidenceContent").innerHTML='<p class="rule-note">'+h(Z("架构变化可能转移约束，不代表约束消失。本表复用旧案例状态，只显示研究边界，不提供设计或操作指令。","Architecture changes may transfer constraints rather than remove them. This reuses case states as research boundaries, not design or operating instructions."))+'</p><div class="table-wrap"><table><thead><tr><th>'+h(Z("子系统","Subsystem"))+'</th><th>'+h(Z("既有公开状态","Existing public state"))+'</th><th>'+h(Z("边界","Boundary"))+'</th></tr></thead><tbody>'+dependencies.map(row=>'<tr>'+row.map(x=>'<td>'+h(x)+'</td>').join("")+'</tr>').join("")+'</tbody></table></div><p class="rule-note">'+link("case")+' · '+link("pack")+'</p>';
+ else $("evidenceContent").innerHTML='<div class="timeline">'+history.map(e=>'<div class="event"><time>'+e.date+'</time><h3>'+h(e.title)+'</h3><p>'+h(e.desc)+'</p>'+link(e.url)+'</div>').join("")+'</div>';
+}
+const actionOptions={
+ none:Z("尚无明确计划","No defined plan"),retain:Z("保留现有判断并停止","Retain current judgment / stop"),scope:Z("先确认项目边界","Clarify project scope"),internal:Z("先核验已有内部材料","Review existing internal evidence"),external:Z("向外部责任主体请求证据","Request evidence from accountable party"),shortlist:Z("进入候选或可行性评估","Enter shortlist / feasibility evaluation"),defer:Z("暂停或推迟审批","Pause / defer approval"),other:Z("其他 / 不披露","Other / prefer not to say")
+};
+const feedbackDefs={
+ trial:{label:Z("试用场景","Trial context"),opts:{real:Z("真实工作决策（自报）","Actual work decision (self-reported)"),demo:Z("示例 / 探索","Demo / exploration"),undisclosed:Z("不披露","Prefer not to say")}},
+ role:{label:Z("参与角色","Role in decision"),opts:{owner:Z("决策 / 审批责任人","Decision / approval owner"),advisor:Z("技术 / 商务评估人员","Technical / commercial evaluator"),other:Z("其他 / 不披露","Other / prefer not to say")}},
+ before:{label:Z("原本的下一步","Originally planned action"),opts:actionOptions},
+ after:{label:Z("现在的下一步","Next action after trial"),opts:actionOptions},
+ effect:{label:Z("工作区的影响","Effect on plan"),opts:{changed:Z("改变或新增核验行动","Changed or added a verification action"),confirmed:Z("确认已有计划，没有改变","Confirmed existing plan; no change"),none:Z("没有额外价值","No incremental value"),unclear:Z("暂时无法判断","Not yet clear")}}
+};
+let fb={trial:"",role:"",before:"",after:"",effect:""},baseline=null,contextTouched=false;
+const fieldMarkup=(id)=>{const f=feedbackDefs[id];return '<div class="field"><label for="feedback_'+id+'">'+h(f.label)+'</label><select id="feedback_'+id+'" data-feedback="'+id+'"'+(baseline&&["trial","role","before"].includes(id)?' disabled':'')+'><option value="">'+h(Z("请选择 / 跳过","Choose / skip"))+'</option>'+Object.entries(f.opts).map(([v,l])=>'<option value="'+v+'"'+(fb[id]===v?' selected':'')+'>'+h(l)+'</option>').join('')+'</select></div>';};
+function feedbackData(){
+ if(!fb.trial||!fb.role||!fb.before||!fb.after||!fb.effect)return null;
+ return {schema:"se-dde-feedback-v0.2",protocol:"SE-DDE-001",case_id:"CML-PDRE-001",trial_kind:fb.trial,decision_role:fb.role,before_action:fb.before,after_action:fb.after,reported_effect:fb.effect,baseline_timing:baseline?(baseline.early?"RECORDED_BEFORE_CONTEXT_CHANGE":"RECORDED_AFTER_CONTEXT_CHANGE"):"RETROSPECTIVE_SELF_REPORT",category_changed:fb.before!==fb.after,context_mode:scenario?"ILLUSTRATIVE_PRESET":"LOCAL_UNVERIFIED",evidence_class:"SELF_REPORTED_UNVERIFIED",decision_impact_verified:false};
+}
+function renderFeedback(){
+ $("baselineFields").innerHTML=["trial","role","before"].map(fieldMarkup).join("");
+ $("feedbackFields").innerHTML=["after","effect"].map(fieldMarkup).join("");
+ $("saveBaseline").disabled=!!baseline||!fb.trial||!fb.role||!fb.before;
+ $("baselineStatus").textContent=baseline?t(baseline.early?Z("已记录：早于条件修改（不代表盲测）。","Recorded before context change (not a blinded test)."):Z("已记录：修改条件之后。","Recorded after context change.")):t(Z("跳过也可以完成试用。","You can complete the trial without recording this."));
+ const data=feedbackData();
+ $("downloadFeedback").disabled=!data;$("copyFeedback").disabled=!data;
+ $("feedbackPreview").textContent=data?t(Z("已准备本地反馈。原计划："+t(actionOptions[fb.before])+"；现在："+t(actionOptions[fb.after])+"。结果仅为自报，未验证决策影响。","Local feedback ready. Before: "+t(actionOptions[fb.before])+"; after: "+t(actionOptions[fb.after])+". Self-report only; decision impact not verified.")):t(Z("填写上方原计划及本区两项后，可复制或下载反馈。","Complete the original-plan categories above and these two questions to copy or download feedback."));
+}
+function render(){renderStatic();renderDecision();renderEvidence();renderFeedback();}
+function onFeedback(e){const id=e.target.dataset.feedback;if(feedbackDefs[id]&&(e.target.value===""||Object.hasOwn(feedbackDefs[id].opts,e.target.value))){fb[id]=e.target.value;renderFeedback();requestAnimationFrame(()=>$("feedback_"+id)?.focus());}}
+$("baselineFields").addEventListener("change",onFeedback);
+$("feedbackFields").addEventListener("change",onFeedback);
+$("saveBaseline").addEventListener("click",()=>{if(!baseline&&fb.trial&&fb.role&&fb.before){baseline={early:!contextTouched};renderFeedback();}});
+$("downloadFeedback").addEventListener("click",()=>{const data=feedbackData();if(data){download("SE-DDE-001_800VDC_Feedback.json","application/json;charset=utf-8",JSON.stringify(data,null,2));$("feedbackStatus").textContent=t(Z("已发起本地下载，未发送。","Local download initiated; not sent."));}});
+$("copyFeedback").addEventListener("click",async()=>{const data=feedbackData();if(!data)return;try{await navigator.clipboard.writeText(JSON.stringify(data,null,2));$("feedbackStatus").textContent=t(Z("已复制，未发送。","Copied locally; not sent."));}catch{$("feedbackStatus").textContent=t(Z("剪贴板不可用，请使用下载。","Clipboard unavailable; use Download instead."));}});
+
+function exportData(){
+ const d=derive(ctx,availability), o=outcomeData[ctx.goal];
+ return {schema:"se-dde-decision-overlay-v0.1",workspace_version:"0.2",protocol:"SE-DDE-001",case_id:"CML-PDRE-001",workspace_date:"2026-12-22",language:lang,context_kind:scenario?"ILLUSTRATIVE_PRESET":"LOCAL_UNVERIFIED_SELECTION",preset:scenario,public_snapshot:{state:d.publicState,frozen_at:"2026-09-20T10:46:47Z",review_id:"SE-REVIEW-20261220-CML-PDRE-001-01",review_completed_at:"2026-12-20T15:06:15.676941+00:00",canonical_state_changed:false,urls:{case:urls.case,review:urls.receipt,assessment:urls.current,case_json:urls.json,decision_pack:urls.pack}},context_codes:Object.fromEntries(Object.entries(ctx).filter(([k])=>ctx.goal!=="market"||k==="goal")),context_labels:Object.fromEntries(fields.filter(f=>ctx.goal!=="market"||f.id==="goal").map(f=>[f.id,t(f.opts[ctx[f.id]])])),outcome:{stage:ctx.goal,headline:t(o.title),boundary:t(o.text),rule_explanation:contextLine(ctx),supports:t(supported),does_not_establish:t(limits),context_verified:false,approval_authorized:false},minimum_next_evidence:d.top?{gate_id:d.top,action:d.action,title:t(gateDefs[d.top].name),request:t(gateDefs[d.top].request),owner:t(gateDefs[d.top].owner),next_step:gateAction(d.top),change_condition:t(gateDefs[d.top].change)}:{action:"STOP_NARROW",condition:t(Z("仅限具名运营方运行报告存在性；扩大目标或新证据后重新审核。","Limited to existence of a named operator report; reopen for expanded goals or new evidence."))},gaps:d.order.map(id=>({gate_id:id,state:"OPEN_UNVERIFIED",availability:availability[id]||"unknown",title:t(gateDefs[id].name),minimum_evidence:t(gateDefs[id].request),review_owner:t(gateDefs[id].owner),change_condition:t(gateDefs[id].change),source_urls:gateDefs[id].refs.map(r=>urls[r])})),evidence:evidence.map(e=>({reference_id:e.id,date:e.date,role:t(e.type),supports:t(e.supports),does_not_establish:t(e.limit),source_urls:e.links.map(([k])=>urls[k])})),privacy:"Local export only. No transmission. No approval or verified customer evidence. Review before sharing."};
+}
+function brief(data){
+ const md=x=>String(x).replace(/\|/g,"\\|");
+ const lines=[t(Z("# 800V DC 决策简报","# 800V DC decision brief")),"","SE-DDE-001 · CML-PDRE-001 · v0.2 · PUBLIC BETA",t(Z("本地未验证条件；不是工程、采购、安全或投资意见。","Unverified local context; not engineering, procurement, safety or investment advice.")),"",t(Z("## 决策条件","## Decision context")),"",data.context_kind+(data.preset?" / "+data.preset:""),...fields.filter(f=>Object.hasOwn(data.context_labels,f.id)).map(f=>"- "+t(f.label)+": "+data.context_labels[f.id]),"",t(Z("## 当前停点","## Current stop point")),"",data.outcome.headline,data.outcome.boundary,"",data.outcome.rule_explanation,"",t(Z("已知：","Supported: "))+data.outcome.supports,t(Z("未建立：","Unestablished: "))+data.outcome.does_not_establish,"",t(Z("## 下一条证据","## Next evidence")),"",...Object.entries(data.minimum_next_evidence).map(([k,v])=>"- "+k+": "+v),"",t(Z("## 待核验缺口","## Open review gaps")),"",...data.gaps.flatMap(g=>["### "+g.title+" ("+g.state+")",t(Z("本地材料状态：","Local material status: "))+t(availabilityOpts[g.availability]),g.minimum_evidence,g.review_owner,g.change_condition,...g.source_urls.map(u=>"- "+u),""]),t(Z("## 公开证据 / 审核回执","## Public evidence / review receipt")),"",data.public_snapshot.state,"Frozen: "+data.public_snapshot.frozen_at,"Review: "+data.public_snapshot.review_id+" / "+data.public_snapshot.review_completed_at,...Object.values(data.public_snapshot.urls).map(u=>"- "+u),"",...data.evidence.flatMap(e=>["### "+e.reference_id+" ("+e.date+")",e.role,e.supports,e.does_not_establish,...e.source_urls.map(u=>"- "+u),""]),data.privacy];
+ return lines.join("\n");
+}
+function download(name,fileType,body){
+ const a=document.createElement("a"),url=URL.createObjectURL(new Blob([body],{type:fileType}));a.href=url;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000);$("toast").textContent=t(Z("已发起本地下载（未发送）。","Local download initiated (not transmitted)."));
+}
+$("scenarios").addEventListener("click",e=>{const key=e.target.dataset.preset;if(presets[key]){contextTouched=true;ctx={...presets[key].ctx};scenario=key;availability={};expanded.clear();render();}});
+$("reset").addEventListener("click",()=>{ctx={...defaults};scenario=null;availability={};expanded.clear();fb={trial:"",role:"",before:"",after:"",effect:""};baseline=null;contextTouched=false;$("feedbackStatus").textContent="";$("toast").textContent="";render();});
+$("langBtn").addEventListener("click",()=>{lang=lang==="zh"?"en":"zh";render();});
+$("tabs").addEventListener("click",e=>{if(e.target.dataset.tab){tab=e.target.dataset.tab;renderEvidence();}});
+$("gates").addEventListener("click",e=>{const s=e.target.closest("summary");if(s){const d=s.parentElement,id=d.dataset.gate;if(d.open){expanded.delete(id);expanded.add("closed:"+id);}else{expanded.add(id);expanded.delete("closed:"+id);}}});
+$("gates").addEventListener("change",e=>{const k=e.target.dataset.av;if(gateDefs[k]){contextTouched=true;availability[k]=e.target.value;expanded.add(k);expanded.delete("closed:"+k);renderDecision();requestAnimationFrame(()=>$("av_"+k)?.focus());}});
+$("exportBrief").addEventListener("click",()=>download("SE-DDE-001_800VDC_Decision_Brief_"+lang+".md","text/markdown;charset=utf-8",brief(exportData())));
+$("exportJson").addEventListener("click",()=>download("SE-DDE-001_800VDC_Decision_Overlay.json","application/json;charset=utf-8",JSON.stringify(exportData(),null,2)));
+$("print").addEventListener("click",()=>window.print());
+window.addEventListener("beforeprint",()=>{printOpened=Array.from(document.querySelectorAll(".gate")).filter(d=>!d.open);printOpened.forEach(d=>d.open=true);});
+window.addEventListener("afterprint",()=>{printOpened.forEach(d=>d.open=false);printOpened=[];});
+render();
+</script>
+</body>
+</html>
