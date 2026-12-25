@@ -1,0 +1,82 @@
+{
+  "record": "MOS-SKY-003",
+  "version": "2026-12-25",
+  "snapshotUTC": "2026-12-25T04:25:13Z",
+  "network": "Ethereum mainnet",
+  "startDateUTC": "2026-09-26",
+  "lastFullDayUTC": "2026-12-24",
+  "pool": "0x2621cc0b3f3c079c1db0e80794aa24976f0b9e3c",
+  "sender": "0x374d9c3d5134052bc558f432afa1df6575f07407",
+  "recipient": "0xbe8e3e3618f7474f8cb1d074a26affef007e98fb",
+  "archiveSwaps": 3947,
+  "canonicalSwaps": 3946,
+  "correction": {
+    "transaction": "0xd22acfc3ca1fc3117fad58cc70e6bb0e31d89230f56d06acea87fa5fd3b77775",
+    "height": 26092133,
+    "canonicalBlockHash": "0xf0106c8bbaf8f2315ff9939f7b576214567ee229e8f4c64f4a32542254586373",
+    "swapLog": 97,
+    "excludedLog": 74,
+    "usdsDifference": "3300",
+    "skyDifference": "42277.753388269711054144"
+  },
+  "depositsDec17to24SKY": "190000000",
+  "directLabelledRouteSKY": "150000000",
+  "salesVerified": null,
+  "ownerOfFunds": null,
+  "netSales": null,
+  "activationBlock": 26704572,
+  "liquidSKY": "87197639.778",
+  "stakedSKY": "218072347.747592997676010539",
+  "retrospectiveDirectTransfers": [
+    {
+      "atUTC": "2026-12-17T23:19:59.000Z",
+      "hash": "0x8491e68524359d3b856f29041f214551ab4bda24ed74265885c3b41b251b20af",
+      "sky": "50000000",
+      "nextHourUTC": "2026-12-18T00:00:00.000Z",
+      "outcome72hAvailable": true
+    },
+    {
+      "atUTC": "2026-12-21T20:22:47.000Z",
+      "hash": "0x4c304f771e559a70e87d922a86f210bbb940de513c3c5ab2fcaa8cd8e7590ca5",
+      "sky": "20000000",
+      "nextHourUTC": "2026-12-21T21:00:00.000Z",
+      "outcome72hAvailable": true
+    },
+    {
+      "atUTC": "2026-12-22T15:55:59.000Z",
+      "hash": "0x2dfe667185e993280eb49988e6e0ec3bc7c51940d8a2dd569922b1f87408b88f",
+      "sky": "20000000",
+      "nextHourUTC": "2026-12-22T16:00:00.000Z",
+      "outcome72hAvailable": false
+    },
+    {
+      "atUTC": "2026-12-23T10:27:11.000Z",
+      "hash": "0xfbeafc7e130ad1ac09d391b7ace00430685dc7c2443511c21f9400bf3c5c3b38",
+      "sky": "20000000",
+      "nextHourUTC": "2026-12-23T11:00:00.000Z",
+      "outcome72hAvailable": false
+    },
+    {
+      "atUTC": "2026-12-23T10:27:35.000Z",
+      "hash": "0x30c37cb9efb71ec73fa93e270c0065e1ebf9e7cf34bb4518a186249a0ab5a441",
+      "sky": "20000000",
+      "nextHourUTC": "2026-12-23T11:00:00.000Z",
+      "outcome72hAvailable": false
+    },
+    {
+      "atUTC": "2026-12-24T09:19:11.000Z",
+      "hash": "0xf4bb5675fc0ead5986143baa12b733b925a7d266592ee5e1431d6f07c058760b",
+      "sky": "20000000",
+      "nextHourUTC": "2026-12-24T10:00:00.000Z",
+      "outcome72hAvailable": false
+    }
+  ],
+  "prospective": {
+    "activationUTC": "2026-12-25T03:17:13.780Z",
+    "events": 0,
+    "matured": 0,
+    "H1": "INSUFFICIENT_EVIDENCE",
+    "H2": "INSUFFICIENT_EVIDENCE",
+    "statisticalPlanSHA256": "01d67e2bd500e807c204da2dcf58a681f2bba6d9e8cda30239f7d2f3ec1dd951"
+  }
+}

@@ -84,11 +84,12 @@ def asset_page(asset,identity,records,metrics,graph,rules,risks,events,outcomes,
         "The replay includes actual captures only. Select an unverified cutoff to see its gaps." if real_count else
         "No actual observations are available for replay.")
     payload=json.dumps({**view,"states":STATES},ensure_ascii=False).replace("<","\\u003c")
+    sky_note=link(ROUTE+"sky/supply-flows-2026-12-25/", "SKY supply flows · 25 Dec 2026") if asset=="SKY" else ""
     static_disabled=" disabled" if real_count<2 else ""
     return f'''<header class="atlas-asset-head">
 <p class="eyebrow">SE-MVR-001 · Evidence evolution</p>
 <h1>{asset} <span>{h(identity["mechanism"])}</span></h1>
-<nav class="mvr-links" aria-label="Asset sections">{link("#evolution","Evidence Evolution")}{link("#chain","Evidence Chain")}{link("#history","Record History")}{link("#validation","Prospective Validation")}</nav></header>
+<nav class="mvr-links" aria-label="Asset sections">{link("#evolution","Evidence Evolution")}{link("#chain","Evidence Chain")}{link("#history","Record History")}{link("#validation","Prospective Validation")}{sky_note}</nav></header>
 <section class="atlas-case" id="evolution" data-mvr-asset="{asset}" aria-labelledby="evolution-title">
 <div class="atlas-section-title"><h2 id="evolution-title">Structural evidence</h2><a href="evidence.json">Evidence graph JSON</a></div>
 <div class="atlas-replay"><div id="replay-date" role="group" aria-label="Observation date and time in UTC" aria-describedby="replay-note">{date_options}</div>
@@ -131,7 +132,7 @@ def capture_summary(snapshots):
     period=times[0].strftime("%d %b %Y")
     if len(dates)>1:
         period+=" – "+times[-1].strftime("%d %b %Y")
-    return (f"Latest capture · {display_time(times[-1])}. "
+    return (f"Latest capture · {display_time(times[-1].isoformat())}. "
             f"Recorded {len(times)} {'captures' if len(times)!=1 else 'capture'} across {len(dates)} UTC "
             f"{'dates' if len(dates)>1 else 'date'} ({period}).")
 
