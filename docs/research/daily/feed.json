@@ -2,6 +2,30 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2026-12-26",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-26T15:03:33.631723+00:00",
+      "sha256": "3b021f219bf43aba13124f74b3e41f1787397095d4acff7ae71196545d05df31",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-26/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-mos-cboe-bzx-overnight-bands-2026-12-07",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-26T15:03:33.629128+00:00",
+      "sha256": "20d5ec1f8b13cd8382faf5b27932ce95cccc2bf4ab672d8dbd509359bb46bd6a",
+      "url": "https://structurevidence.org/research/daily/records/lr-mos-cboe-bzx-overnight-bands-2026-12-07/"
+    },
+    {
+      "event_at": null,
+      "id": "lr-mos-nasdaq-night-clearing-notice-2026-10-05",
+      "kind": "PUBLIC_OBSERVATION",
+      "observed_at": "2026-12-26T15:03:33.626800+00:00",
+      "sha256": "99adb24b332bae62c39a27457cc2e50724d45bd8188ec28a5d7bade55e099ed9",
+      "url": "https://structurevidence.org/research/daily/records/lr-mos-nasdaq-night-clearing-notice-2026-10-05/"
+    },
+    {
+      "event_at": null,
       "id": "lr-coverage-2026-12-20",
       "kind": "OPERATIONAL_STATUS",
       "observed_at": "2026-12-20T15:04:56.621254+00:00",

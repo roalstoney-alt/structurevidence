@@ -1,0 +1,106 @@
+{
+  "alternative_explanations": [
+    "Milestones in separate contracts can describe different physical scopes and do not resolve the actual commissioning date."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-BESS-SODIUM-001",
+  "case_slug": "sodium-ion-bess",
+  "completed_at": "2026-12-26T15:02:17.801737+00:00",
+  "conclusion": "The review confirms planning and attributed shipment. Exact CATL commissioning and customer acceptance at Renqiu remain unverified.",
+  "counterevidence": [
+    "Dated trade reporting describes shipment and uncertain grid timing. No primary completion or acceptance receipt was found through the selected search routes."
+  ],
+  "falsification_conditions": [
+    "An original grid-operator or owner receipt that identifies the subsystem, date and acceptance scope would reopen assessment."
+  ],
+  "findings": [
+    "The December 25 date appears as a schedule in the original procurement notice. A separate transmission works document also describes a planned milestone."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded date.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-20/sodium-ion-bess/se-review-20261220-se-bess-sodium-001-01.json"
+  ],
+  "queries": [
+    "Renqiu December 25 and 26 commissioning or acceptance, operator or regulator",
+    "PowerChina and grid-operator primary release search and dated tender versus trade press"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261226-SE-BESS-SODIUM-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named sodium-ion BESS operation, Renqiu grid commissioning and customer acceptance",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "EPC award specified December 25 as a planned full-capacity date.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-EPC",
+      "published_at": "2026-09-01",
+      "publisher": "Beijing Public Resources Trading Service",
+      "retrieved_at": "2026-12-26T15:01:08.642672+00:00",
+      "role": "OWNER_PROCUREMENT",
+      "sha256": "a38785bd26db860de082312f7a85719fab07a2485de5992882234f543a504c80",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Separate transmission works tender and planned schedule.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-TENDER",
+      "published_at": "2026-11-18",
+      "publisher": "Beijing Public Resources Trading Service",
+      "retrieved_at": "2026-12-26T15:01:07.643652+00:00",
+      "role": "OWNER_PROCUREMENT",
+      "sha256": "7d8d9e37680c257b5762f45c3524d1b3470220be9bf271cd48cd5642a8a53335",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20261118/5792127.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Reported shipment and qualified timing. Shares the underlying supplier claim.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-RENQIU",
+      "published_at": "2026-12-21",
+      "publisher": "ESS News",
+      "retrieved_at": "2026-12-26T15:01:07.534992+00:00",
+      "role": "ATTRIBUTED_REPORT",
+      "sha256": "ec6c6358f58a072b860d0dfea453fdad43c561f014468ce9e021365468253dcc",
+      "url": "https://www.ess-news.com/2026/12/21/catl-ships-its-first-sodium-ion-storage-systems-in-china/"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Product and planned supply disclosure.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL",
+      "published_at": "2026-06-22",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-26T15:01:05.758709+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Distinct named Heze sodium subsystem and supplier statement.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-BENAN",
+      "published_at": null,
+      "publisher": "BENAN Energy",
+      "retrieved_at": "2026-12-26T15:01:06.308323+00:00",
+      "role": "SUPPLIER",
+      "sha256": "ecc7b2569ebe14d62468977a45de2f26917504088155d90b185d345da23a18ef",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    }
+  ],
+  "started_at": "2026-12-26T15:01:05.327611+00:00",
+  "unknowns": [
+    "Grid energization receipt, owner acceptance, and applicable sodium-system identity and operating period."
+  ],
+  "visibility": "PUBLIC"
+}

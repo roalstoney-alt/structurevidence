@@ -290,42 +290,42 @@
         ]
       },
       "latest_recorded_review": {
-        "review_id": "SE-REVIEW-20261220-SE-IRK-LAB-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Consolidated public authority and indirect surveillance follow-up",
+        "review_id": "SE-REVIEW-20261226-SE-IRK-LAB-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Consolidated direct authority and indirect surveillance check",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The reviewed public evidence supplies no new basis for a change in the recorded case scope.",
-        "receipt_url": "/cases/reviews/2026-12-20/irkutsk-lab-worker-death/se-review-20261220-se-irk-lab-001-01.json"
+        "conclusion": "The published case scope remains supported at its existing boundary. The bounded check found no later qualifying correction.",
+        "receipt_url": "/cases/reviews/2026-12-26/irkutsk-lab-worker-death/se-review-20261226-se-irk-lab-001-01.json"
       },
       "latest_complete_review": {
-        "review_id": "SE-REVIEW-20261220-SE-IRK-LAB-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Consolidated public authority and indirect surveillance follow-up",
+        "review_id": "SE-REVIEW-20261226-SE-IRK-LAB-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Consolidated direct authority and indirect surveillance check",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The reviewed public evidence supplies no new basis for a change in the recorded case scope.",
-        "receipt_url": "/cases/reviews/2026-12-20/irkutsk-lab-worker-death/se-review-20261220-se-irk-lab-001-01.json"
+        "conclusion": "The published case scope remains supported at its existing boundary. The bounded check found no later qualifying correction.",
+        "receipt_url": "/cases/reviews/2026-12-26/irkutsk-lab-worker-death/se-review-20261226-se-irk-lab-001-01.json"
       },
       "latest_bounded_assessment": {
-        "review_id": "SE-REVIEW-20261220-SE-IRK-LAB-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Consolidated public authority and indirect surveillance follow-up",
+        "review_id": "SE-REVIEW-20261226-SE-IRK-LAB-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Consolidated direct authority and indirect surveillance check",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The reviewed public evidence supplies no new basis for a change in the recorded case scope.",
-        "receipt_url": "/cases/reviews/2026-12-20/irkutsk-lab-worker-death/se-review-20261220-se-irk-lab-001-01.json"
+        "conclusion": "The published case scope remains supported at its existing boundary. The bounded check found no later qualifying correction.",
+        "receipt_url": "/cases/reviews/2026-12-26/irkutsk-lab-worker-death/se-review-20261226-se-irk-lab-001-01.json"
       },
       "review_summary_url": "/cases/irkutsk-lab-worker-death/current-assessment/",
       "current_review_period": {
-        "start": "2026-12-20",
-        "assessed_date": "2026-12-20",
+        "start": "2026-12-26",
+        "assessed_date": "2026-12-26",
         "status": "BOUNDED_REVIEW_COMPLETE"
       }
     },
@@ -449,15 +449,15 @@
       "last_canonical_state_change": null,
       "latest_evidence_event": null,
       "latest_recorded_review": {
-        "review_id": "SE-REVIEW-20261220-SE-BESS-SODIUM-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Named sodium-ion operation and exact Renqiu commissioning and customer acceptance",
+        "review_id": "SE-REVIEW-20261226-SE-BESS-SODIUM-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Named sodium-ion BESS operation, Renqiu grid commissioning and customer acceptance",
         "result": "REVIEW_INCOMPLETE",
         "review_complete": false,
         "new_evidence_ids": [],
-        "conclusion": "The directly checked sources preserve the difference between named supplier-reported evidence and an exact CATL acceptance case.",
-        "receipt_url": "/cases/reviews/2026-12-20/sodium-ion-bess/se-review-20261220-se-bess-sodium-001-01.json"
+        "conclusion": "The review confirms planning and attributed shipment. Exact CATL commissioning and customer acceptance at Renqiu remain unverified.",
+        "receipt_url": "/cases/reviews/2026-12-26/sodium-ion-bess/se-review-20261226-se-bess-sodium-001-01.json"
       },
       "latest_complete_review": {
         "review_id": "SE-REVIEW-20261209-SE-BESS-SODIUM-001-01",
@@ -471,20 +471,20 @@
         "receipt_url": "/cases/reviews/2026-12-09/sodium-ion-bess/se-review-20261209-se-bess-sodium-001-01.json"
       },
       "latest_bounded_assessment": {
-        "review_id": "SE-REVIEW-20261220-SE-BESS-SODIUM-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Named sodium-ion operation and exact Renqiu commissioning and customer acceptance",
+        "review_id": "SE-REVIEW-20261226-SE-BESS-SODIUM-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Named sodium-ion BESS operation, Renqiu grid commissioning and customer acceptance",
         "result": "REVIEW_INCOMPLETE",
         "review_complete": false,
         "new_evidence_ids": [],
-        "conclusion": "The directly checked sources preserve the difference between named supplier-reported evidence and an exact CATL acceptance case.",
-        "receipt_url": "/cases/reviews/2026-12-20/sodium-ion-bess/se-review-20261220-se-bess-sodium-001-01.json"
+        "conclusion": "The review confirms planning and attributed shipment. Exact CATL commissioning and customer acceptance at Renqiu remain unverified.",
+        "receipt_url": "/cases/reviews/2026-12-26/sodium-ion-bess/se-review-20261226-se-bess-sodium-001-01.json"
       },
       "review_summary_url": "/cases/sodium-ion-bess/current-assessment/",
       "current_review_period": {
-        "start": "2026-12-20",
-        "assessed_date": "2026-12-20",
+        "start": "2026-12-26",
+        "assessed_date": "2026-12-26",
         "status": "REVIEW_INCOMPLETE"
       }
     },
@@ -548,42 +548,42 @@
         ]
       },
       "latest_recorded_review": {
-        "review_id": "SE-REVIEW-20261220-CML-PDRE-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Named 800 VDC operation, validation and replication checked against vendor scope",
+        "review_id": "SE-REVIEW-20261226-CML-PDRE-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Named 800 VDC operation, independent measurement and replication",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The checked material leaves the independent performance and comparable replication gates open.",
-        "receipt_url": "/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json"
+        "conclusion": "The established operation claims retain their recorded scope. Independent comparable field measurements and replication were outside the verified material.",
+        "receipt_url": "/cases/reviews/2026-12-26/800vdc/se-review-20261226-cml-pdre-001-01.json"
       },
       "latest_complete_review": {
-        "review_id": "SE-REVIEW-20261220-CML-PDRE-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Named 800 VDC operation, validation and replication checked against vendor scope",
+        "review_id": "SE-REVIEW-20261226-CML-PDRE-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Named 800 VDC operation, independent measurement and replication",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The checked material leaves the independent performance and comparable replication gates open.",
-        "receipt_url": "/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json"
+        "conclusion": "The established operation claims retain their recorded scope. Independent comparable field measurements and replication were outside the verified material.",
+        "receipt_url": "/cases/reviews/2026-12-26/800vdc/se-review-20261226-cml-pdre-001-01.json"
       },
       "latest_bounded_assessment": {
-        "review_id": "SE-REVIEW-20261220-CML-PDRE-001-01",
-        "started_at": "2026-12-20T15:03:27.428881+00:00",
-        "completed_at": "2026-12-20T15:06:15.676941+00:00",
-        "scope": "Named 800 VDC operation, validation and replication checked against vendor scope",
+        "review_id": "SE-REVIEW-20261226-CML-PDRE-001-01",
+        "started_at": "2026-12-26T15:01:05.327611+00:00",
+        "completed_at": "2026-12-26T15:02:17.801737+00:00",
+        "scope": "Named 800 VDC operation, independent measurement and replication",
         "result": "BOUNDED_REVIEW_COMPLETE",
         "review_complete": true,
         "new_evidence_ids": [],
-        "conclusion": "The checked material leaves the independent performance and comparable replication gates open.",
-        "receipt_url": "/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json"
+        "conclusion": "The established operation claims retain their recorded scope. Independent comparable field measurements and replication were outside the verified material.",
+        "receipt_url": "/cases/reviews/2026-12-26/800vdc/se-review-20261226-cml-pdre-001-01.json"
       },
       "review_summary_url": "/cases/800vdc/current-assessment/",
       "current_review_period": {
-        "start": "2026-12-20",
-        "assessed_date": "2026-12-20",
+        "start": "2026-12-26",
+        "assessed_date": "2026-12-26",
         "status": "BOUNDED_REVIEW_COMPLETE"
       }
     }
@@ -607,5 +607,5 @@
       "review_summary_url": "/cases/external/figure-ai-bmw/current-assessment/"
     }
   ],
-  "administrative_projection_generated_at": "2026-12-20T15:06:50+00:00"
+  "administrative_projection_generated_at": "2026-12-26T15:02:33+00:00"
 }

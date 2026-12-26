@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "Physical installation, commercial operation and performance confirmation can become documented at different points."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "completed_at": "2026-12-26T15:02:17.801737+00:00",
+  "conclusion": "The established operation claims retain their recorded scope. Independent comparable field measurements and replication were outside the verified material.",
+  "counterevidence": [
+    "The portfolio release supplies product scope. The visitor report concerns the same pilot and supplies no independent operating measurements."
+  ],
+  "falsification_conditions": [
+    "An original independently attributable per-site measurement series could reopen the qualification."
+  ],
+  "findings": [
+    "Direct operator and manufacturer records were reread. The third-party report described the existing Galaxy pilot."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded date.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-20/800vdc/se-review-20261220-cml-pdre-001-01.json"
+  ],
+  "queries": [
+    "December 26 named operator deployment, energization and measurements",
+    "Vendor and third-party scope check for Chindata, Envision and Vertiv"
+  ],
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "review_complete": true,
+  "review_id": "SE-REVIEW-20261226-CML-PDRE-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named 800 VDC operation, independent measurement and replication",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Named Sangyuan operation as reported by Chindata.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CHINDATA",
+      "published_at": "2026-07-02",
+      "publisher": "Chindata",
+      "retrieved_at": "2026-12-26T15:01:08.960619+00:00",
+      "role": "OPERATOR",
+      "sha256": "f6574668d2562e3f31e9d7b3b8805540a5305a3b99428d9b6293ce30561fd024",
+      "url": "https://www.chindatagroup.com/media/news/533.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Operator-reported named live workloads.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ENVISION",
+      "published_at": "2026-11-02",
+      "publisher": "Envision via PR Newswire",
+      "retrieved_at": "2026-12-26T15:01:05.641446+00:00",
+      "role": "OPERATOR",
+      "sha256": "9a79db3e58ad030c3dd0e0684bf0c8949d04f76232beacf37d7e42531f616dff",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Previously reviewed product portfolio statement.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-VERTIV",
+      "published_at": "2026-11-17",
+      "publisher": "Vertiv",
+      "retrieved_at": "2026-12-26T15:01:06.314341+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "60de4c018688006416698ddd3f7d4bedda6d220ec11a5ae21c281e585766d7af",
+      "url": "https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Previously reviewed visitor report, same Galaxy site.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-SEMI",
+      "published_at": "2026-11-07",
+      "publisher": "SemiAnalysis",
+      "retrieved_at": "2026-12-26T15:01:06.191657+00:00",
+      "role": "SITE_VISIT",
+      "sha256": "9a1e475c049ed508999830e2c21c843d851d9b122e455e9ba0ff196389469ca2",
+      "url": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner"
+    }
+  ],
+  "started_at": "2026-12-26T15:01:05.327611+00:00",
+  "unknowns": [
+    "Test boundary, comparable measurement duration and independent responsible parties."
+  ],
+  "visibility": "PUBLIC"
+}

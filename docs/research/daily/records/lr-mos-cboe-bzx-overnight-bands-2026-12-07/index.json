@@ -1,0 +1,22 @@
+{
+  "event_at": null,
+  "id": "lr-mos-cboe-bzx-overnight-bands-2026-12-07",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-26T15:01:06.758073+00:00",
+  "limitations": "The filing establishes policy and exchange identity. It provides no actual execution receipt or evidence about the start of a Nasdaq execution in the registered instruments.",
+  "observed_at": "2026-12-26T15:03:33.629128+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.758073+00:00",
+      "role": "PRIMARY",
+      "sha256": "58b064469a765dfd149f9349635be70d73021453a77680b730eee292e8ec4eb1",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24704.htm"
+    }
+  ],
+  "summary": "The December 7, 2026 Federal Register published the notice for Cboe BZX filing SR-CboeBZX-2026-099. The SEC waived the operative delay for the filing implementing the overnight protection requirements under the national plan. BZX is a distinct venue and this record helps distinguish which market a reported trade pertains to.",
+  "supersedes": null,
+  "title": "December 7 notice records Cboe BZX overnight price band rules",
+  "visibility": "PUBLIC"
+}

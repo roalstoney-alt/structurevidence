@@ -1,0 +1,73 @@
+{
+  "event_at": null,
+  "id": "lr-coverage-2026-12-26",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-26T15:01:07.471684+00:00",
+  "limitations": "These bounded records supply method and operating context. The reviewed evidence does not establish new accepted case states or an instrument-level first-session execution.",
+  "observed_at": "2026-12-26T15:03:33.631723+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.870012+00:00",
+      "role": "PRIMARY",
+      "sha256": "ef49501358927156f111029cee48c4de8c60497bfa08cc4d5cb39b15f40c79a9",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20297.htm"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.758073+00:00",
+      "role": "PRIMARY",
+      "sha256": "58b064469a765dfd149f9349635be70d73021453a77680b730eee292e8ec4eb1",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24704.htm"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.916351+00:00",
+      "role": "PRIMARY",
+      "sha256": "dc77f96bfa7f8be7d2ab595c73f89ed99ad4ce5f0be9e4343e00a8fb9d5be4d0",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:05.758709+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.308323+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "ecc7b2569ebe14d62468977a45de2f26917504088155d90b185d345da23a18ef",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:07.086129+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [
+        "https://structurevidence.org/cases/publication-status-v0.1.json"
+      ],
+      "retrieved_at": "2026-12-26T15:01:07.149798+00:00",
+      "role": "DEPENDENT",
+      "sha256": "0fcc110377b529376b448465f57c1bc291dc825334f9312af2162545fe067796",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/activation-projection-v0.2.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:07.471684+00:00",
+      "role": "PRIMARY",
+      "sha256": "6ba4703d348b0ed61f5c9ea14c8b61dcb58544d807e6ed66df3aa9cd99d8cd7b",
+      "url": "https://structurevidence.org/research/market-value-reconstruction/daily/2026-12-26.json"
+    }
+  ],
+  "summary": "The Nasdaq clearing notice and Cboe BZX price-band filing clarify distinct parts of overnight market structure. The first eligible Nasdaq-executed QQQ or IBIT trade is still unverified. Independent data-center measurements and sodium-ion subsystem acceptance remain open in the checked record. Anthropic has public first-phase evidence and a pending activation overlay. The distinct SE-MVR-001 daily record reports partial source availability.",
+  "supersedes": null,
+  "title": "December 26 research coverage and evidence boundaries",
+  "visibility": "PUBLIC"
+}

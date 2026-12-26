@@ -1,0 +1,22 @@
+{
+  "event_at": null,
+  "id": "lr-mos-nasdaq-night-clearing-notice-2026-10-05",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-26T15:01:06.870012+00:00",
+  "limitations": "A clearing arrangement supplies context on access and settlement. It provides no first-session execution in QQQ or IBIT, so the instrument-level MOS-SE-235-001 threshold remains open.",
+  "observed_at": "2026-12-26T15:03:33.626800+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-26T15:01:06.870012+00:00",
+      "role": "PRIMARY",
+      "sha256": "ef49501358927156f111029cee48c4de8c60497bfa08cc4d5cb39b15f40c79a9",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-05/html/2026-20297.htm"
+    }
+  ],
+  "summary": "The October 5, 2026 Federal Register published the notice of Nasdaq filing SR-NASDAQ-2026-084. It describes a requirement that members using another member for clearing document that the designated clearing member accepts responsibility for their Night Session trades. The filing distinguishes clearing arrangements from the separate conditions for commencing trading.",
+  "supersedes": null,
+  "title": "Nasdaq night-session clearing requirements in the October 5 notice",
+  "visibility": "PUBLIC"
+}
