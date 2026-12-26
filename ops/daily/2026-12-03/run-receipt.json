@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-03",
+  "task_id": "6aba2674e6448191867d0890ad2cc1ed",
+  "recorded_at": "2026-12-03T14:09:11.169Z",
+  "phases": {
+    "scheduled": {
+      "status": "VERIFIED_CONFIGURATION",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Singapore:20261014T220000\nRRULE:FREQ=DAILY;BYHOUR=22;BYMINUTE=0\nEND:VEVENT"
+    },
+    "enabled": {
+      "status": "VERIFIED_TRUE",
+      "tasks_created_or_changed": 0
+    },
+    "started": {
+      "status": "VERIFIED_SCHEDULER_RECEIPT",
+      "at": "2026-12-03T14:01:55.670388Z"
+    },
+    "search_completed": {
+      "status": "BOUNDED_CHECKS_COMPLETED_FULL_REVIEWS_INCOMPLETE",
+      "cases": 6,
+      "source_cutoff": "2026-12-03T14:06:07.332Z"
+    },
+    "artifact_created": {
+      "status": "FIVE_FILES_COMMITTED_AND_EXACT_READBACK",
+      "commit_sha": "852d2044cdac4db67702dcb21126fb10da189c62",
+      "files": [
+        {
+          "path": "ops/daily/2026-12-03/case-observations.json",
+          "matches": true,
+          "blob_sha": "8caab6ad724a449201a8eb72b76474c96d4036f6"
+        },
+        {
+          "path": "ops/daily/2026-12-03/external-feedback-ledger.json",
+          "matches": true,
+          "blob_sha": "395e05edd348eb7e2c0e4562b8dd0ba3a09e6248"
+        },
+        {
+          "path": "ops/daily/2026-12-03/source-receipts.json",
+          "matches": true,
+          "blob_sha": "01639f8f6956845551015722b9e7117dd0fa1c92"
+        },
+        {
+          "path": "ops/daily/2026-12-03/deduplication-corrections.json",
+          "matches": true,
+          "blob_sha": "3af953226c12250a720d66130da256e16731c6b1"
+        },
+        {
+          "path": "ops/daily/2026-12-03/report.md",
+          "matches": true,
+          "blob_sha": "bbbde3820af6f7c6d1ea21d2b48a38480b4d12d1"
+        }
+      ],
+      "pr": "https://github.com/roalstoney-alt/structurevidence/pull/107"
+    },
+    "delivered": {
+      "status": "UNKNOWN_PLATFORM_DELIVERY_RECEIPT",
+      "boundary": "Dated chat report follows save; persistence is not delivery or publication proof."
+    },
+    "verified": {
+      "status": "PARTIAL_PRODUCTION_AND_ARTIFACT_BYTES",
+      "complete_reviews": 0,
+      "new_review_ids": 0
+    }
+  },
+  "safety": {
+    "append_only": true,
+    "main_modified": false,
+    "old_prs_replaced": false,
+    "merged": false,
+    "deployed": false,
+    "X_POST_SENT": 0,
+    "LINKEDIN_POST_SENT": 0,
+    "outreach_sent": 0,
+    "posting_credentials_read": false,
+    "social_write_endpoints_called": false,
+    "synthetic_customer_POSTs": 0,
+    "production_POST_idempotency": "NOT_OBSERVED",
+    "canonical_rdl": "NOT_RUN",
+    "private_intake_admin": "SOURCE_NOT_ACCESSIBLE",
+    "privacy": "PRIVACY_SAFE",
+    "internal_synthetic": "EXCLUDED"
+  },
+  "continuity": {
+    "Dec2": "REVIEW_DELIVERY_NOT_VERIFIED_NO_BACKFILL"
+  },
+  "weekly": {
+    "sunday": "NOT_DUE",
+    "monday_SOCSM": "NOT_DUE"
+  },
+  "cost": {
+    "full_verification_cost": "COST_NOT_ESTABLISHED",
+    "savings": "NOT_ESTABLISHED",
+    "reuse_rate": "UNKNOWN",
+    "correction_latency": "UNKNOWN"
+  },
+  "posts": {
+    "X": "WEBSITE_PUBLICATION_BLOCKED_NO_VERIFIABLE_POST_CANDIDATE",
+    "LinkedIn": "WEBSITE_PUBLICATION_BLOCKED_NO_VERIFIABLE_POST_CANDIDATE",
+    "utf8_sha256": null,
+    "unicode_characters": null
+  },
+  "cross_project": {
+    "CML": "Dec3 independent result text read; source duplicate independently reconciled; project artifact DELIVERY_BLOCKED self-reported",
+    "LoveTimeline": "Latest Dec1 result only,not Dec3 execution",
+    "Pinterest": "FRESH_METRICS_NOT_READ_UNKNOWN",
+    "FDE": "INTERNAL_RECEIPT_NOT_READ_UNKNOWN_OUTREACH_HOLD"
+  }
+}

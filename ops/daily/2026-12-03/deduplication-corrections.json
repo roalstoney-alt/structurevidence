@@ -1,0 +1,17 @@
+{
+  "recorded_at": "2026-12-03T14:06:07.332Z",
+  "case_id": "CML-PDRE-001",
+  "candidate_url": "https://www.chindatagroup.com/media/news/533.html",
+  "source_published_at": "2026-07-02",
+  "classification": "DUPLICATE_EXISTING_ACCEPTED_SOURCE",
+  "duplicate_of": "L1-EV-CML-PDRE-001-FIELD-DEPLOYMENT-001",
+  "canonical_page": "https://structurevidence.org/cases/800vdc/",
+  "canonical_page_body_sha256": "06c69bfdbca2ccb5bce25c487319d04ecd5067eea7ff54d2c9228f5f42222cfa",
+  "increment": {
+    "new_sites": 0,
+    "new_independent_sources": 0,
+    "new_events": 0
+  },
+  "history_edited": false,
+  "next_observable": "Independent accepted repeat deployment, not rediscovery of the original source."
+}
