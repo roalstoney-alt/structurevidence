@@ -1,0 +1,58 @@
+{
+  "date": "2026-11-29",
+  "week": "2026-W48",
+  "period_start": "2026-11-23",
+  "period_end": "2026-11-29",
+  "status": "PARTIAL",
+  "review_id": null,
+  "review_complete": false,
+  "coverage": {
+    "actual_daily_artifacts_read": [
+      "2026-11-27 main publication",
+      "2026-11-28 PR103 draft",
+      "2026-11-29 current bounded observations"
+    ],
+    "unreconciled_days": [
+      "2026-11-23",
+      "2026-11-24",
+      "2026-11-25",
+      "2026-11-26"
+    ],
+    "boundary": "Not a completed seven-day audit. Drafts and published records kept separate."
+  },
+  "original_three_cases": [
+    {
+      "case_id": "CML-PDRE-001",
+      "synthesis": "Accepted single instance retained. Operator-origin live-load release, manufacturing capacity reservation and independently accepted repeat deployment are separate classes.",
+      "next_evidence": "Third-party or customer acceptance plus site-specific operating series and repeat deployment.",
+      "source_dependency": "Envision -> issuer-distributed PRNewswire -> syndicated coverage is one origin, not multiple independent tests.",
+      "status": "REVIEW_INCOMPLETE"
+    },
+    {
+      "case_id": "SE-BESS-SODIUM-001",
+      "synthesis": "Heze source already PR91; Liangshan source already PR103 candidate. Off-grid microgrids and sodium subsystem of a hybrid station do not establish general grid-scale acceptance.",
+      "next_evidence": "Exact site/operator acceptance original and dated winter performance series.",
+      "source_dependency": "Company statements quoted in press remain source-party-attributed until independently measured.",
+      "status": "REVIEW_INCOMPLETE"
+    },
+    {
+      "case_id": "SE-IRK-LAB-001",
+      "synthesis": "WHO/IHR public chronology retained; diagnosis not established. No scientific revision inferred from raw HTML hash variation.",
+      "next_evidence": "Dated WHO/IHR or regulator original resolving an identified public claim.",
+      "source_dependency": "WHO reporting IHR NFP statements is not independent laboratory verification.",
+      "status": "REVIEW_INCOMPLETE"
+    }
+  ],
+  "public_research_question": {
+    "publication_status": "PENDING_HUMAN_REVIEW",
+    "question": "What operator-signed acceptance record and time-stamped winter operating data support the Liangshan sodium-ion microgrid disclosures, and within which site-specific load and temperature boundaries?",
+    "falsifiable_stop": "Acceptance wording and measured dates/availability/energy-delivery records could strengthen a bounded site claim; mismatched site/model, unachieved service requirements or contradictory logs could weaken it. No numerical threshold invented without a source-defined service requirement.",
+    "source_url": "https://epaper.scdaily.cn/shtml/scrb/20261127/1095526.html",
+    "event_date": null,
+    "source_published_at": "2026-11-27",
+    "knowledge_cutoff": "2026-11-29T14:02:21Z",
+    "boundary": "Research question only, not verified operation, external challenge, outreach or publication. Reuses PR103 source candidate; no new unique event count."
+  },
+  "monday_SOCSM": "NOT_DUE",
+  "research_freeze": "RETAINED_NO_NEW_PILOT"
+}
