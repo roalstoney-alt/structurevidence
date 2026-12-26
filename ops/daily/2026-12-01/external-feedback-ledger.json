@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-01",
+  "privacy": "PRIVACY_SAFE",
+  "internal_synthetic": "INTERNAL_SYNTHETIC_EXCLUDED",
+  "metrics": {
+    "VERIFIED_EXTERNAL_CHALLENGES": {
+      "TODAY": "UNKNOWN",
+      "CUMULATIVE": "UNKNOWN",
+      "boundary": "PRIVATE_INTAKE_ADMIN_MESSAGES_SOURCE_NOT_ACCESSIBLE",
+      "new_verified_events_established_in_read_scope": 0
+    },
+    "VERIFIED_DECISION_CITATIONS": {
+      "TODAY": "UNKNOWN",
+      "CUMULATIVE": "UNKNOWN",
+      "boundary": "PRIVATE_INTAKE_ADMIN_MESSAGES_SOURCE_NOT_ACCESSIBLE",
+      "new_verified_events_established_in_read_scope": 0
+    },
+    "VERIFIED_INBOUND_DECISION_REQUESTS": {
+      "TODAY": "UNKNOWN",
+      "CUMULATIVE": "UNKNOWN",
+      "boundary": "PRIVATE_INTAKE_ADMIN_MESSAGES_SOURCE_NOT_ACCESSIBLE",
+      "new_verified_events_established_in_read_scope": 0
+    }
+  },
+  "events": [
+    {
+      "feedback_event_id": "SE-EFL-20261201-CITATION-FOLLOWUP-001",
+      "first_observed_at": "2026-11-27",
+      "first_observed_precision": "DAY_THIS_RUN_NOT_PROVEN_GLOBAL_FIRST",
+      "channel": "PUBLIC_EXTERNAL_ARTICLE",
+      "case_id": "SE-AI-COMPUTE-OBLIGATIONS-001",
+      "feedback_type": "CITATION",
+      "external_actor_verification": "UNVERIFIED",
+      "evidence_reference_or_RESTRICTED": "Public article references the StructEvidence Anthropic case in its source list and says a liquidity/commitments graphic uses it alongside another source. This establishes observable source use only, not accuracy or actual decision adoption.",
+      "public_safe_source_url_or_PRIVATE": "https://thuthuatai.net/anthropic-900-ty-junk-bond/",
+      "linked_claim_id": null,
+      "source_cutoff": "2026-11-26T18:20:00+07:00",
+      "private_access_boundary": "PUBLIC_HTML_ONLY; no personal identifiers/intake data collected",
+      "review_status": "PENDING_HUMAN_REVIEW",
+      "decision_dependency": "Actor independence/human provenance, actual decision-material use and exact case version not established.",
+      "action_needed": "Human review of independence, exact cited version and actual decision context. No automatic outreach.",
+      "outcome": "STILL_UNVERIFIED_NO_NEW_UNIQUE_EVENT",
+      "next_followup_at": "2026-12-02",
+      "duplicate_of": "SE-EFL-20261127-CITATION-001",
+      "duplicate_boundary": "No item in current empty approved main ledger; earlier draft/private ledger search incomplete. Do not count globally unique until deduped.",
+      "raw_hash_or_UNAVAILABLE": "161688dc644f6df72bdeeee33d120c405378372de0dbd16df9c7e048e9b7acb3",
+      "source_published_at": "2026-11-26T18:20:00+07:00",
+      "linked_case_version": "NOT_IDENTIFIED_BY_EXTERNAL_ARTICLE",
+      "verified_decision_citation_increment": 0,
+      "linked_production_page": {
+        "url": "https://structurevidence.org/cases/anthropic-compute-obligations/",
+        "http_status": 200,
+        "body_sha256": "54cb99f1cca85b8702a816360992f28fc9dbbfd7ea9c50a1b948a036f3fa2400",
+        "boundary": "Live page reachable. External article did not name a snapshot/version; matching precise cited version remains pending."
+      },
+      "observed_at": "2026-12-01T14:03:32.079Z",
+      "response_hash_changed_since_prior": true,
+      "hash_change_semantics": "Dynamic page hash changed; not a new citation or proven material edit. Exact source version/actor independence/decision use unresolved."
+    }
+  ],
+  "public_log_checks": [
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-CML-001",
+      "observed_at": "2026-12-01T14:01:16.602Z",
+      "status": 200,
+      "sha256": "575e02f4dd1eb55fd9c27e899edec4c856408241129deb494975ec6b350b3205",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-001",
+          "gap_id": "OEG-CML-001",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "NOT_ESTABLISHED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-CML-002",
+      "observed_at": "2026-12-01T14:01:16.602Z",
+      "status": 200,
+      "sha256": "a8f84e449012a27fd23e3387bed2f70dfb9e4ff98bd18e6441690db4ab4d77a5",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-002",
+          "gap_id": "OEG-CML-002",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "NOT_ESTABLISHED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-001",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "sha256": "3ac2bd40436a56cedb4485ef900763f8f42924e92373c036e1665215efa6531b",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-003",
+          "gap_id": "OEG-BESS-001",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "NOT_ESTABLISHED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-BESS-002",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "sha256": "50ea1be59240d5131977c9d01b41591d2084d48da074ea35ab92565ed172faf4",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-004",
+          "gap_id": "OEG-BESS-002",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "NOT_ESTABLISHED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-001",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "sha256": "aa9a8fb647ce9d5b581384ba12359f52b5caa10863135197db5a5d7b1eb485db",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-005",
+          "gap_id": "OEG-ONC-001",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "NOT_ESTABLISHED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    },
+    {
+      "url": "https://structevidence.com/api/gaps/OEG-ONC-002",
+      "observed_at": "2026-12-01T14:01:16.604Z",
+      "status": 200,
+      "sha256": "c8615f815d396f3847a3951cc1d433d5cad0f461b4c7e1cce37b10364add3ab5",
+      "change_log": [
+        {
+          "change_id": "OEG-CHANGE-006",
+          "gap_id": "OEG-ONC-002",
+          "challenge_id": null,
+          "change_type": "GAP_OPENED",
+          "summary": "Initial open evidence gap published under Open Evidence Gap Protocol v0.1.",
+          "attribution": "StructEvidence",
+          "previous_state": null,
+          "new_state": "SUPPORTED",
+          "changed_at": "2026-10-05",
+          "append_only": true
+        }
+      ]
+    }
+  ],
+  "private_access_boundary": "No configured authorized Admin/D1/private-message reader; no credentials or synthetic POST used.",
+  "traction": "No new verified external traction established. Existing public citation lead is a duplicate follow-up, not a new citation. Public surfaces exist; actual readership/decision demand not established."
+}

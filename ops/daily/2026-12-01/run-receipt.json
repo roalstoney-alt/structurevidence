@@ -1,0 +1,108 @@
+{
+  "date": "2026-12-01",
+  "task_id": "6aba2674e6448191867d0890ad2cc1ed",
+  "run_id": "849c57ce-1f6c-832f-aa86-0f8c237627b4",
+  "recorded_at": "2026-12-01T14:05:59.562Z",
+  "stages": {
+    "scheduled": {
+      "status": "VERIFIED_CONFIGURATION",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=Asia/Singapore:20261014T220000\nRRULE:FREQ=DAILY;BYHOUR=22;BYMINUTE=0\nEND:VEVENT"
+    },
+    "enabled": {
+      "status": "VERIFIED_TRUE",
+      "changed_tasks": 0
+    },
+    "started": {
+      "status": "VERIFIED_RECEIPT",
+      "at": "2026-12-01T13:59:30.062650Z"
+    },
+    "search_completed": {
+      "status": "BOUNDED_SEARCH_COMPLETED_FULL_REVIEWS_INCOMPLETE",
+      "cases": 6,
+      "cutoff": "2026-12-01T14:03:32.079Z"
+    },
+    "artifact_created": {
+      "status": "FOUR_FILES_COMMITTED_EXACT_READBACK",
+      "commit_sha": "9fe0365162fd9874ec48d97e43e0b92d00b85092",
+      "files": [
+        {
+          "path": "ops/daily/2026-12-01/case-observations.json",
+          "matches": true,
+          "blob_sha": "66cfefde4aff6dccd60e6d2bfa682ae4d79e47a9"
+        },
+        {
+          "path": "ops/daily/2026-12-01/external-feedback-ledger.json",
+          "matches": true,
+          "blob_sha": "07acdfc89dcdcfbb53dd49db541f04f1899d9aae"
+        },
+        {
+          "path": "ops/daily/2026-12-01/source-receipts.json",
+          "matches": true,
+          "blob_sha": "6d8dca9f5917c4b1c36eae529257a5b63650a8f3"
+        },
+        {
+          "path": "ops/daily/2026-12-01/report.md",
+          "matches": true,
+          "blob_sha": "786677c53d6aeb70f80c8e67a5b1a45bc33aae34"
+        }
+      ],
+      "pr": "https://github.com/roalstoney-alt/structurevidence/pull/106"
+    },
+    "delivered": {
+      "status": "UNKNOWN_PLATFORM_DELIVERY_RECEIPT",
+      "boundary": "Dated chat report emitted after save; file creation is not proof of platform delivery."
+    },
+    "verified": {
+      "status": "PARTIAL_PRODUCTION_AND_ARTIFACT_BYTES",
+      "complete_case_reviews": 0
+    }
+  },
+  "safety": {
+    "main_modified": false,
+    "merged": false,
+    "deployed": false,
+    "history_rewritten": false,
+    "social_credentials_read": false,
+    "social_endpoints_called": false,
+    "X_POST_SENT": 0,
+    "LINKEDIN_POST_SENT": 0,
+    "outreach_sent": 0,
+    "synthetic_POST": 0,
+    "canonical_rdl": "NOT_RUN",
+    "production_POST_idempotency": "NOT_OBSERVED",
+    "private_intake_admin": "SOURCE_NOT_ACCESSIBLE",
+    "privacy": "PRIVACY_SAFE",
+    "internal_synthetic": "EXCLUDED"
+  },
+  "weekly": {
+    "sunday": "NOT_DUE",
+    "monday_SOCSM": "NOT_DUE"
+  },
+  "cost": {
+    "all_in": "COST_NOT_ESTABLISHED",
+    "savings": "NOT_ESTABLISHED",
+    "reuse_rate": "UNKNOWN",
+    "correction_latency": "UNKNOWN"
+  },
+  "cross_project": {
+    "CML": {
+      "receipt": "INDEPENDENT_DEC1_RESULT_TEXT_READ",
+      "underlying_file": "PERSISTENCE_NOT_VERIFIED; project reported delivery blocked",
+      "discoveries_reported": 2,
+      "fully_actionable_reported": 0,
+      "emails_sent_reported": 0,
+      "experiment": "INCONCLUSIVE"
+    },
+    "LoveTimeline": {
+      "receipt": "INDEPENDENT_DEC1_RESULT_TEXT_READ",
+      "research_candidates_reported": 1,
+      "drafts_reported": 1,
+      "messages_sent_reported": 0,
+      "Pinterest": "OBSERVATION_ONLY; metrics NOT_READ_UNKNOWN"
+    },
+    "FDE": {
+      "receipt": "NOT_READ_UNKNOWN",
+      "outreach": "HOLD"
+    }
+  }
+}
