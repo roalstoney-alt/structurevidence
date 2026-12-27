@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "Evidence in a different jurisdiction or treatment setting requires its own scope review."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-ONC-NSQNSCLC-CN-001",
+  "case_slug": "nsq-nsclc-china",
+  "completed_at": "2026-12-27T15:37:50.311523+00:00",
+  "conclusion": "The weekly coverage check remains incomplete. The case remains folded and substantive interpretation awaits existing human review.",
+  "counterevidence": [
+    "A linked erratum entry provides bibliographic provenance and leaves the changed statements uncertain."
+  ],
+  "falsification_conditions": [
+    "An original correction with the changed text and applicable population would trigger human review."
+  ],
+  "findings": [
+    "The Chinese regulator notice and trial registry were retrieved. The published correction text could not be verified at its origin."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded date.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-20/nsq-nsclc-china/se-review-20261220-se-onc-nsqnsclc-cn-001-01.json"
+  ],
+  "queries": [
+    "Check the registered HARMONi population and existing China source",
+    "Check publisher and index for the linked journal correction"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261227-SE-ONC-NSQNSCLC-CN-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Sunday public-source coverage check for the folded NSCLC case",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Previously cited scoped China regulatory notice.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-NMPA",
+      "published_at": "2025-02-19",
+      "publisher": "China NMPA",
+      "retrieved_at": "2026-12-27T15:02:13.986996+00:00",
+      "role": "REGULATOR",
+      "sha256": "06b5519b3fa574ec2389005020e1a207144f384ff179fd4a9fd13dd224fc72f5",
+      "url": "https://english.nmpa.gov.cn/2025-02/19/c_1073547.htm"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Registered trial population and study design metadata.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-REGISTRY",
+      "published_at": null,
+      "publisher": "ClinicalTrials.gov",
+      "retrieved_at": "2026-12-27T15:02:13.080343+00:00",
+      "role": "REGISTRY",
+      "sha256": "8599a6985a44c9925a22caac1a29fd7d596083f7e8f1a17505709cf4b054c4f6",
+      "url": "https://clinicaltrials.gov/api/v2/studies/NCT06396065"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "Linked erratum was visible in the public index. The direct byte check failed.",
+      "direct_fetch_outcome": "ValueError",
+      "http_status": 203,
+      "id": "SRC-CORR",
+      "published_at": null,
+      "publisher": "PubMed",
+      "retrieved_at": "2026-12-27T15:02:13.211273+00:00",
+      "role": "CORRECTION_INDEX",
+      "sha256": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42805208/"
+    },
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "Original correction endpoint denied the direct request.",
+      "direct_fetch_outcome": "HTTP_403",
+      "http_status": 403,
+      "id": "SRC-PUBLISHER-CORR",
+      "published_at": null,
+      "publisher": "The Lancet Oncology",
+      "retrieved_at": "2026-12-27T15:02:12.781232+00:00",
+      "role": "PUBLISHER",
+      "sha256": null,
+      "url": "https://www.thelancet.com/journals/lanonc/article/PIIS1470-2045(26)00473-0/fulltext"
+    }
+  ],
+  "started_at": "2026-12-27T15:02:10.490873+00:00",
+  "unknowns": [
+    "Verified correction text and scoped adjudication of the previously identified regulatory material."
+  ],
+  "visibility": "PUBLIC"
+}

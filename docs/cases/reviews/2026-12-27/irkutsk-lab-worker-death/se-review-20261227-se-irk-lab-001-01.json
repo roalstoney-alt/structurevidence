@@ -1,0 +1,81 @@
+{
+  "alternative_explanations": [
+    "A recently indexed October record can appear current while its publication clock remains historical."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-IRK-LAB-001",
+  "case_slug": "irkutsk-lab-worker-death",
+  "completed_at": "2026-12-27T15:37:50.311523+00:00",
+  "conclusion": "The published case scope remains supported at its existing boundary. The bounded check found no later qualifying correction.",
+  "counterevidence": [
+    "The public WHO and ECDC records trace overlapping upstream authority reporting."
+  ],
+  "falsification_conditions": [
+    "Original official follow-up or correction with identifiable scope and date would reopen the case."
+  ],
+  "findings": [
+    "The three sources were directly retrieved. No newly dated authoritative correction was verified."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded date.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-26/irkutsk-lab-worker-death/se-review-20261226-se-irk-lab-001-01.json"
+  ],
+  "queries": [
+    "December public follow-up to WHO DON620",
+    "Russian authority correction or later primary statement",
+    "ECDC event record and active index as indirect check"
+  ],
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "review_complete": true,
+  "review_id": "SE-REVIEW-20261227-SE-IRK-LAB-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Consolidated direct authority and indirect surveillance check",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Public incident record.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-WHO",
+      "published_at": "2026-10-10",
+      "publisher": "World Health Organization",
+      "retrieved_at": "2026-12-27T15:02:10.971516+00:00",
+      "role": "AUTHORITY",
+      "sha256": "e117adeed054bd19f5501ce134a121cbf7129630bb8290806ed04765eafc3fea",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON620"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Uses overlapping national authority reporting.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ECDC",
+      "published_at": "2026-10-12",
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-27T15:02:12.926704+00:00",
+      "role": "DEPENDENT_AUTHORITY",
+      "sha256": "dd799a3bc6beb2679570a650db3390c2ee3296da73dd34f38922f3394e62ab94",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events/2026-eip-00034/2026-10-12"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Active public event index checked for later records.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ECDC-INDEX",
+      "published_at": null,
+      "publisher": "European Centre for Disease Prevention and Control",
+      "retrieved_at": "2026-12-27T15:02:13.294290+00:00",
+      "role": "SURVEILLANCE",
+      "sha256": "03f57eb72baaf8bc029aed11dd8da345e828b22cec87a7ce0aa9a9174478241c",
+      "url": "https://www.ecdc.europa.eu/en/public-health-events"
+    }
+  ],
+  "started_at": "2026-12-27T15:02:10.490873+00:00",
+  "unknowns": [
+    "A later dated authority correction or independently attributable public update."
+  ],
+  "visibility": "PUBLIC"
+}
