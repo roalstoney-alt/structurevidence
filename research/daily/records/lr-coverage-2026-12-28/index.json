@@ -1,0 +1,66 @@
+{
+  "event_at": null,
+  "id": "lr-coverage-2026-12-28",
+  "kind": "OPERATIONAL_STATUS",
+  "knowledge_cutoff": "2026-12-28T14:58:38.590637+00:00",
+  "limitations": "This bounded review surfaced historical market-rule evidence. No new qualifying same-day event or change to an accepted case state was verified.",
+  "observed_at": "2026-12-28T15:00:40.428263+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:38.067094+00:00",
+      "role": "PRIMARY",
+      "sha256": "07d52a1b59d4dc793b59c2d8a5d076e1c86b25e7f8f3deb828c44733cac83739",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24811.htm"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:37.482404+00:00",
+      "role": "PRIMARY",
+      "sha256": "819be575ac4ba236c8c52cccf30ecaae65b662ef01e63e3d51f82c3e7e193c0c",
+      "url": "https://www.nasdaqtrader.com/TraderNews.aspx?id=ETA2026-79"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:36.462507+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:36.115432+00:00",
+      "role": "ATTRIBUTED",
+      "sha256": "ecc7b2569ebe14d62468977a45de2f26917504088155d90b185d345da23a18ef",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:38.590637+00:00",
+      "role": "PRIMARY",
+      "sha256": "c0a7461bb479828a7964c3eae04da1cfb405e8b5e3ee0ad8d19ebe8d2278a3de",
+      "url": "https://structurevidence.org/cases/publication-status-v0.1.json"
+    },
+    {
+      "depends_on": [
+        "https://structurevidence.org/cases/publication-status-v0.1.json"
+      ],
+      "retrieved_at": "2026-12-28T14:58:37.757075+00:00",
+      "role": "DEPENDENT",
+      "sha256": "0fcc110377b529376b448465f57c1bc291dc825334f9312af2162545fe067796",
+      "url": "https://structurevidence.org/cases/anthropic-compute-obligations/activation-projection-v0.2.json"
+    },
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:37.748200+00:00",
+      "role": "PRIMARY",
+      "sha256": "f6a13fad38b77262a3b7d48b4415f7c394d6888feea435be3423ed63cc605dda",
+      "url": "https://structurevidence.org/research/value-migration/"
+    }
+  ],
+  "summary": "The registered first qualifying Nasdaq QQQ or IBIT trade remains unverified in the reviewed sources. A newly retrieved December 8 regulatory notice clarifies how a covered Nasdaq halt may end during the Night Session. Existing 800 VDC vendor and operator statements retain their scope. Renqiu subsystem commissioning and owner acceptance remain open. Anthropic has public first-phase evidence and an unapplied activation overlay. SE-VMR-001 remains proposed. The separate SE-MVR-001 program issued its December 28 capture.",
+  "supersedes": null,
+  "title": "December 28 research coverage and evidence boundaries",
+  "visibility": "PUBLIC"
+}

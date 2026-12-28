@@ -1,0 +1,22 @@
+{
+  "event_at": null,
+  "id": "lr-mos-nasdaq-overnight-sip-halt-2026-12-08",
+  "kind": "PUBLIC_OBSERVATION",
+  "knowledge_cutoff": "2026-12-28T14:58:38.067094+00:00",
+  "limitations": "A resumption procedure or message alone does not establish an execution. This notice does not show that QQQ or IBIT experienced a halt or executed the first eligible trade in the registered study.",
+  "observed_at": "2026-12-28T15:00:40.428879+00:00",
+  "permission": "P0",
+  "sources": [
+    {
+      "depends_on": [],
+      "retrieved_at": "2026-12-28T14:58:38.067094+00:00",
+      "role": "PRIMARY",
+      "sha256": "07d52a1b59d4dc793b59c2d8a5d076e1c86b25e7f8f3deb828c44733cac83739",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-08/html/2026-24811.htm"
+    }
+  ],
+  "summary": "On December 8, 2026, the Federal Register published SEC notice 34-107049 for Nasdaq filing SR-NASDAQ-2026-112. It describes Nasdaq resuming trading through a message to the securities information processor when a covered Nasdaq-initiated halt ends during the Night Session. The notice is historical market structure evidence.",
+  "supersedes": null,
+  "title": "Nasdaq notice documents a Night Session procedure for certain regulatory halts",
+  "visibility": "PUBLIC"
+}
