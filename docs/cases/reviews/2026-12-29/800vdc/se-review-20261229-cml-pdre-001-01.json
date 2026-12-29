@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "Physical installation, commercial operation and performance confirmation can become documented at different points."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "completed_at": "2026-12-29T15:05:38.039813+00:00",
+  "conclusion": "The bounded review was incomplete because one registered operator source failed. The recovered records offer no newly verified independent comparable field measurements or multi-entity replication.",
+  "counterevidence": [
+    "The portfolio release supplies product scope. The visitor report concerns the same pilot and supplies no independent operating measurements."
+  ],
+  "falsification_conditions": [
+    "An original independently attributable per-site measurement series could reopen the qualification."
+  ],
+  "findings": [
+    "The Envision announcement and manufacturer record were reread, alongside the site visit report. Direct retrieval of Chindata returned HTTP 525."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded date.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-28/800vdc/se-review-20261228-cml-pdre-001-01.json"
+  ],
+  "queries": [
+    "December 29 search for named 800 VDC deployment, energization and independent measurements",
+    "Vendor and third-party scope check for Chindata, Envision and Vertiv"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261229-CML-PDRE-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named 800 VDC operation, independent measurement and replication",
+  "sources": [
+    {
+      "access": "SOURCE_UNAVAILABLE",
+      "boundary": "Named Sangyuan operation as reported by Chindata.",
+      "direct_fetch_outcome": "HTTP_525",
+      "http_status": 525,
+      "id": "SRC-CHINDATA",
+      "published_at": "2026-07-02",
+      "publisher": "Chindata",
+      "retrieved_at": "2026-12-29T15:04:36.067450+00:00",
+      "role": "OPERATOR",
+      "sha256": null,
+      "url": "https://www.chindatagroup.com/media/news/533.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Operator-reported named live workloads.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ENVISION",
+      "published_at": "2026-11-02",
+      "publisher": "Envision via PR Newswire",
+      "retrieved_at": "2026-12-29T15:04:33.379301+00:00",
+      "role": "OPERATOR",
+      "sha256": "a46e10da14ea10ed8f340b9b7aaaa9ff1e8807badb3184d6d8d1bbace5a431e6",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Previously reviewed product portfolio statement.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-VERTIV",
+      "published_at": "2026-11-17",
+      "publisher": "Vertiv",
+      "retrieved_at": "2026-12-29T15:04:36.524789+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "8ee273df855b8324ace4c59480d6f36a3c816835556229763a398dc0fbddf223",
+      "url": "https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Previously reviewed visitor report, same Galaxy site.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-SEMI",
+      "published_at": "2026-11-07",
+      "publisher": "SemiAnalysis",
+      "retrieved_at": "2026-12-29T15:04:33.812989+00:00",
+      "role": "SITE_VISIT",
+      "sha256": "148c6db01ea9a89d14d6b0465cf02f7033fff1dfe215b103913a2d1af53f29a6",
+      "url": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner"
+    }
+  ],
+  "started_at": "2026-12-29T15:04:32.972336+00:00",
+  "unknowns": [
+    "Test boundary, comparable measurement duration and independent responsible parties."
+  ],
+  "visibility": "PUBLIC"
+}

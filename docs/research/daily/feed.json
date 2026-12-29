@@ -2,6 +2,14 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2026-12-29",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2026-12-29T15:06:15.542831+00:00",
+      "sha256": "cf8bd2553906e01ecbbc9b9c95e1b788a618c1c5e46d26be3a11eff00593d9b2",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2026-12-29/"
+    },
+    {
+      "event_at": null,
       "id": "lr-mos-nasdaq-overnight-sip-halt-2026-12-08",
       "kind": "PUBLIC_OBSERVATION",
       "observed_at": "2026-12-28T15:00:40.428879+00:00",
