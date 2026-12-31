@@ -1,0 +1,106 @@
+{
+  "alternative_explanations": [
+    "Project, export line, and supplier scopes can have different milestone dates."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "SE-BESS-SODIUM-001",
+  "case_slug": "sodium-ion-bess",
+  "completed_at": "2026-12-31T15:11:16.379750+00:00",
+  "conclusion": "Commissioning and buyer acceptance of the named CATL sodium subsystem remain unverified.",
+  "counterevidence": [
+    "The shipment report does not establish commissioning, and the reviewed owner notices state planned milestones. Heze is a distinct subsystem."
+  ],
+  "falsification_conditions": [
+    "A contemporaneous original owner or grid acceptance receipt identifying the subsystem would reopen assessment."
+  ],
+  "findings": [
+    "Primary procurement documents distinguish the main works and transmission schedules. The December coverage attributes shipment claims to CATL."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded dates.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-29/sodium-ion-bess/se-review-20261229-se-bess-sodium-001-01.json"
+  ],
+  "queries": [
+    "December 30 to 31 Renqiu named sodium subsystem commissioning, grid connection and owner acceptance",
+    "PowerChina project milestones and December shipment disclosure against owner procurement"
+  ],
+  "result": "REVIEW_INCOMPLETE",
+  "review_complete": false,
+  "review_id": "SE-REVIEW-20261231-SE-BESS-SODIUM-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Renqiu named sodium subsystem commissioning and buyer acceptance",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Main EPC award listed the planned December 25 milestone.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-EPC",
+      "published_at": "2026-09-01",
+      "publisher": "Beijing Public Resources Trading Service",
+      "retrieved_at": "2026-12-31T15:04:26.488494+00:00",
+      "role": "OWNER_PROCUREMENT",
+      "sha256": "a38785bd26db860de082312f7a85719fab07a2485de5992882234f543a504c80",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbjg/20260901/5692392.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Separate work package for the export line with a planned February 28, 2027 connection milestone.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-TENDER",
+      "published_at": "2026-11-18",
+      "publisher": "Beijing Public Resources Trading Service",
+      "retrieved_at": "2026-12-31T15:04:27.779378+00:00",
+      "role": "OWNER_PROCUREMENT",
+      "sha256": "7d8d9e37680c257b5762f45c3524d1b3470220be9bf271cd48cd5642a8a53335",
+      "url": "https://ggzyfw.beijing.gov.cn/xtgghbzbgg/20261118/5792127.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Reports CATL statements on production and shipments.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-DELIVERY",
+      "published_at": "2026-12-10",
+      "publisher": "China Securities Journal",
+      "retrieved_at": "2026-12-31T15:04:26.708889+00:00",
+      "role": "ATTRIBUTED_REPORT",
+      "sha256": "5861e24c43df1160f508eab49ca41860951227b2747940bf4030c9de0c420683",
+      "url": "https://www.cs.com.cn/ssgs/01/2026/12/10/detail_2026121010058104.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Product and proposed rollout disclosure.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CATL",
+      "published_at": "2026-06-22",
+      "publisher": "CATL",
+      "retrieved_at": "2026-12-31T15:04:26.082944+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "5218c9a4de6a480f1afcaf7fab150856cc5dfc8dbe0f870e7ae12b9c32636fb5",
+      "url": "https://www.catl.com/en/news/6861.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Supplier report for the distinct Heze subsystem.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-BENAN",
+      "published_at": null,
+      "publisher": "BENAN Energy",
+      "retrieved_at": "2026-12-31T15:04:25.823297+00:00",
+      "role": "SUPPLIER",
+      "sha256": "ecc7b2569ebe14d62468977a45de2f26917504088155d90b185d345da23a18ef",
+      "url": "https://www.benanenergy.com/site/news-detail/191"
+    }
+  ],
+  "started_at": "2026-12-31T15:04:25.446053+00:00",
+  "unknowns": [
+    "Date-stamped owner or grid-operator acceptance scoped to the subsystem and actual operating period."
+  ],
+  "visibility": "PUBLIC"
+}

@@ -1,0 +1,93 @@
+{
+  "alternative_explanations": [
+    "Named operation, vendor availability and replicated comparative performance require different evidence."
+  ],
+  "canonical_state_changed": false,
+  "case_id": "CML-PDRE-001",
+  "case_slug": "800vdc",
+  "completed_at": "2026-12-31T15:11:16.377633+00:00",
+  "conclusion": "The existing named-operations evidence retains its scope. The bounded review verified no new qualifying independent field measurement or replication.",
+  "counterevidence": [
+    "The visit account concerns the same pilot. It supplies neither an independent comparative field series nor multi-entity replication."
+  ],
+  "falsification_conditions": [
+    "A dated independently attributable performance series or newly named independently verifiable replication would reopen qualification."
+  ],
+  "findings": [
+    "The original operator and manufacturer disclosures and independent visit account were recovered."
+  ],
+  "limitations": "Bounded public-source review. Original evidence clocks retain their recorded dates.",
+  "new_evidence_ids": [],
+  "permission": "P0",
+  "prior_records": [
+    "/cases/reviews/2026-12-29/800vdc/se-review-20261229-cml-pdre-001-01.json"
+  ],
+  "queries": [
+    "December 31 Chindata and Envision named deployment and independent measurements",
+    "Vendor portfolio and previously reviewed visit as alternative evidence"
+  ],
+  "result": "BOUNDED_REVIEW_COMPLETE",
+  "review_complete": true,
+  "review_id": "SE-REVIEW-20261231-CML-PDRE-001-01",
+  "schema": "se-public-bounded-case-review-v1",
+  "scope": "Named 800 VDC operating scope and independent replication",
+  "sources": [
+    {
+      "access": "HTTP_READ",
+      "boundary": "Named site operation statement.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-CHINDATA",
+      "published_at": "2026-07-02",
+      "publisher": "Chindata",
+      "retrieved_at": "2026-12-31T15:04:27.441861+00:00",
+      "role": "OPERATOR",
+      "sha256": "f6574668d2562e3f31e9d7b3b8805540a5305a3b99428d9b6293ce30561fd024",
+      "url": "https://www.chindatagroup.com/media/news/533.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Named live workload statement from Envision.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-ENVISION",
+      "published_at": "2026-11-02",
+      "publisher": "Envision via PR Newswire",
+      "retrieved_at": "2026-12-31T15:04:25.820661+00:00",
+      "role": "OPERATOR",
+      "sha256": "ff18c8fe8bb281f38f283b78b114f3199ced979fdf55343b4a36b7048ce460e8",
+      "url": "https://www.prnewswire.com/news-releases/envision-achieves-worlds-first-commercial-deployment-of-integrated-800v-dc-sst-based-power-system-in-large-scale-ai-data-center-302926109.html"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Product offering and architecture scope.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-VERTIV",
+      "published_at": "2026-11-17",
+      "publisher": "Vertiv",
+      "retrieved_at": "2026-12-31T15:04:26.466443+00:00",
+      "role": "MANUFACTURER",
+      "sha256": "7f0d4c6bc2a6564bf343a817bf68e48d91cb25774515bb7d223d87ea32b3d0a5",
+      "url": "https://www.vertiv.com/en-latam/about/news-and-events/news-releases/2026/vertiv-advances-800-vdc-power-architectures-to-support-growing-ai-data-center-demands/"
+    },
+    {
+      "access": "HTTP_READ",
+      "boundary": "Account of a visit to the same Galaxy pilot.",
+      "direct_fetch_outcome": "HTTP_READ",
+      "http_status": 200,
+      "id": "SRC-SEMI",
+      "published_at": "2026-11-07",
+      "publisher": "SemiAnalysis",
+      "retrieved_at": "2026-12-31T15:04:26.369495+00:00",
+      "role": "SITE_VISIT",
+      "sha256": "8713677a65e0e8c011a1bef331aa5a3afdb3d172060cb71dc3c99889f7955f5d",
+      "url": "https://newsletter.semianalysis.com/p/we-visited-chinas-stargate-in-inner"
+    }
+  ],
+  "started_at": "2026-12-31T15:04:25.446053+00:00",
+  "unknowns": [
+    "Independent comparable per-site measurements and identified responsible parties."
+  ],
+  "visibility": "PUBLIC"
+}
