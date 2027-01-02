@@ -2,6 +2,14 @@
   "records": [
     {
       "event_at": null,
+      "id": "lr-coverage-2027-01-02",
+      "kind": "OPERATIONAL_STATUS",
+      "observed_at": "2027-01-02T01:09:44.924628+00:00",
+      "sha256": "a7799f9f467abdc6c4a380ae8e8f0a90b06984c67ab56a4b27f2e34ab9fce4f5",
+      "url": "https://structurevidence.org/research/daily/records/lr-coverage-2027-01-02/"
+    },
+    {
+      "event_at": null,
       "id": "lr-coverage-2026-12-31",
       "kind": "OPERATIONAL_STATUS",
       "observed_at": "2026-12-31T15:12:39.077799+00:00",
