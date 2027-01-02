@@ -2232,6 +2232,43 @@
       "label": "2027-01-01 UTC · verified capture receipt",
       "reverified_ids": [],
       "status": "DAILY_PUBLIC_SAFE"
+    },
+    {
+      "captured_at": "2027-01-02T00:01:11.752961+00:00",
+      "daily_path": "../daily/2027-01-02.json",
+      "daily_status": {
+        "numeric_status": "VALUES_WITHHELD_OR_UNAVAILABLE",
+        "numerical": [],
+        "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+        "receipt_counts": {
+          "changed": 2,
+          "disagreements": 0,
+          "new_scoped": 0,
+          "repeated": 0,
+          "stale": 0,
+          "unchanged": 0,
+          "unknown": 6
+        },
+        "risk": "NO_CHANGE_QUALIFIED",
+        "slots": {
+          "HYPE-M01": "OBSERVED",
+          "HYPE-M02": "UNKNOWN",
+          "HYPE-M03": "OBSERVED",
+          "HYPE-M04": "OBSERVED",
+          "HYPE-M05": "OBSERVED",
+          "HYPE-M06": "UNKNOWN"
+        },
+        "thresholds": {
+          "HYPE-T01": "NOT_COMPUTABLE",
+          "HYPE-T02": "NOT_COMPUTABLE"
+        }
+      },
+      "evidence_ids": [],
+      "id": "daily-2027-01-02",
+      "intended_cutoff": "2027-01-02T00:00:00+00:00",
+      "label": "2027-01-02 UTC · verified capture receipt",
+      "reverified_ids": [],
+      "status": "DAILY_PUBLIC_SAFE"
     }
   ],
   "thresholds": [

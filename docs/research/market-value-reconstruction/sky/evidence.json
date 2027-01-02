@@ -3055,6 +3055,72 @@
       "label": "2027-01-01 UTC · verified capture receipt",
       "reverified_ids": [],
       "status": "DAILY_PUBLIC_SAFE"
+    },
+    {
+      "captured_at": "2027-01-02T00:01:11.752961+00:00",
+      "daily_path": "../daily/2027-01-02.json",
+      "daily_status": {
+        "numeric_status": "PUBLIC_LEDGER_FACTS",
+        "numerical": [
+          {
+            "absolute_change": "0.000000000000000000",
+            "effective_at": "2027-01-01T23:44:23+00:00",
+            "eth_block": 26760762,
+            "eth_block_hash": "0xb6bf9d21896f95f3a44fb233b7b791ebf13883e86fb4968cc97718a874294167",
+            "first_acquired_at": "2027-01-02T00:01:09.584337+00:00",
+            "measure": "ethereum_total_supply",
+            "metric_id": "SKY-M04",
+            "previous_value": "23309771024.605966560979671451",
+            "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+            "scope_id": "SKY-ETH",
+            "unit": "SKY",
+            "value": "23309771024.605966560979671451"
+          },
+          {
+            "absolute_change": "316664927.426753167830173894",
+            "effective_at": "2027-01-01T23:44:23+00:00",
+            "eth_block": 26760762,
+            "eth_block_hash": "0xb6bf9d21896f95f3a44fb233b7b791ebf13883e86fb4968cc97718a874294167",
+            "first_acquired_at": "2027-01-02T00:01:09.584337+00:00",
+            "measure": "combined_issuer_supply",
+            "metric_id": "SKY-M01",
+            "previous_value": "9012497793.055587879649451458",
+            "rights_basis": "AUTHOR_COMPUTED_PUBLIC_CHAIN_CONTRACT_FACTS_ONLY",
+            "scope_id": "DAI-USDS-ISSUER-SUM",
+            "unit": "stablecoin-units",
+            "value": "9329162720.482341047479625352"
+          }
+        ],
+        "price_reference": "RIGHTS_HOLD_NO_REQUEST",
+        "receipt_counts": {
+          "changed": 5,
+          "disagreements": 0,
+          "new_scoped": 0,
+          "repeated": 0,
+          "stale": 1,
+          "unchanged": 1,
+          "unknown": 4
+        },
+        "risk": "NO_CHANGE_QUALIFIED",
+        "slots": {
+          "SKY-M01": "OBSERVED",
+          "SKY-M02": "OBSERVED",
+          "SKY-M03": "OBSERVED",
+          "SKY-M04": "OBSERVED",
+          "SKY-M05": "OBSERVED",
+          "SKY-M06": "OBSERVED"
+        },
+        "thresholds": {
+          "SKY-T01": "NOT_COMPUTABLE",
+          "SKY-T02": "NOT_COMPUTABLE"
+        }
+      },
+      "evidence_ids": [],
+      "id": "daily-2027-01-02",
+      "intended_cutoff": "2027-01-02T00:00:00+00:00",
+      "label": "2027-01-02 UTC · verified capture receipt",
+      "reverified_ids": [],
+      "status": "DAILY_PUBLIC_SAFE"
     }
   ],
   "thresholds": [
